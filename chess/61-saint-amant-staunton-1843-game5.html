@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 61: The Passed Pawns in the Centre, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="60-tal-fischer-1962-curacao.html">Previous study</a></li><li><a href="62-atwood-philidor-1794.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 61: The Passed Pawns in the Centre</h1>
+<p>Pierre de Saint-Amant versus Howard Staunton, match, Paris, 1843, game 5<br>
+Event: Paris match, 1843, game 5<br>
+Theme: a Sicilian-type opening with the pawn to f4, a closed centre, kings on opposite sides, passed pawns, and a queen and rook ending<br>
+Stretch covered: moves 10 to 39 (30 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the PGN Mentor file for Staunton (Event "Paris m", round 5, Date 1843, ECO C00). The same file also has a London match game of 1843 with round 5, so the Paris game was picked by its event name and stored with the study. The catalog records this game from the English Wikipedia list of chess games, and notes that the score ends with 39...Rh8. Every bracketed sequence in this file was replayed move by move with python-chess. No engine analysis is used, no annotator is quoted, and anything about why a move was chosen, or what the players thought, is marked as inference.</p>
+<p>How to use this file: Part One is the full study, with candidate moves and hints. Part Two is a short fun mode. Every move is spoken first, with the notation in brackets. Pause at each list of candidates before you hear the real move. The stretch is long, thirty moves, so the commentary at each move is short, with more explanation at the key moments. The result is kept for the end of Part One.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Paris, 1843. Pierre de Saint-Amant and Howard Staunton are playing a match that many people at the time saw as a contest for the title of the best player in the world.</p>
+<p>The players. Pierre de Saint-Amant, with White, was a leading French player. Howard Staunton, with Black, was a leading English player and a writer on chess. I have not checked biographies of either player for this study, so I give no dates.</p>
+<p>Why this game. It is a game from before 1850, and it ends with passed pawns on both sides. The stretch runs from move 10, when White's king goes to h2, to move 39, when Black's rook goes to h8.</p>
+<p>How to listen. After every move, ask three questions. Where are the kings? Which pawns are passed? And which files are open for the rooks?</p>
+<p>Psychology. My sources do not record what either player felt. Inference: in a long match, a player may be willing to play a slow game and wait for the right moment.</p>
+<p>The opening, at medium length. White plays the pawn to e4 (1.e4). Black plays the pawn to c5 (1...c5). White plays the pawn to f4 (2.f4). Black plays the pawn to e6 (2...e6). White plays the knight to f3 (3.Nf3). Black plays the knight to c6 (3...Nc6). White plays the pawn to c3 (4.c3). Black plays the pawn to d5 (4...d5). White plays the pawn to e5 (5.e5). Black plays the queen to b6 (5...Qb6). White plays the bishop to d3 (6.Bd3). Black plays the bishop to d7 (6...Bd7). White plays the bishop to c2 (7.Bc2). Black plays the rook to c8 (7...Rc8). White plays castles on the king's side (8.O-O). Black plays the knight to h6 (8...Nh6). White plays the pawn to h3 (9.h3). Black plays the bishop to e7 (9...Be7). We are at move 10.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>We are after Black's 9th move, the bishop to e7. White to play move 10.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1.</li><li>Queen on d1.</li><li>Rooks on a1 and f1, 2 in all.</li><li>Bishops on c1 and c2, 2 in all.</li><li>Knights on b1 and f3, 2 in all.</li><li>Pawns on a2, b2, c3, d2, e5, f4, g2 and h3, 8 in all.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on e8.</li><li>Queen on b6.</li><li>Rooks on c8 and h8, 2 in all.</li><li>Bishops on d7 and e7, 2 in all.</li><li>Knights on c6 and h6, 2 in all.</li><li>Pawns on a7, b7, c5, d5, e6, f7, g7 and h7, 8 in all.</li></ul>
+<p>Material: White has 39 points and Black has 39 points. The material is level.</p>
+<p>The kings. White's king is on g1, and Black's king is on e8, in the centre. Black has not castled.</p>
+<p>The pawns. White has eight pawns and Black has eight pawns. White's pawn on e5 is advanced, and Black's pawns on c5 and d5 stand in the centre.</p>
+<p>Plans for White: keep the centre firm, and bring the knight from b1 into play. Plans for Black: bring the knight from h6 into play, and look for play on the king's side.</p>
+<p>Plan health check. The material is level, and both sides still have all their pieces.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 10, White.</p>
+<p>Candidates. White could play the king to h2. White could also play the bishop takes h7. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to h2 (10.Kh2).</p>
+<p>Move 10, Black.</p>
+<p>Candidates. Black could play the pawn to f5. Black could also play the knight takes e5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to f5 (10...f5).</p>
+<p>Move 11, White.</p>
+<p>Candidates. White could play the pawn to a3. White could also play the pawn from the e-file takes f6. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to a3 (11.a3).</p>
+<p>Move 11, Black.</p>
+<p>Candidates. Black could play the pawn to a5. Black could also play the knight to g4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to a5 (11...a5).</p>
+<p>Move 12, White.</p>
+<p>Candidates. White could play the pawn to a4. White could also play the bishop takes f5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to a4 (12.a4).</p>
+<p>Move 12, Black.</p>
+<p>Candidates. Black could play the knight to f7. Black could also play the knight to g4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to f7 (12...Nf7).</p>
+<p>Move 13, White.</p>
+<p>Candidates. White could play the pawn to d4. White could also play the bishop takes f5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to d4 (13.d4).</p>
+<p>Move 13, Black.</p>
+<p>Candidates. Black could play the pawn to h6. Black could also play the pawn from the c-file takes d4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to h6 (13...h6).</p>
+<p>Move 14, White.</p>
+<p>Candidates. White could play the rook to e1. White could also play the pawn from the d-file takes c5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to e1 (14.Re1).</p>
+<p>Move 14, Black.</p>
+<p>Candidates. Black could play the pawn to g6. Black could also play the pawn from the c-file takes d4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to g6 (14...g6).</p>
+<p>Move 15, White.</p>
+<p>Candidates. White could play the knight to a3. White could also play the pawn from the d-file takes c5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to a3 (15.Na3).</p>
+<p>Move 15, Black.</p>
+<p>Candidates. Black could play the pawn from the c-file takes d4. Black could also play the knight takes d4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn from the c-file takes d4 (15...cxd4).</p>
+<p>Material count. After this capture, White has 38 points and Black has 39 points. Black is 1 point ahead.</p>
+<p>Move 16, White.</p>
+<p>Candidates. White could play the knight takes d4. White could also play the pawn from the c-file takes d4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight takes d4 (16.Nxd4).</p>
+<p>Material count. After this capture, White has 38 points and Black has 38 points. The material is level.</p>
+<p>Move 16, Black.</p>
+<p>Candidates. Black could play the knight takes d4. Black could also play the queen takes d4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight takes d4 (16...Nxd4).</p>
+<p>Material count. After this capture, White has 35 points and Black has 38 points. Black is 3 points ahead.</p>
+<p>Move 17, White.</p>
+<p>Candidates. White could play the pawn from the c-file takes d4. White could also play the queen takes d4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn from the c-file takes d4 (17.cxd4).</p>
+<p>Material count. After this capture, White has 35 points and Black has 35 points. The material is level.</p>
+<p>Move 17, Black.</p>
+<p>Candidates. Black could play the pawn to g5. Black could also play the bishop takes a3. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to g5 (17...g5).</p>
+<p>Move 18, White.</p>
+<p>Candidates. White could play the knight to b5. White could also play the pawn from the f-file takes g5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to b5 (18.Nb5).</p>
+<p>Move 18, Black.</p>
+<p>Candidates. Black could play the bishop takes b5. Black could also play the queen takes b5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the bishop takes b5 (18...Bxb5).</p>
+<p>Material count. After this capture, White has 32 points and Black has 35 points. Black is 3 points ahead.</p>
+<p>Move 19, White.</p>
+<p>Candidates. White could play the pawn from the a-file takes b5. White could also play the pawn from the f-file takes g5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn from the a-file takes b5 (19.axb5).</p>
+<p>Material count. After this capture, White has 32 points and Black has 32 points. The material is level.</p>
+<p>Move 19, Black.</p>
+<p>Candidates. Black could play the rook to c4. Black could also play the rook takes c2. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to c4 (19...Rc4).</p>
+<p>Move 20, White.</p>
+<p>Candidates. White could play the bishop to d3. White could also play the pawn from the f-file takes g5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the bishop to d3 (20.Bd3).</p>
+<p>Move 20, Black.</p>
+<p>Candidates. Black could play the rook to c8. Black could also play the rook takes d4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to c8 (20...Rc8).</p>
+<p>Move 21, White.</p>
+<p>Candidates. White could play the bishop to e2. White could also play the pawn from the f-file takes g5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the bishop to e2 (21.Be2).</p>
+<p>Move 21, Black.</p>
+<p>Candidates. Black could play the pawn from the g-file takes f4. Black could also play the rook takes c1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn from the g-file takes f4 (21...gxf4).</p>
+<p>Material count. After this capture, White has 31 points and Black has 32 points. Black is 1 point ahead.</p>
+<p>Move 22, White.</p>
+<p>Candidates. White could play the rook to f1. White could also play the bishop takes f4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to f1 (22.Rf1).</p>
+<p>Move 22, Black.</p>
+<p>Candidates. Black could play the knight to g5. Black could also play the rook takes c1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to g5 (22...Ng5).</p>
+<p>Move 23, White.</p>
+<p>Candidates. White could play the bishop takes f4. White could also play the rook takes f4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the bishop takes f4 (23.Bxf4).</p>
+<p>Material count. After this capture, White has 31 points and Black has 31 points. The material is level.</p>
+<p>Move 23, Black.</p>
+<p>Candidates. Black could play the knight to e4. Black could also play the knight takes h3. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to e4 (23...Ne4).</p>
+<p>Move 24, White.</p>
+<p>Candidates. White could play the rook to c1. White could also play the bishop to h5, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to c1 (24.Rc1).</p>
+<p>Move 24, Black.</p>
+<p>Candidates. Black could play the rook takes c1. Black could also play the rook to c3. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook takes c1 (24...Rxc1).</p>
+<p>Material count. After this capture, White has 26 points and Black has 31 points. Black is 5 points ahead.</p>
+<p>Move 25, White.</p>
+<p>Candidates. White could play the queen takes c1. White could also play the bishop takes c1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the queen takes c1 (25.Qxc1).</p>
+<p>Material count. After this capture, White has 26 points and Black has 26 points. The material is level.</p>
+<p>Move 25, Black.</p>
+<p>Candidates. Black could play the king to d7. Black could also play the queen takes d4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to d7 (25...Kd7).</p>
+<p>Move 26, White.</p>
+<p>Candidates. White could play the queen to e3. White could also play the bishop takes h6. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the queen to e3 (26.Qe3).</p>
+<p>Move 26, Black.</p>
+<p>Candidates. Black could play the bishop to g5. Black could also play the pawn to a4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the bishop to g5 (26...Bg5).</p>
+<p>Move 27, White.</p>
+<p>Candidates. White could play the bishop to d3. White could also play the bishop takes g5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the bishop to d3 (27.Bd3).</p>
+<p>Move 27, Black.</p>
+<p>Candidates. Black could play the rook to g8. Black could also play the bishop takes f4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to g8 (27...Rg8).</p>
+<p>Move 28, White.</p>
+<p>Candidates. White could play the bishop takes e4. White could also play the bishop takes g5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the bishop takes e4 (28.Bxe4).</p>
+<p>Material count. After this capture, White has 26 points and Black has 23 points. White is 3 points ahead.</p>
+<p>Move 28, Black.</p>
+<p>Candidates. Black could play the pawn from the d-file takes e4. Black could also play the pawn from the f-file takes e4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn from the d-file takes e4 (28...dxe4).</p>
+<p>Material count. After this capture, White has 23 points and Black has 23 points. The material is level.</p>
+<p>Move 29, White.</p>
+<p>Candidates. White could play the bishop takes g5. White could also play the rook to a1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the bishop takes g5 (29.Bxg5).</p>
+<p>Material count. After this capture, White has 23 points and Black has 20 points. White is 3 points ahead.</p>
+<p>Move 29, Black.</p>
+<p>Candidates. Black could play the pawn from the h-file takes g5. Black could also play the rook takes g5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn from the h-file takes g5 (29...hxg5).</p>
+<p>Material count. After this capture, White has 20 points and Black has 20 points. The material is level.</p>
+<p>Move 30, White.</p>
+<p>Candidates. White could play the queen to b3. White could also play the rook to a1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the queen to b3 (30.Qb3).</p>
+<p>Move 30, Black.</p>
+<p>Candidates. Black could play the pawn to g4. Black could also play the queen takes d4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to g4 (30...g4).</p>
+<p>Move 31, White.</p>
+<p>Candidates. White could play the rook to d1. White could also play the pawn from the h-file takes g4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to d1 (31.Rd1).</p>
+<p>Move 31, Black.</p>
+<p>Candidates. Black could play the pawn from the g-file takes h3. Black could also play the pawn to g3, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn from the g-file takes h3 (31...gxh3).</p>
+<p>Material count. After this capture, White has 19 points and Black has 20 points. Black is 1 point ahead.</p>
+<p>Move 32, White.</p>
+<p>Candidates. White could play the queen takes h3. White could also play the king takes h3. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the queen takes h3 (32.Qxh3).</p>
+<p>Material count. After this capture, White has 19 points and Black has 19 points. The material is level.</p>
+<p>Move 32, Black.</p>
+<p>Candidates. Black could play the queen to d8. Black could also play the queen takes b5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the queen to d8 (32...Qd8).</p>
+<p>Move 33, White.</p>
+<p>Candidates. White could play the pawn to d5. White could also play the queen to h7, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to d5 (33.d5).</p>
+<p>Move 33, Black.</p>
+<p>Candidates. Black could play the king to c8. Black could also play the pawn from the e-file takes d5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to c8 (33...Kc8).</p>
+<p>Move 34, White.</p>
+<p>Candidates. White could play the queen to c3, check. White could also play the pawn from the d-file takes e6. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the queen to c3, check (34.Qc3+).</p>
+<p>Move 34, Black.</p>
+<p>Candidates. Black could play the king to b8. Black could also play the queen to c7. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to b8 (34...Kb8).</p>
+<p>Move 35, White.</p>
+<p>Candidates. White could play the pawn to d6. White could also play the pawn from the d-file takes e6. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to d6 (35.d6).</p>
+<p>Move 35, Black.</p>
+<p>Candidates. Black could play the pawn to f4. Black could also play the queen to h4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to f4 (35...f4).</p>
+<p>Move 36, White.</p>
+<p>Candidates. White could play the queen to c5. White could also play the queen to c7, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the queen to c5 (36.Qc5).</p>
+<p>Move 36, Black.</p>
+<p>Candidates. Black could play the pawn to e3. Black could also play the queen to h4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to e3 (36...e3).</p>
+<p>Move 37, White.</p>
+<p>Candidates. White could play the queen to c2. White could also play the queen to c7, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the queen to c2 (37.Qc2).</p>
+<p>Move 37, Black.</p>
+<p>Candidates. Black could play the queen to h4, check. Black could also play the rook to h8, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the queen to h4, check (37...Qh4+).</p>
+<p>Move 38, White.</p>
+<p>Candidates. White could play the king to g1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to g1 (38.Kg1).</p>
+<p>Move 38, Black.</p>
+<p>Candidates. Black could play the rook to c8. Black could also play the queen to f2, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to c8 (38...Rc8).</p>
+<p>Move 39, White.</p>
+<p>Candidates. White could play the queen to e2. White could also play the queen takes c8, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the queen to e2 (39.Qe2).</p>
+<p>Move 39, Black.</p>
+<p>Candidates. Black could play the rook to h8. Black could also play the queen to f2, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to h8 (39...Rh8).</p>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>We are after Black's 39th move, the rook to h8.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1.</li><li>Queen on e2.</li><li>Rook on d1.</li><li>Pawns on b2, b5, d6, e5 and g2, 5 in all.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on b8.</li><li>Queen on h4.</li><li>Rook on h8.</li><li>Pawns on a5, b7, e3, e6 and f4, 5 in all.</li></ul>
+<p>Material: White has 19 points and Black has 19 points. The material is level.</p>
+<p>The kings. White's king is on g1. Black's king is on b8, on the queen's side.</p>
+<p>The pawns. White has five pawns, and Black has five pawns. White's pawn on d6 is advanced. Black has pawns on e3 and f4, close together.</p>
+<p>The pieces. Each side has a queen and a rook.</p>
+<p>What could happen next? Inference: both sides may try to use their advanced pawns, and the queens and rooks will decide where the play goes.</p>
+<p>A review of the pawn play. Black pushes the pawn to f5 on move 10, and later the pawn to g5 on move 17. On move 21 Black takes the pawn on f4 with the pawn from the g-file. These pawn moves open lines on the king's side. Later, Black pushes the pawn to f4 on move 35 and the pawn to e3 on move 36. White, for its part, pushes the pawn to d5 on move 33 and to d6 on move 35. At the end of the stretch, White's pawn on d6 and Black's pawn on e3 are both passed pawns.</p>
+<p>A review of the kings. Black's king starts on e8 and later walks to d7 on move 25, to c8 on move 33, and to b8 on move 34. White's king goes from g1 to h2 on move 10, and back to g1 on move 38, after Black's queen gave check on h4.</p>
+<p>A review of the pieces. The minor pieces are traded during the stretch. On move 18 Black's bishop takes White's knight on b5, and White's pawn takes the bishop. On move 28 White's bishop takes Black's knight on e4, and Black's pawn takes the bishop. On move 29 White's bishop takes Black's bishop on g5, and Black's pawn takes the bishop. After that, each side has a queen and a rook.</p>
+<p>Listening exercise on the checks. Find the moves that give check in the stretch. They are: queen to c3 (34.Qc3+), and queen to h4 (37...Qh4+).</p>
+<p>Listening exercise on the rooks. White's rook from f1 goes to e1 on move 14 and back to f1 on move 22, and later it goes to d1 on move 31. White's other rook, from a1, goes to c1 on move 24, where Black's rook takes it. Black's rook from c8 goes to c4 and back to c8, and on move 24 it takes White's rook on c1. Black's other rook, from h8, goes to g8 on move 27, then to c8 on move 38, and to h8 on move 39. Notice how the rooks move between files.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Now the result. The catalog records the game as 0-1, and says that Saint-Amant resigned. The score ends after Black's 39th move, the rook to h8, and the final position is not checkmate. Inference: Saint-Amant resigned, as the catalog says, but the score itself does not say why.</p>
+<p>The catalog lists this game as number 53.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Daniel again, and this time we play. You hear five of the best moves of the stretch, and you decide which is your favourite.</p>
+<p>One: the pawn to d4 (13.d4).<br>
+Two: the pawn to g5 (17...g5).<br>
+Three: the pawn to d5 (33.d5).<br>
+Four: the queen to c3, check (34.Qc3+).<br>
+Five: the queen to h4, check (37...Qh4+).</p>
+<p>Which is your favourite?</p>
+<p>Result, kept for the end: Black won, 0-1.</p>
+<p>For the full explanation, with candidate moves and hints, go back to Part One.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="60-tal-fischer-1962-curacao.html">Previous study</a></li><li><a href="62-atwood-philidor-1794.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

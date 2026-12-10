@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 67: Two Knights Against a Rook, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="66-steinitz-chigorin-1892-game4.html">Previous study</a></li><li><a href="68-firouzja-ding-2024.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 67: Two Knights Against a Rook</h1>
+<p>D Gukesh versus Wei Yi, Chess Olympiad, Budapest, 2024, round 7<br>
+Event: 45th Chess Olympiad, Budapest, 18 September 2024, round 7 (the file gives the round as 7.1)<br>
+Theme: a queenless ending, two knights against a rook, a rook on the c-file and the b-file, kings in the centre, and knight checks<br>
+Stretch covered: moves 40 to 59 (20 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the PGN Mentor file for Gukesh (Event "45th Olympiad 2024", round 7.1, Date 2024.09.18, ECO B50). The catalog records second full scores from mansubat.com and chessmoments.com, and says that a script comparison found all 159 half-moves identical to the PGN Mentor score. The catalog also says that Wikipedia lists this game as a notable Gukesh game. Every bracketed sequence in this file was replayed move by move with python-chess. No engine analysis is used, no annotator is quoted, and anything about why a move was chosen, or what the players thought, is marked as inference.</p>
+<p>How to use this file: Part One is the full study, with candidate moves and hints. Part Two is a short fun mode. Every move is spoken first, with the notation in brackets. Pause at each list of candidates before you hear the real move. The result is kept for the end of Part One.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Budapest, 2024. The Chess Olympiad. D Gukesh, playing for India, is White against Wei Yi, playing for China.</p>
+<p>The players. D Gukesh, with White, was born on 29 May 2006, and he became world champion in 2024. Wei Yi, with Black, is a Chinese grandmaster. I have not checked more about him for this study.</p>
+<p>Why this game. It is a game from the 2020s, and it is an ending in which White has two knights against Black's rook. The stretch runs from move 40, when White's knight goes to d6, to move 59, when Black's king goes to e5.</p>
+<p>How to listen. After every move, ask three questions. Where are the knights? Where is the rook? And where are the kings?</p>
+<p>Psychology. My sources do not record what either player felt. Inference: in an ending with two knights against a rook, the side with the knights often tries to bring them together, and the side with the rook tries to keep them apart.</p>
+<p>The opening, at medium length. White plays the pawn to e4 (1.e4). Black plays the pawn to c5 (1...c5). White plays the knight to f3 (2.Nf3). Black plays the pawn to d6 (2...d6). White plays the knight to c3 (3.Nc3). Black plays the knight to f6 (3...Nf6). White plays the bishop to e2 (4.Be2). Black plays the pawn to e5 (4...e5). White plays the bishop to c4 (5.Bc4). Black plays the bishop to e7 (5...Be7). White plays the pawn to d3 (6.d3). Black plays the knight to c6 (6...Nc6). White plays the bishop to g5 (7.Bg5). Black plays castles on the king's side (7...O-O). White plays the bishop takes f6 (8.Bxf6). Black plays the bishop takes f6 (8...Bxf6). White plays the knight to d5 (9.Nd5). Black plays the bishop to e6 (9...Be6). White plays the queen to d2 (10.Qd2). Black plays the pawn to a6 (10...a6). White plays castles on the king's side (11.O-O). Black plays the pawn to b5 (11...b5). White plays the bishop to b3 (12.Bb3). Black plays the king to h8 (12...Kh8). White plays the pawn to a3 (13.a3). Black plays the rook to b8 (13...Rb8). White plays the pawn to h3 (14.h3). Black plays the pawn to g6 (14...g6). White plays the pawn to c3 (15.c3). Black plays the bishop to g7 (15...Bg7). White plays the bishop to a2 (16.Ba2). Black plays the pawn to f5 (16...f5). White plays the knight to g5 (17.Ng5). Black plays the bishop to g8 (17...Bg8). White plays the pawn from the e-file takes f5 (18.exf5). Black plays the pawn from the g-file takes f5 (18...gxf5). White plays the pawn to f4 (19.f4). Black plays the pawn to c4 (19...c4). White plays the pawn from the d-file takes c4 (20.dxc4). Black plays the pawn from the b-file takes c4 (20...bxc4). White plays the bishop takes c4 (21.Bxc4). Black plays the pawn from the e-file takes f4 (21...exf4). White plays the knight to f3 (22.Nf3). Black plays the knight to a5 (22...Na5). White plays the bishop to a2 (23.Ba2). Black plays the knight to b3 (23...Nb3). White plays the bishop takes b3 (24.Bxb3). Black plays the rook takes b3 (24...Rxb3). White plays the knight takes f4 (25.Nxf4). Black plays the queen to b6, check (25...Qb6+). White plays the rook to f2 (26.Rf2). Black plays the rook to b8 (26...Rb8). White plays the rook to d1 (27.Rd1). Black plays the rook takes b2 (27...Rxb2). White plays the queen takes b2 (28.Qxb2). Black plays the queen takes b2 (28...Qxb2). White plays the rook takes b2 (29.Rxb2). Black plays the rook takes b2 (29...Rxb2). White plays the rook takes d6 (30.Rxd6). Black plays the pawn to a5 (30...a5). White plays the rook to d8 (31.Rd8). Black plays the bishop takes c3 (31...Bxc3). White plays the knight to d5 (32.Nd5). Black plays the rook to b1, check (32...Rb1+). White plays the king to f2 (33.Kf2). Black plays the rook to d1 (33...Rd1). White plays the rook takes g8, check (34.Rxg8+). Black plays the king takes g8 (34...Kxg8). White plays the knight takes c3 (35.Nxc3). Black plays the rook to c1 (35...Rc1). White plays the knight to b5 (36.Nb5). Black plays the rook to c2, check (36...Rc2+). White plays the king to f1 (37.Kf1). Black plays the king to f7 (37...Kf7). White plays the knight from the f-file to d4 (38.Nfd4). Black plays the rook to c1, check (38...Rc1+). White plays the king to e2 (39.Ke2). Black plays the king to f6 (39...Kf6). We are at move 40.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>We are after Black's 39th move, the king to f6. White to play move 40.</p>
+<p>White's pieces:</p>
+<ul><li>King on e2.</li><li>Knights on b5 and d4, 2 in all.</li><li>Pawns on a3, g2 and h3, 3 in all.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on f6.</li><li>Rook on c1.</li><li>Pawns on a5, f5 and h7, 3 in all.</li></ul>
+<p>Material: White has 9 points and Black has 8 points. White is 1 point ahead.</p>
+<p>The kings. White's king is on e2, and Black's king is on f6. Both kings are in the centre.</p>
+<p>The pieces. White has two knights, on b5 and d4. Black has one rook, on c1.</p>
+<p>The pawns. White has three pawns, on a3, g2 and h3. Black has three pawns, on a5, f5 and h7.</p>
+<p>Plans for White: use the two knights and the king together. Plans for Black: use the rook to attack White's pawns, and keep the king active.</p>
+<p>Plan health check. White has one point more than Black. Each side has three pawns, and White has two knights, worth six points, against Black's rook, worth five points.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 40, White.</p>
+<p>Candidates. White could play the knight to d6. White could also play the knight takes f5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to d6 (40.Nd6).</p>
+<p>Move 40, Black.</p>
+<p>Candidates. Black could play the rook to c3. Black could also play the rook to a1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to c3 (40...Rc3).</p>
+<p>Move 41, White.</p>
+<p>Candidates. White could play the knight from the sixth rank to b5. White could also play the knight from the sixth rank takes f5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight from the sixth rank to b5 (41.N6b5).</p>
+<p>Move 41, Black.</p>
+<p>Candidates. Black could play the rook to c1. Black could also play the rook to g3. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to c1 (41...Rc1).</p>
+<p>Move 42, White.</p>
+<p>Candidates. White could play the king to e3. White could also play the knight takes f5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to e3 (42.Ke3).</p>
+<p>Move 42, Black.</p>
+<p>Candidates. Black could play the rook to g1. Black could also play the rook to e1, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to g1 (42...Rg1).</p>
+<p>Move 43, White.</p>
+<p>Candidates. White could play the king to f2. White could also play the knight takes f5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to f2 (43.Kf2).</p>
+<p>Move 43, Black.</p>
+<p>Candidates. Black could play the rook to c1. Black could also play the rook takes g2, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to c1 (43...Rc1).</p>
+<p>Move 44, White.</p>
+<p>Candidates. White could play the knight to e2. White could also play the knight takes f5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to e2 (44.Ne2).</p>
+<p>Move 44, Black.</p>
+<p>Candidates. Black could play the rook to b1. Black could also play the rook to a1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to b1 (44...Rb1).</p>
+<p>Move 45, White.</p>
+<p>Candidates. White could play the knight from the b-file to c3. White could also play the knight to g1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight from the b-file to c3 (45.Nbc3).</p>
+<p>Move 45, Black.</p>
+<p>Candidates. Black could play the rook to b3. Black could also play the rook to a1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to b3 (45...Rb3).</p>
+<p>Move 46, White.</p>
+<p>Candidates. White could play the pawn to a4. White could also play the knight to d5, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to a4 (46.a4).</p>
+<p>Move 46, Black.</p>
+<p>Candidates. Black could play the king to e5. Black could also play the rook takes c3. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to e5 (46...Ke5).</p>
+<p>Move 47, White.</p>
+<p>Candidates. White could play the pawn to g3. White could also play the knight to c1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to g3 (47.g3).</p>
+<p>Move 47, Black.</p>
+<p>Candidates. Black could play the rook to b6. Black could also play the rook takes c3. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to b6 (47...Rb6).</p>
+<p>Move 48, White.</p>
+<p>Candidates. White could play the king to e3. White could also play the knight to c1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to e3 (48.Ke3).</p>
+<p>Move 48, Black.</p>
+<p>Candidates. Black could play the rook to b4. Black could also play the pawn to f4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to b4 (48...Rb4).</p>
+<p>Move 49, White.</p>
+<p>Candidates. White could play the king to d3. White could also play the knight to c1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to d3 (49.Kd3).</p>
+<p>Move 49, Black.</p>
+<p>Candidates. Black could play the pawn to h6. Black could also play the rook to d4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the pawn to h6 (49...h6).</p>
+<p>Move 50, White.</p>
+<p>Candidates. White could play the king to e3. White could also play the knight to c1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to e3 (50.Ke3).</p>
+<p>Move 50, Black.</p>
+<p>Candidates. Black could play the rook to b3. Black could also play the rook to e4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to b3 (50...Rb3).</p>
+<p>Move 51, White.</p>
+<p>Candidates. White could play the king to d3. White could also play the knight to c1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to d3 (51.Kd3).</p>
+<p>Move 51, Black.</p>
+<p>Candidates. Black could play the rook to b4. Black could also play the rook takes c3, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to b4 (51...Rb4).</p>
+<p>Move 52, White.</p>
+<p>Candidates. White could play the knight to g1. White could also play the knight to c1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to g1 (52.Ng1).</p>
+<p>Move 52, Black.</p>
+<p>Candidates. Black could play the rook to b8. Black could also play the rook to d4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to b8 (52...Rb8).</p>
+<p>Move 53, White.</p>
+<p>Candidates. White could play the knight to f3, check. White could also play the knight to d1. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to f3, check (53.Nf3+).</p>
+<p>Move 53, Black.</p>
+<p>Candidates. Black could play the king to f6. Black could also play the king to d6. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to f6 (53...Kf6).</p>
+<p>Move 54, White.</p>
+<p>Candidates. White could play the knight to d4. White could also play the knight to e4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to d4 (54.Nd4).</p>
+<p>Move 54, Black.</p>
+<p>Candidates. Black could play the rook to d8. Black could also play the rook to b2. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to d8 (54...Rd8).</p>
+<p>Move 55, White.</p>
+<p>Candidates. White could play the king to e3. White could also play the knight to e4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to e3 (55.Ke3).</p>
+<p>Move 55, Black.</p>
+<p>Candidates. Black could play the rook to c8. Black could also play the rook takes d4. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to c8 (55...Rc8).</p>
+<p>Move 56, White.</p>
+<p>Candidates. White could play the king to d3. White could also play the knight to e4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to d3 (56.Kd3).</p>
+<p>Move 56, Black.</p>
+<p>Candidates. Black could play the rook to d8. Black could also play the rook takes c3, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to d8 (56...Rd8).</p>
+<p>Move 57, White.</p>
+<p>Candidates. White could play the knight to e2. White could also play the knight to e4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to e2 (57.Ne2).</p>
+<p>Move 57, Black.</p>
+<p>Candidates. Black could play the rook to b8. Black could also play the rook takes d4, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to b8 (57...Rb8).</p>
+<p>Move 58, White.</p>
+<p>Candidates. White could play the knight to f4. White could also play the knight takes f5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to f4 (58.Nf4).</p>
+<p>Move 58, Black.</p>
+<p>Candidates. Black could play the rook to b1. Black could also play the rook to b2. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the rook to b1 (58...Rb1).</p>
+<p>Move 59, White.</p>
+<p>Candidates. White could play the knight to d5, check. White could also play the knight to h5, check. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the knight to d5, check (59.Nd5+).</p>
+<p>Move 59, Black.</p>
+<p>Candidates. Black could play the king to e5. Black could also play the king to g5. Hint: pause and choose before you hear the real move.</p>
+<p>The real move: the king to e5 (59...Ke5).</p>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>We are after Black's 59th move, the king to e5.</p>
+<p>White's pieces:</p>
+<ul><li>King on d3.</li><li>Knights on d4 and d5, 2 in all.</li><li>Pawns on a4, g3 and h3, 3 in all.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on e5.</li><li>Rook on b1.</li><li>Pawns on a5, f5 and h6, 3 in all.</li></ul>
+<p>Material: White has 9 points and Black has 8 points. White is 1 point ahead.</p>
+<p>The kings. White's king is on d3, and Black's king is on e5. Both kings are in the centre.</p>
+<p>The pieces. White has two knights, on d4 and d5. Black has one rook, on b1.</p>
+<p>The pawns. White has three pawns, on a4, g3 and h3. Black has three pawns, on a5, f5 and h6.</p>
+<p>What could happen next? Inference: White may try to use the knights together with the king, and Black may try to use the rook against White's pawns.</p>
+<p>A review of the knights. White's knights start on b5 and d4. The knight from b5 goes to d6 on move 40, back to b5 on move 41, and to c3 on move 45. It stays on c3 until move 57, when it goes to e2, then to f4 on move 58, and then to d5 on move 59. The knight from d4 goes to e2 on move 44, then to g1 on move 52, then to f3 on move 53, and then to d4 on move 54, where it stays. At the end of the stretch, the knights are on d4 and d5, side by side.</p>
+<p>A review of Black's rook. Black's rook starts on c1. It goes to c3, back to c1, then to g1, back to c1, then to b1, then to b3, then to b6, then to b4, then to b3 and b4 again, then to b8, d8, c8, d8, b8 and b1. The rook moves a great deal, and it attacks White's pawns and knights from different sides.</p>
+<p>A review of the kings. White's king goes from e2 to e3, then to f2, then to e3, then to d3, then to e3, and then to d3. Black's king goes from f6 to e5, then to f6, and then to e5. Both kings stay in the centre.</p>
+<p>Listening exercise on the checks. Find the moves that give check in the stretch. They are: the knight to f3 (53.Nf3+), and the knight to d5 (59.Nd5+).</p>
+<p>A note on two knights against a rook. Two knights are worth six points, and a rook is worth five points. So White has one point more. But the rook can move across the whole board in one move, while the knights move in short jumps. Inference: the knights need to work together and to be supported by the king.</p>
+<p>A note on the pawns. At the start of the stretch, White has pawns on a3, g2 and h3, and Black has pawns on a5, f5 and h7. At the end of the stretch, White has pawns on a4, g3 and h3, and Black has pawns on a5, f5 and h6. White's pawn went from a3 to a4 on move 46, and from g2 to g3 on move 47. Black's pawn went from h7 to h6 on move 49. No pawn is taken in the stretch.</p>
+<p>Teaching pointer: when there are few pieces left, count the pawns on each side of the board. Here each side has one pawn on the queen's side, on the a-file, and two pawns on the king's side. Ask yourself which side can use its pawns, and which side must defend them.</p>
+<p>Listening exercise on the rook and the knights. As you listen, try to picture the rook on the b-file, moving up and down between b1, b3, b4, b6 and b8. Then picture the two knights coming together on d4 and d5. Ask yourself which side has the more harmonious pieces at the end of the stretch.</p>
+<p>A note on the title. The title of this study is two knights against a rook. That is the balance of pieces throughout the stretch, because no piece is taken between move 40 and move 59.</p>
+<p>A final thought for this stretch. Endings with two knights against a rook are unusual, and they reward patient play. Watch how often White's king moves, and how often Black's rook moves. Inference: both sides are looking for the right moment to change the position, and neither side wants to give the other an easy target.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Now the result. The catalog records the game as 1-0. The stretch ends after Black's 59th move, the king to e5, and the game goes on until move 80. Inference: White's two knights and king worked together well enough to win, but I do not go into the later moves here.</p>
+<p>The catalog lists this game as number 127.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Daniel again, and this time we play. You hear five of the best moves of the stretch, and you decide which is your favourite.</p>
+<p>One: the knight to d6 (40.Nd6).<br>
+Two: the knight from the sixth rank to b5 (41.N6b5).<br>
+Three: the knight to f3, check (53.Nf3+).<br>
+Four: the knight to d4 (54.Nd4).<br>
+Five: the knight to d5, check (59.Nd5+).</p>
+<p>Which is your favourite?</p>
+<p>Result, kept for the end: White won, 1-0.</p>
+<p>For the full explanation, with candidate moves and hints, go back to Part One.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="66-steinitz-chigorin-1892-game4.html">Previous study</a></li><li><a href="68-firouzja-ding-2024.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>
