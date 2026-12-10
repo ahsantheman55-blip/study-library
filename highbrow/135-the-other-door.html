@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>135. The Other Door, Highbrow Study Segments</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Highbrow index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="134-the-claim-in-the-margin.html">Previous piece</a></li><li><a href="136-the-twitch-of-the-frog.html">Next piece</a></li></ul></nav></header>
+<main id="main">
+<h1>135. The Other Door</h1>
+<p>Fields joined: probability, psychology, statistics, philosophy</p>
+<p>Estimated length 10.5 minutes, 1503 spoken words, 4 sound cues. Sound cue lines are in square brackets and are not spoken.</p>
+<h2 id="jump">Jump to</h2>
+<ul><li><a href="#opening">Opening</a></li><li><a href="#section-1-a-letter-a-column-and-a-storm">Section 1: A letter, a column and a storm</a></li><li><a href="#section-2-three-doors-built-by-ear">Section 2: Three doors, built by ear</a></li><li><a href="#section-3-the-assumptions-matter">Section 3: The assumptions matter</a></li><li><a href="#section-4-a-million-doors">Section 4: A million doors</a></li><li><a href="#section-5-conditional-probability-and-bayes">Section 5: Conditional probability and Bayes</a></li><li><a href="#open-questions-to-carry-away">Open questions to carry away</a></li><li><a href="#closing">Closing</a></li><li><a href="#sources">Sources checked notes</a></li></ul>
+<h2 id="opening">Opening</h2>
+<p>You are on a game show. In front of you are three closed doors. Behind one is a car. Behind the other two are goats. You pick a door, say door number one. The host, who knows what is behind each door, opens another door, say door number three, and shows you a goat. Then he asks: do you want to switch to door number two? Should you switch, stay, or does it make no difference? Most people feel that with two doors left, the chances are even, one half each. But the surprising answer, under the usual assumptions, is that switching doubles your chance of winning, from one in three to two in three. This piece asks why our intuition fails here, how information changes probability, and why even experts argued fiercely about a puzzle from a television show.</p>
+<p class="cue">[SOUND: a game show audience murmuring, a door handle turning, then the bleat of a goat, 7 seconds]</p>
+<h2 id="section-1-a-letter-a-column-and-a-storm">Section 1: A letter, a column and a storm</h2>
+<p>The problem was originally posed in 1975 in a letter by the statistician Steve Selvin to the journal The American Statistician. It became famous in 1990, when a reader, Craig Whitaker, wrote to Marilyn vos Savant, who wrote the column Ask Marilyn in Parade magazine. She answered that the contestant should switch.</p>
+<p>Many readers refused to believe her. Thousands of letters arrived, some from people with advanced degrees, insisting that she was wrong and that the odds were fifty-fifty. The controversy made the problem famous around the world.</p>
+<p>The problem is named after Monty Hall, the original host of the American game show Let's Make a Deal, although the actual show did not follow exactly the rules assumed in the puzzle.</p>
+<h2 id="section-2-three-doors-built-by-ear">Section 2: Three doors, built by ear</h2>
+<p>Let us build the reasoning by ear, using the simplest approach: list all the possibilities.</p>
+<p>Suppose the car is equally likely to be behind any of the three doors, and you always start by picking door one. Suppose also that the host always opens a door with a goat, and if he has a choice, he picks at random.</p>
+<p>Case one: the car is behind door one, which you picked. This happens one time in three. The host can open either of the other two doors, both goats. If you switch, you get the other goat. You lose.</p>
+<p>Case two: the car is behind door two. This happens one time in three. The host must open door three, the goat. If you switch, you move to door two and win the car.</p>
+<p>Case three: the car is behind door three. This happens one time in three. The host must open door two. If you switch, you move to door three and win the car.</p>
+<p>So in two of the three equally likely cases, switching wins. In one, it loses. Switching wins two times in three.</p>
+<p>Another way to see it: when you first choose, you have a one in three chance of picking the car. So there is a two in three chance that the car is behind one of the other two doors. The host then opens one of those other doors to reveal a goat. The two in three chance has not disappeared. It is now concentrated on the one remaining unopened door that you did not pick. So that door has a two in three chance, and yours still has one in three.</p>
+<p class="cue">[SOUND: three doors in turn, a knock on each, then one door creaking open, followed by a goat bleat, 8 seconds]</p>
+<h2 id="section-3-the-assumptions-matter">Section 3: The assumptions matter</h2>
+<p>The answer depends on assumptions about how the host behaves. The standard assumptions are: the host always opens a different door from the contestant, always reveals a goat, and offers the switch.</p>
+<p>But imagine a different host, who opens a door at random, and happens to reveal a goat. In that case, the information is different, and the probabilities can change. If the host sometimes opens the door with the car, or does not always offer the switch, the calculation must be redone.</p>
+<p>So part of the puzzle is understanding what the host's behaviour tells you. In the standard version, the host's choice is deliberate and informed. He knows where the car is and avoids it. That is why his action adds information.</p>
+<p>There is also a difference between switching and choosing at random between the two remaining doors. If, after the host opens a door, you forget which door you first picked and simply choose one of the two closed doors at random, your chance is one half. Switching is not the same as a fresh random choice, because switching uses the memory of your first choice and the host's action.</p>
+<p>There is another illuminating case: the host who does not know where the car is. Suppose the host opens a door at random, and by luck it has a goat behind it. Now, given that the host happened to reveal a goat, what is the chance that switching wins? It turns out to be one half. The reveal no longer carries the same information, because it was not guided by knowledge. This shows that the value of the host's action lies in the fact that it is deliberate. The same visible event, a door opening to show a goat, can mean different things depending on the process behind it.</p>
+<h2 id="section-4-a-million-doors">Section 4: A million doors</h2>
+<p>Marilyn vos Savant offered a vivid illustration. Suppose there are a million doors, and you pick door number one. The host, who knows where the prize is, opens all the other doors except one, say door number 777,777, always avoiding the prize. Would you switch? Most people see immediately that you should. Your first pick had one chance in a million of being right. The host has effectively pointed to the only other door that might hide the prize, gathering all the remaining probability onto it.</p>
+<p>This extreme version makes the logic clear. The three door version is the same logic in miniature, but the numbers are close enough that intuition is less helpful. With three doors, one third and two thirds do not feel very different, and the symmetry of two closed doors suggests equality.</p>
+<p>The psychology of the error is interesting. People tend to treat the two remaining doors as symmetric, ignoring the history of how they came to be the remaining ones. But probability often depends on the process that generated the situation, not just on the final appearance.</p>
+<p class="cue">[SOUND: a rapid flutter of many doors opening one after another, like a long run of cards falling, ending with one door left closed, 7 seconds]</p>
+<h2 id="section-5-conditional-probability-and-bayes">Section 5: Conditional probability and Bayes</h2>
+<p>The Monty Hall problem is an example of conditional probability: the probability of something given that we know something else. The host's reveal is new information, and it changes the probabilities of the remaining possibilities, but not uniformly.</p>
+<p>It is closely related to Bayes' theorem, which describes how to update probabilities in the light of evidence. In Bayesian terms, you start with a prior probability of one third for each door. Then you observe which door the host opens, and update. The result is one third for your door and two thirds for the other closed door.</p>
+<p>The problem also shows how easy it is to misdescribe a situation. Many incorrect solutions begin by assuming that the host's choice is random, or by ignoring that the host never opens the contestant's door. The mathematical answer is clear once the assumptions are stated precisely. Much of the controversy came from different people imagining different rules.</p>
+<p>Simulations help. You can play the game many times, sometimes switching and sometimes staying, and count the wins. Over many trials, switching wins about twice as often as staying. This is a case where experiment can settle an argument that intuition cannot. You do not need a television studio. Three cups and a hidden coin, with a friend who knows where the coin is and always lifts a cup that is empty, will do. After twenty or thirty rounds, the pattern usually becomes clear: switching wins more often. Seeing the counts accumulate is often more persuasive than following the logic, because it lets the numbers speak for themselves, round after round.</p>
+<h2 id="open-questions-to-carry-away">Open questions to carry away</h2>
+<p>First, why do we find it so hard to accept that switching is better, even after seeing the reasoning? Second, how much of the controversy was about mathematics, and how much about unstated assumptions? Third, when does new information change our probabilities, and when does it leave them unchanged? Fourth, are there situations in everyday life where we ignore the history of how a choice arose, and treat options as symmetric when they are not?</p>
+<h2 id="closing">Closing</h2>
+<p>Three doors, a car, two goats, and a host who knows the secret. A simple question, and an answer that contradicts a strong intuition. The other door, the one you did not pick and the host did not open, carries two thirds of the chance. The Monty Hall problem is a lesson in humility about probability. It shows that our sense of fairness and symmetry can mislead us, that information can be hidden in the choices of others, and that careful reasoning, and sometimes patient experiment, can reveal what intuition misses.</p>
+<p class="cue">[SOUND: a door swinging open, a crowd cheering, then the sound fades, 6 seconds]</p>
+<h2 id="sources">Sources checked and production notes (not spoken)</h2>
+<p>SOURCES CHECKED (not spoken; reference notes for production only)</p>
+<ul><li>Monty Hall problem (Wikipedia, read this session): brain teaser based on Let's Make a Deal, named after Monty Hall; originally posed in a letter by Steve Selvin to The American Statistician in 1975; famous from Craig F. Whitaker's letter quoted in and solved by Marilyn vos Savant's Ask Marilyn column in Parade 1990; switching probability 2/3, staying 1/3; contestant picks door 1, host opens door 3 with goat; initial 2/3 chance car behind one of unchosen doors, concentrated on remaining unopened unchosen door; probabilities depend on assumptions about host and contestant; switching differs from choosing at random between remaining doors; Savant's million doors and door 777,777 illustration; many readers refused to believe switching beneficial</li><li>Recalled from memory and flagged: the ignorant host variant giving one half (standard result, recalled); thousands of letters including from PhD holders (widely reported); the actual show did not follow the puzzle's rules exactly (standard caveat); simulation over many trials (standard); relation to Bayes' theorem (standard)</li><li>Contested: none major in the mathematics under standard assumptions; disputes concern assumptions and presentation</li><li>Overlap note: grep of pieces 1 to 128 found no mention of the Monty Hall problem, vos Savant or Selvin. Near misses: 16 (Learning from the Sunrise) and 62 (The Weight of Words and Numbers) discuss Bayesian reasoning, so 135 mentions Bayes only briefly</li></ul>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Highbrow index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="134-the-claim-in-the-margin.html">Previous piece</a></li><li><a href="136-the-twitch-of-the-frog.html">Next piece</a></li></ul></nav></footer>
+</body>
+</html>
