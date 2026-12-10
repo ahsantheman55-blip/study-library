@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 50: The Pawn Taken in Passing, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="49-ider-hou-2017.html">Previous study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 50: The Pawn Taken in Passing</h1>
+<p>Ding Liren versus Gukesh Dommaraju, World Championship match, Singapore, 2024, game 14<br>
+Event: World Chess Championship match, Singapore, 2024, game 14 (the file calls the event "WCh 2024", dated 12 December 2024)<br>
+Theme: the Reti Opening, a pawn taken in passing, the queens traded on the b-file, a rook on the eighth rank, bishops of the same colour, a rook that gives check on the back rank, and a pawn pushed to g4<br>
+Stretch covered: moves 26 to 45 (20 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the PGN Mentor file for Gukesh Dommaraju (Event "WCh 2024", Site Singapore SIN, Round 14.1, Date 2024.12.12, ECO A08), and two further web scores, from chessopeningscores.com and chessmoments.com, which the catalog records as identical to the PGN Mentor score for all 116 half-moves. The event name and the date come from the PGN Mentor header. Background is paraphrased from the English Wikipedia articles on Ding Liren and Gukesh Dommaraju. Every bracketed sequence in this file was replayed move by move with python-chess. No engine analysis is used, no annotator is quoted, and anything about why a move was chosen, or what the players thought, is marked as inference.</p>
+<p>How to use this file: Part One is the full study, with candidate moves and hints. Part Two is a short fun mode. Every move is spoken first, with the notation in brackets. Pause at each list of candidates before you hear the real move. The result is kept for the end of Part One.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Singapore, December 2024. A fourteen-game match for the World Chess Championship, and we are at game 14.</p>
+<p>The players. Ding Liren, with White, was born in Wenzhou, China, on 24 October 1992. According to the Wikipedia article, he became world champion in 2023, after a tie-break against Ian Nepomniachtchi. The same article says that before the 2024 match he was widely seen as an underdog. Gukesh Dommaraju, with Black, was born in Chennai, India, on 29 May 2006, so he is eighteen. The Wikipedia article says that he became a grandmaster at the age of twelve, and that he won the Candidates Tournament in April 2024, the youngest winner of that event. The ratings in the file header for this game are 2728 for Ding and 2783 for Gukesh.</p>
+<p>Why this game. It is a study in simplification. The position begins with queens and rooks on the board, and within five moves the queens are gone, and soon afterwards one pair of rooks has gone too. What is left is a rook and a bishop on each side, and a single extra pawn. The question for the rest of the stretch is how much that pawn is worth.</p>
+<p>How to listen. After every move, ask three questions. Which pieces are attacked, and which are protected? Which trades help the side with the extra pawn, and which help the side without it? And where are the kings, because in an ending the king is a piece.</p>
+<p>Psychology. My sources do not record what either player felt. Inference: the young challenger may be happy to play solid chess and wait, while the champion may feel a need to keep asking questions.</p>
+<p>The opening, at medium length. White plays the knight to f3 (1.Nf3), and Black the pawn to d5 (1...d5). White plays the pawn to g3 (2.g3), Black the pawn to c5 (2...c5), and White the bishop to g2 (3.Bg2). That is the Reti Opening, code A08 in the file, in which White develops the kingside first and strikes at the centre later. Black plays the knight to c6 (3...Nc6), White the pawn to d4 (4.d4), and Black the pawn to e6 (4...e6). White castles (5.O-O), and Black takes on d4 (5...cxd4). White takes back with the knight (6.Nxd4), and Black plays the knight from g8 to e7 (6...Nge7). White plays the pawn to c4 (7.c4), and Black takes the knight on d4 (7...Nxd4). White takes back with the queen (8.Qxd4), and Black plays the knight to c6 (8...Nc6), attacking the queen. White retreats the queen to d1 (9.Qd1), and Black pushes the pawn to d4 (9...d4). White plays the pawn to e3 (10.e3), and Black the bishop to c5 (10...Bc5). White takes on d4 (11.exd4), and Black takes back with the bishop (11...Bxd4). White plays the knight to c3 (12.Nc3), and Black castles (12...O-O). White plays the knight to b5 (13.Nb5), and Black retreats the bishop to b6 (13...Bb6). White plays the pawn to b3 (14.b3), Black the pawn to a6 (14...a6), White retreats the knight to c3 (15.Nc3), Black brings the bishop back to d4 (15...Bd4), and White plays the bishop to b2 (16.Bb2). Black plays the pawn to e5 (16...e5), White the queen to d2 (17.Qd2), and Black the bishop to e6 (17...Be6). White plays the knight to d5 (18.Nd5), and Black the pawn to b5 (18...b5). White takes on b5 (19.cxb5), and Black takes back with the a-pawn (19...axb5).</p>
+<p>Now comes a run of exchanges. White plays the knight to f4 (20.Nf4), and Black takes it with the pawn (20...exf4). White takes the knight on c6 with the bishop from g2 (21.Bxc6), and Black takes the bishop on b2 with the bishop (21...Bxb2). White takes back with the queen (22.Qxb2). Each side now has a queen, two rooks and a bishop, and no knights. Black plays the rook to b8 (22...Rb8), White the rook from f1 to d1 (23.Rfd1), Black the queen to b6 (23...Qb6), and White the bishop to f3 (24.Bf3). Black takes the pawn on g3 (24...fxg3), and White takes back with the h-pawn (25.hxg3). Black pushes the pawn to b4 (25...b4). We are at move 26.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>We are after Black's 25th move, the pawn to b4. White to play move 26.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1.</li><li>Queen on b2.</li><li>Rooks on a1 and d1.</li><li>Bishop on f3.</li><li>Pawns on a2, b3, f2 and g3, four in all.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8.</li><li>Queen on b6.</li><li>Rooks on b8 and f8.</li><li>Bishop on e6.</li><li>Pawns on b4, f7, g7 and h7, four in all.</li></ul>
+<p>Material: each side has a queen, two rooks, a bishop and four pawns. In points, 26 each. The material is level.</p>
+<p>The bishops. Both bishops move on the light squares. White's bishop on f3 and Black's bishop on e6 are bishops of the same colour. This matters in endings, because the two bishops can never attack each other.</p>
+<p>The pawns. On the queenside, White has pawns on a2 and b3, and Black has a pawn on b4. Black's pawn on b4 is not attacked, and it is protected by the queen on b6. White's pawn on b3 is attacked by the bishop on e6, and protected twice, by the pawn on a2 and the queen on b2. On the kingside, White has pawns on f2 and g3, and Black has pawns on f7, g7 and h7. The c-file, the d-file and the e-file are open, because no pawns stand on them.</p>
+<p>The pin. White's pawn on f2 is pinned to its king by Black's queen on b6, along the diagonal from b6 to g1. The pawn is attacked by the queen and protected twice, by the king on g1 and the queen on b2.</p>
+<p>The kings. Both kings are on their castled squares, g1 and g8, with pawns in front of them on the f-file and g-file. Black's king also has the pawn on h7.</p>
+<p>Plans for White: use the open files for the rooks, keep the queenside pawns safe, and look for active squares for the bishop. Plans for Black: keep the pawn on b4, use the queen and the bishop against White's queenside pawns, and, if the queens come off, make use of the kingside pawns.</p>
+<p>Plan health check. Both plans are healthy. The position is balanced, and much depends on whether the queens stay on the board.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 26, White.</p>
+<p>Candidates. White could push the pawn to a4, or to a3. White could move the queen, or a rook to one of the open files. Hint: one pawn move goes two squares forward and passes the square next to Black's pawn on b4.</p>
+<p>The real move: the pawn to a4 (26.a4). The pawn on b3 has lost a protector, and is now protected only by the queen on b2.</p>
+<p>Move 26, Black. Pivotal.</p>
+<p>Candidates. Black could take the pawn on a4 with the pawn on b4, landing on a3. Black could take the pawn on b3 with the bishop or with the queen. Black could take the pawn on f2 with the queen, with check. Hint: a pawn that has just moved two squares, and landed beside an enemy pawn, may be captured as if it had moved only one square. This is called taking in passing, or en passant.</p>
+<p>The real move: the pawn takes on a3, in passing (26...bxa3). The black pawn lands on a3, and the white pawn on a4 is removed. The pawn on a3 is attacked twice, by the rook on a1 and the queen on b2, and protected by nothing. But it attacks the queen on b2, which is protected by nothing.</p>
+<p>Concept detected: the capture in passing. How was it organised? White's pawn went two squares, from a2 to a4, and Black's pawn stood beside it on b4. How was it enabled? By the rule that lets a pawn capture a pawn that has just passed it. How was it executed? By the move 26...bxa3, which removes White's pawn and puts Black's pawn on a3, where it attacks the queen.</p>
+<p>Move 27, White. Pivotal.</p>
+<p>Candidates. White could take the pawn on a3 with the rook from a1, or with the queen. Hint: one capture removes the pawn and puts a rook on the a-file, which has no pawns on it now.</p>
+<p>The real move: rook takes a3 (27.Rxa3). The queen on b2 is no longer attacked. The rook on a3 also protects the pawn on b3, which is attacked twice, by the queen on b6 and the bishop on e6, and protected twice, by the queen on b2 and the rook on a3. Material is level again: each side has a queen, two rooks, a bishop and three pawns, 25 points each.</p>
+<p>Move 27, Black.</p>
+<p>Candidates. Black could play the pawn to g6, g5 or h6. Hint: one pawn move makes room for the king.</p>
+<p>The real move: the pawn to g6 (27...g6). The pawn on g6 is protected by the pawns on f7 and h7.</p>
+<p>Move 28, White.</p>
+<p>Candidates. White could play the queen to d4, c3, e5 or f6. Hint: one queen move puts the queen in the centre, where it attacks Black's queen on b6 and offers a trade of queens.</p>
+<p>The real move: queen to d4 (28.Qd4). The queen attacks Black's queen on b6. Black's queen is protected by the rook on b8. White's queen on d4 is attacked by the queen on b6, and protected by the rook on d1. White's queen has left b2, so the pawn on b3 is now protected only by the rook on a3, and it is attacked twice, by the queen on b6 and the bishop on e6.</p>
+<p>Move 28, Black.</p>
+<p>Candidates. Black could take the queen on d4 with the queen. Black could play the queen to b5, c5 or a5. Hint: one queen move steps aside along the b-file, stays in front of its own rook, and keeps attacking the pawn on b3.</p>
+<p>The real move: queen to b5 (28...Qb5). The queens no longer attack each other. Black's queen on b5 is protected by the rook on b8, and it attacks the pawn on b3, which is protected by the rook on a3.</p>
+<p>Move 29, White.</p>
+<p>Candidates. White could push the pawn to b4. Hint: one pawn move puts the pawn on b4, where it is protected by the queen on d4 and attacked by the queen on b5.</p>
+<p>The real move: the pawn to b4 (29.b4). The pawn on b4 is attacked once, by the queen on b5, and protected once, by the queen on d4. Inference: White offers the pawn, and if Black takes it, the queens may meet on the same square.</p>
+<p>Move 29, Black. Pivotal.</p>
+<p>Candidates. Black could take the pawn on b4 with the queen. Hint: the queen takes the pawn, and from b4 it attacks the rook on a3, which has no protector.</p>
+<p>The real move: queen takes b4 (29...Qxb4). Black is a pawn ahead for the moment. Black's queen on b4 attacks two White pieces: the queen on d4, along the fourth rank, and the rook on a3, along the diagonal. It is protected by the rook on b8. The rook on a3 is attacked and not protected.</p>
+<p>Move 30, White. Pivotal.</p>
+<p>Candidates. White could take the queen on b4 with the queen. Hint: one capture removes Black's queen, but the White queen that takes its place is then attacked by the rook on b8.</p>
+<p>The real move: queen takes b4 (30.Qxb4). White's queen on b4 is attacked by the rook on b8 and protected by nothing.</p>
+<p>Move 30, Black. The real move: rook takes b4 (30...Rxb4). The queens have left the board.</p>
+<p>Material count. White has two rooks, a bishop and two pawns, 15 points. Black has two rooks, a bishop and three pawns, 16 points. Black is a pawn ahead. All the pawns are on the kingside: White has pawns on f2 and g3, and Black has pawns on f7, g6 and h7. The a-file, b-file, c-file, d-file and e-file are open.</p>
+<p>Concept detected: the queens traded on the b-file. How was it organised? The queens faced each other on the long diagonal and then on the b-file, and White pushed the pawn to b4. How was it enabled? Black took the pawn with the queen, and the queen on b4 was attacked by White's queen. How was it executed? By 30.Qxb4 and 30...Rxb4. White has given a pawn, and the position is now an ending of rooks and bishops.</p>
+<p>Move 31, White. Pivotal.</p>
+<p>Candidates. White could play the rook to a8, a7 or a6. Hint: one rook move goes to the eighth rank, where it attacks Black's rook on f8, and the rook on f8 stands between it and the king on g8.</p>
+<p>The real move: rook to a8 (31.Ra8). The rook attacks the rook on f8. The rook on f8 is pinned to its king, and it is protected by the king on g8. White's rook on a8 is attacked by the rook on f8, and protected by the bishop on f3.</p>
+<p>Move 31, Black.</p>
+<p>Candidates. Black could take the rook on a8 with the rook from f8. Hint: the rook on f8 takes the rook on a8, and the bishop on f3 then attacks the rook that has landed on a8.</p>
+<p>The real move: rook takes a8 (31...Rxa8). Black's rook on a8 is attacked by the bishop on f3 and protected by nothing.</p>
+<p>Move 32, White. The real move: bishop takes a8 (32.Bxa8). One pair of rooks has left the board.</p>
+<p>Material count. White has a rook, a bishop and two pawns, 10 points. Black has a rook, a bishop and three pawns, 11 points. Black is a pawn ahead. The bishops are both on light squares: White's bishop is on a8, and Black's bishop is on e6.</p>
+<p>Move 32, Black.</p>
+<p>Candidates. Black could push the pawn to g5, h6, h5 or f6. Hint: one pawn move gains space on the kingside, where Black has three pawns against two.</p>
+<p>The real move: the pawn to g5 (32...g5).</p>
+<p>Move 33, White.</p>
+<p>Candidates. White could play the bishop from a8 to d5, c6, b7 or e4. Hint: one bishop move puts the bishop in the centre, on d5, where it attacks Black's bishop on e6.</p>
+<p>The real move: bishop to d5 (33.Bd5). The bishop on d5 attacks the bishop on e6, which is protected by the pawn on f7. White's bishop is attacked by the bishop on e6, and protected by the rook on d1.</p>
+<p>Move 33, Black.</p>
+<p>Candidates. Black could take the bishop on d5 with the bishop. Black could move the bishop to f5, g4, c8 or d7. Hint: one bishop move steps off the diagonal, to f5, and leaves White's bishop looking at the pawn on f7.</p>
+<p>The real move: bishop to f5 (33...Bf5). The bishops no longer attack each other. White's bishop on d5 now attacks the pawn on f7, which is protected by the king on g8. The pawn on f7 is pinned to its king.</p>
+<p>Move 34, White.</p>
+<p>Candidates. White could move the rook from d1 to the c-file, the e-file, or along the d-file. Hint: one rook move puts the rook on the open c-file.</p>
+<p>The real move: rook to c1 (34.Rc1). The rook leaves the d-file, so the bishop on d5 is no longer protected by it. The bishop is not attacked.</p>
+<p>Move 34, Black.</p>
+<p>Candidates. Black could move the king to g7, f8 or h8. Hint: one king move brings the king towards the centre and keeps it next to the pawn on f7.</p>
+<p>The real move: king to g7 (34...Kg7). The king on g7 protects the pawn on f7. The pawn on f7 is no longer pinned, because the king has left g8.</p>
+<p>Move 35, White.</p>
+<p>Candidates. White could play the rook to c7, along the seventh rank. White could take the pawn on f7 with the bishop. Hint: one rook move goes to the seventh rank, where it attacks the pawn on f7 a second time.</p>
+<p>The real move: rook to c7 (35.Rc7). The pawn on f7 is attacked twice, by the bishop on d5 and the rook on c7, and protected once, by the king on g7.</p>
+<p>Move 35, Black.</p>
+<p>Candidates. Black could move the bishop to g6, e6 or d7. Hint: one bishop move goes to g6, where it protects the pawn on f7.</p>
+<p>The real move: bishop to g6 (35...Bg6). The pawn on f7 is now protected twice, by the bishop on g6 and the king on g7, and attacked twice.</p>
+<p>Move 36, White.</p>
+<p>Candidates. White could play the rook to c4, c5, c6 or c8. White could take the pawn on f7 with the rook or the bishop, with check, but the pawn is protected twice. Hint: one rook move goes to the fourth rank, where it attacks Black's rook on b4, and Black's rook has no protector.</p>
+<p>The real move: rook to c4 (36.Rc4). Black's rook on b4 is attacked by the rook on c4 and protected by nothing. White's rook on c4 is attacked by the rook on b4, and protected by the bishop on d5. The pawn on f7 is no longer attacked by the rook.</p>
+<p>Move 36, Black. Pivotal.</p>
+<p>Candidates. Black could take the rook on c4 with the rook. Black could play the rook to b1, with check. Hint: one rook move goes to the back rank and gives check to the king on g1, so White must answer the check before thinking about the rook on c4.</p>
+<p>The real move: rook to b1, check (36...Rb1+). The rook gives check along the first rank. Black's rook on b1 is protected by the bishop on g6.</p>
+<p>Move 37, White.</p>
+<p>Candidates. White has only three legal moves: the king to h2, the king to g2, or the rook to c1, which would block the check. Hint: one king move steps off the first rank and stays next to its own pawns.</p>
+<p>The real move: king to g2 (37.Kg2). The check is answered. The king on g2 protects the pawns on f2 and g3, and it is protected by the bishop on d5.</p>
+<p>Move 37, Black.</p>
+<p>Candidates. Black could move the rook along the first rank, to e1, d1, c1 or a1. Hint: one rook move goes to the open e-file.</p>
+<p>The real move: rook to e1 (37...Re1). It stands on the open e-file.</p>
+<p>Move 38, White. The real move: rook to b4 (38.Rb4).</p>
+<p>Move 38, Black.</p>
+<p>Candidates. Black could push the pawn to h5, h6 or g4. Hint: one pawn move gains space on the kingside and is protected by the bishop on g6.</p>
+<p>The real move: the pawn to h5 (38...h5). The pawn on h5 is protected by the bishop on g6.</p>
+<p>Move 39, White. The real move: rook to a4 (39.Ra4).</p>
+<p>Move 39, Black.</p>
+<p>Candidates. Black could move the rook up the e-file, to e5, e4, e3 or e2. Hint: one rook move goes to e5, where the rook attacks White's bishop on d5, and the bishop has no protector.</p>
+<p>The real move: rook to e5 (39...Re5). White's bishop on d5 is attacked by the rook on e5 and protected by nothing.</p>
+<p>Move 40, White.</p>
+<p>Candidates. White could move the bishop away from d5, to f3, c4, b3, e4 or elsewhere. Hint: one bishop move goes to f3, where the bishop is protected by the king on g2 and attacks the pawn on h5.</p>
+<p>The real move: bishop to f3 (40.Bf3). It attacks the pawn on h5, which is protected by the bishop on g6.</p>
+<p>Move 40, Black.</p>
+<p>Candidates. Black could move the king to h6, f6, h7 or f8. Hint: one king move goes to h6, where the king protects the pawn on h5 and the pawn on g5.</p>
+<p>The real move: king to h6 (40...Kh6). The pawn on h5 is now protected twice, by the bishop on g6 and the king on h6.</p>
+<p>Move 41, White. The real move: king to g1 (41.Kg1).</p>
+<p>Move 41, Black. The real move: rook to e6 (41...Re6). The rook is protected by the pawn on f7.</p>
+<p>Move 42, White.</p>
+<p>Candidates. White could move the rook from a4 to c4, or along the a-file. Hint: one rook move goes to c4, on the open c-file, where it looks along the fourth rank towards the kingside.</p>
+<p>The real move: rook to c4 (42.Rc4).</p>
+<p>Move 42, Black. Pivotal.</p>
+<p>Candidates. Black could push the pawn to g4. Hint: one pawn move attacks White's bishop on f3, and the bishop has no protector.</p>
+<p>The real move: the pawn to g4 (42...g4). White's bishop on f3 is attacked by the pawn on g4 and protected by nothing. The pawn on g4 is attacked twice, by the bishop on f3 and the rook on c4, and protected once, by the pawn on h5.</p>
+<p>Move 43, White.</p>
+<p>Candidates. White could move the bishop away, to d5, e4, g2 or elsewhere. Hint: one bishop move goes to d5, where the bishop attacks Black's rook on e6.</p>
+<p>The real move: bishop to d5 (43.Bd5). The bishop is safe from the pawn. It attacks the rook on e6, which is protected by the pawn on f7.</p>
+<p>Move 43, Black.</p>
+<p>Candidates. Black could move the rook away from e6, to d6, or along the e-file. Hint: one rook move goes to d6, on the open d-file, where the rook attacks White's bishop on d5.</p>
+<p>The real move: rook to d6 (43...Rd6). White's bishop on d5 is attacked by the rook on d6 and protected by nothing.</p>
+<p>Move 44, White. The real move: bishop to b7 (44.Bb7). The bishop leaves the d-file.</p>
+<p>Move 44, Black.</p>
+<p>Candidates. Black could move the king to g5, h7 or g7. Hint: one king move goes to g5, where the king protects the pawn on g4.</p>
+<p>The real move: king to g5 (44...Kg5). The pawn on g4 is now protected twice, by the king on g5 and the pawn on h5, and attacked once, by the rook on c4.</p>
+<p>Move 45, White.</p>
+<p>Candidates. White could push the pawn to f3 or f4. Hint: one pawn move challenges the pawn on g4, and the pawn on f3 is protected by the bishop on b7.</p>
+<p>The real move: the pawn to f3 (45.f3). The pawn on f3 attacks the pawn on g4. The pawn on g4 is attacked twice, by the pawn on f3 and the rook on c4, and protected twice, by the king on g5 and the pawn on h5. The pawn on f3 is attacked by the pawn on g4 and protected by the bishop on b7.</p>
+<p>Move 45, Black.</p>
+<p>Candidates. Black could push the pawn to f5. Black could take the pawn on f3 with the pawn on g4. Hint: one pawn move protects the pawn on g4 a third time.</p>
+<p>The real move: the pawn to f5 (45...f5). The pawn on g4 is now protected three times, by the pawn on f5, the king on g5 and the pawn on h5, and attacked twice.</p>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after Black's 45th move, the pawn to f5. White has a king on g1, a rook on c4, a bishop on b7, and two pawns, on f3 and g3. Black has a king on g5, a rook on d6, a bishop on g6, and three pawns, on f5, g4 and h5. White is to play move 46.</p>
+<p>White has a rook, a bishop and two pawns, 10 points. Black has a rook, a bishop and three pawns, 11 points. Black is a pawn ahead, and all the pawns are on the kingside. Black's king stands on g5, in front of its pawns, and protects the pawn on g4. White's pawns on f3 and g3 face Black's pawns, and the pawn on f3 attacks the pawn on g4. Both bishops are on light squares.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>The score runs for thirteen more moves, to move 58. White takes the pawn on g4 (46.fxg4), and Black takes back with the h-pawn (46...hxg4), so Black is still a pawn ahead. The pieces move about for several moves, and then the rooks are traded: White plays the rook to f2 (55.Rf2), Black takes it (55...Rxf2), and White takes back with the king (56.Kxf2). Then the bishops are traded: Black plays the bishop to d5 (56...Bd5), White takes it (57.Bxd5), and Black takes back with the king (57...Kxd5). The game ends with White's king to e3 (58.Ke3) and Black's king to e5 (58...Ke5). The file gives the game as 0-1. Gukesh won.</p>
+<p>According to the Wikipedia article on Ding Liren, in game 14 Ding made a crucial mistake in the endgame by allowing his opponent to force a trade of two pieces while a pawn down, which turned a drawn position into a loss, and he lost his title of World Chess Champion. The article on Gukesh says that he became the youngest undisputed world champion, at the age of 18 years and 195 days. The score has no final move and no resignation, and White still has four legal moves in the final position. Inference: Ding resigned, but I cannot confirm it from the score.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Ding Liren versus Gukesh Dommaraju, Singapore 2024, game 14, five best moves, in order.</p>
+<p>Quick board picture. Each side has a queen, two rooks, a bishop and pawns. The bishops are both on light squares. Black has a pawn on b4, and White has pawns on a2 and b3.</p>
+<p>Best move 1.<br>
+Overview: a pawn is taken in passing.<br>
+The real move: the pawn takes on a3, in passing (26...bxa3). White takes the pawn with the rook (27.Rxa3).</p>
+<p>Best move 2.<br>
+Overview: the queens meet on the b-file and leave the board.<br>
+The real move: the pawn to b4 (29.b4). Black's queen takes it (29...Qxb4), White's queen takes the queen (30.Qxb4), and Black's rook takes back (30...Rxb4).</p>
+<p>Best move 3.<br>
+Overview: a rook goes to the eighth rank.<br>
+The real move: rook to a8 (31.Ra8). Black's rook takes it (31...Rxa8), and White's bishop takes back (32.Bxa8).</p>
+<p>Best move 4.<br>
+Overview: a rook is attacked, and it escapes with a check on the back rank.<br>
+The real move: rook to b1, check (36...Rb1+). White's king goes to g2 (37.Kg2).</p>
+<p>Best move 5.<br>
+Overview: a pawn is pushed to attack the bishop.<br>
+The real move: the pawn to g4 (42...g4). White's bishop goes to d5 (43.Bd5).</p>
+<p>Result, kept for the end: Black won, 0-1.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="49-ider-hou-2017.html">Previous study</a></li></ul></nav></footer>
+</body>
+</html>

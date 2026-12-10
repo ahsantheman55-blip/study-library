@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 43: The Rook Given on f4, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="42-lasker-lasker-1924.html">Previous study</a></li><li><a href="44-spassky-tal-1958.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 43: The Rook Given on f4</h1>
+<p>Paul Keres versus Mikhail Botvinnik, World Championship Tournament, The Hague and Moscow, 1948, round 25<br>
+Event: World Chess Championship tournament, 1948 (the file gives the venue as the Netherlands and the Soviet Union)<br>
+Theme: a queen raid in the French Defence, the queens traded by a check, a passed pawn on e3, an exchange given for activity, and the grip on a loose pawn<br>
+Stretch covered: moves 15 to 34 (20 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the PGN Mentor file for Mikhail Botvinnik (Event "World Championship 18th", Round 25, Date 1948, ECO C15), and two further web scores from ficgs.com and mansubat.com, which I compared by script with the PGN Mentor score. All 77 half-moves are identical. Background comes from the English Wikipedia articles on the 1948 World Chess Championship and on Paul Keres, paraphrased. Wikipedia also has an entry for a Keres versus Botvinnik 1948 game under a nickname, and I could not confirm which of their five games it means, so I do not use the nickname. Every bracketed sequence in this file was replayed with python-chess. No engine analysis is used. No annotator is quoted. Anything about what the players thought, or why a move was played, is marked as inference.</p>
+<p>How to use this file: Part One is the full study, with candidate moves and hints at each decision. Part Two is a short fun mode. Every move is spoken first, with the notation in brackets. Pause at each candidates list before you hear the real move. The result is kept for the end of Part One.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. It is spring 1948, and the chess world has been waiting for a new champion for two years. Alexander Alekhine died in 1946 while still world champion, and a normal match for the title was no longer possible. According to the Wikipedia article, FIDE settled on a tournament of five players, each playing every other player five times, so twenty games each. It was held in The Hague and then in Moscow, from 2 March to 17 May 1948. The five were Mikhail Botvinnik, Paul Keres and Vasily Smyslov from the Soviet Union, Samuel Reshevsky from the United States, and the former champion Max Euwe from the Netherlands.</p>
+<p>The players. Botvinnik, with the black pieces here, was to finish first on 14 points out of 20 and so became world champion. Keres, with White, was an Estonian master and one of the strongest players in the world, and he finished on ten and a half points. Both represented the Soviet Union.</p>
+<p>Why this game. The file marks it as round 25. With five players and five rounds in each cycle, that makes it the last round of the whole tournament, which is my arithmetic and not a statement from the sources. It is the last of the five games these two played in the event. I will say how the first four went in the result section, after the study. The game is a French Defence with a very unusual queen raid, and then it turns into a sharp middlegame with a queen trade and a sacrifice.</p>
+<p>How to listen. Keep three things in your head. First, both kings start in the middle, but White has castled long and Black has not castled at all. Second, queens come off early at move 21. Third, a Black pawn arrives on e3 and stays there, and everything after that is about whether it can be held or won.</p>
+<p>Psychology. Nothing in my sources records what either player felt during this game. Inference: the Wikipedia article treats Botvinnik as already settled as the winner by this game, so neither player may have been under pressure for the title.</p>
+<p>The opening, at medium length. White plays the pawn to e4 (1.e4), and Black answers with the pawn to e6 (1...e6), the French Defence. White plays the pawn to d4 (2.d4), Black the pawn to d5 (2...d5), and White develops a knight to c3 (3.Nc3). Black pins it with the bishop to b4 (3...Bb4). White plays the bishop to d2 (4.Bd2), and Black takes the pawn on e4 (4...dxe4).</p>
+<p>Now the game leaves the usual paths. White's queen goes out to g4 (5.Qg4), attacking the pawn on g7. Black develops a knight to f6 (5...Nf6), attacking the queen, and White takes the pawn on g7 with the queen (6.Qxg7). Black's rook goes to g8 (6...Rg8), attacking the queen, and the queen goes to h6 (7.Qh6). Black develops the knight to c6 (7...Nc6), and White castles long, to the queenside (8.O-O-O). Black's rook goes to g6 (8...Rg6), attacking the queen, and the queen goes to h4 (9.Qh4). Black takes the knight on c3 with the bishop (9...Bxc3), and White recaptures with the bishop (10.Bxc3). Black's queen comes to d5 (10...Qd5), White plays the pawn to b3 (11.b3), Black's knight comes to e7 (11...Ne7), and White plays the pawn to f3 (12.f3), challenging the pawn on e4. Black develops the bishop to d7 (12...Bd7), White puts the bishop on b2 (13.Bb2), and Black's bishop goes to c6 (13...Bc6). White plays the pawn to c4 (14.c4), hitting the queen, and Black's queen goes to f5 (14...Qf5). That is where our stretch begins.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>We are after Black's 14th move, the queen to f5. White to play move 15.</p>
+<p>White's pieces:</p>
+<ul><li>King on c1, queen on h4.</li><li>Rooks on d1 and h1.</li><li>Bishops on b2 and f1.</li><li>Knight on g1.</li><li>Pawns on a2, b3, c4, d4, f3, g2 and h2, seven in all.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on e8, queen on f5.</li><li>Rooks on a8 and g6.</li><li>Bishop on c6.</li><li>Knights on e7 and f6.</li><li>Pawns on a7, b7, c7, e4, e6, f7 and h7, seven in all.</li></ul>
+<p>Material: the pieces are equal, with bishops and a knight for White and a bishop and two knights for Black, and so are the pawns. White's knight and Black's dark bishop were exchanged on c3, and Black has no g-pawn, because White's queen took it on move 6.</p>
+<p>The centre. White's pawn on d4 faces Black's pawns on e4 and e6. Black's pawn on e4 is attacked by the pawn on f3, and the queen on f5 defends it.</p>
+<p>The kings. White's king is on c1, behind the pawns on a2 and b3 and the bishop on b2. Black's king is still on e8, with the pawns on e6 and f7 close by.</p>
+<p>Plans for White: open the centre, because the Black king has not castled, and use the half-open d-file with the rook on d1.</p>
+<p>Plans for Black: use the rook on g6 and the queen on f5 against the White kingside, and use the pawn on e4 to cramp White.</p>
+<p>Plan health check. White's plan is healthy, since opening the d-file is easy. Black's plan is healthy but depends on the pawn on e4, which is attacked.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 15, White. Pivotal.</p>
+<p>Conceptual overview. White has castled long, so the rook on d1 stands behind the pawn on d4. Black's bishop on c6 and pawn on e6 stand on squares that a pawn on d5 would attack.</p>
+<p>Candidates. White could take the pawn on h7 or the knight on f6 with the queen. White could take the pawn on e4 with the pawn from f3. White could push the pawn to d5. Hint: one pawn push attacks both the bishop on c6 and the pawn on e6, and opens the d-file against the king on e8. Which?</p>
+<p>The real move: the pawn to d5 (15.d5). The pawn attacks the bishop and the pawn on e6.</p>
+<p>Move 15, Black. Black takes the pawn with the e-pawn (15...exd5). The pawn on d5 now attacks the pawn on c4.</p>
+<p>Concept detected: opening the file against the uncastled king. How was it organised? White castled long on move 8, which put a rook on the d-file. How was it enabled? By the pawn on d4, which stood in front of the rook and could move with a threat. How was it executed? By the push to d5, which forced Black to take and opened the file.</p>
+<p>Move 16, White.</p>
+<p>Conceptual overview. The pawn on f3 can take the pawn on e4, and that would attack the Black queen.</p>
+<p>Candidates. White could take the pawn on d5 with the rook or with the c-pawn. White could take on e4 with the f-pawn. White could take on h7 or on f6 with the queen. Hint: once the pawn takes on e4, it attacks d5 and f5, which is where the Black queen stands.</p>
+<p>The real move: pawn takes e4 (16.fxe4). The pawn attacks the Black queen.</p>
+<p>Move 16, Black. Black takes with the d-pawn (16...dxe4). The attacker of the queen is gone.</p>
+<p>Material now. White has queen, two rooks, two bishops, one knight and five pawns, on a2, b3, c4, g2 and h2. Black has queen, two rooks, one bishop, two knights and six pawns, on a7, b7, c7, e4, f7 and h7. The pieces are equal, and Black is one pawn up.</p>
+<p>Move 17, White.</p>
+<p>Conceptual overview. White's knight is still on g1. The rook on d1 looks along the open d-file at the king on e8.</p>
+<p>Candidates. White could give check with the rook on d8. White could take on h7 or on f6 with the queen. White could develop the knight to h3, e2 or f3. Hint: one knight move goes to the kingside, where it attacks f4 and g5.</p>
+<p>The real move: knight to h3 (17.Nh3). The knight develops, and the Black queen attacks it.</p>
+<p>Move 17, Black.</p>
+<p>Conceptual overview. The knight on h3 is attacked by the queen on f5 and protected by the queen on h4 and the pawn on g2.</p>
+<p>Candidates. Black could take the knight with the queen. Black could give check with the queen on g5 or f4. Black could play the knight from f6 to g4. Hint: that knight move also blocks the queen's diagonal, and attacks the pawn on h2.</p>
+<p>The real move: knight to g4 (17...Ng4). The knight is protected by the queen and by the rook on g6.</p>
+<p>Move 18, White.</p>
+<p>Conceptual overview. The knight on g4 is attacked by the queen on h4 and protected twice.</p>
+<p>Candidates. White could take the knight, but two Black pieces protect it. White could take on e7 or give check on d8. White could play the queen to g3. Hint: the queen on g3 steps off the h-file and still watches the knight.</p>
+<p>The real move: queen to g3 (18.Qg3). The queen steps aside.</p>
+<p>Move 18, Black.</p>
+<p>Conceptual overview. Black can bring the queen to a more active square.</p>
+<p>Candidates. Black could play the queen to c5, e5 or d5. Black could take the pawn on h2 with the knight. Black could give check with the queen on g5 or f4. Hint: one queen move attacks the pawn on c4 and eyes the square f2.</p>
+<p>The real move: queen to c5 (18...Qc5). The pawn on c4 is protected by the pawn on b3 and the bishop on f1.</p>
+<p>Move 19, White. Pivotal.</p>
+<p>Conceptual overview. White's queen on g3 stands on a diagonal that leads to c7, and the pawn on c7 is protected by nothing.</p>
+<p>Candidates. White could take the pawn on c7. White could take the knight on g4. White could play the queen to d6 or e5. White could give check with the rook on d8. Hint: from c7 the queen attacks the bishop on c6 and the knight on e7.</p>
+<p>The real move: queen takes c7 (19.Qxc7). White wins a pawn, and the pawns are level, five each.</p>
+<p>Move 19, Black. Pivotal.</p>
+<p>Conceptual overview. White's queen is deep in Black's camp, and the rook on a8 can attack it.</p>
+<p>Candidates. Black could play the rook to c8, attacking the queen. Black could give check with the queen on g5 or e3, or take on c4 with check. Black could take the pawn on h2 with the knight. Hint: one rook move attacks the queen directly.</p>
+<p>The real move: rook to c8 (19...Rc8). The rook attacks the queen on c7.</p>
+<p>Move 20, White. Pivotal.</p>
+<p>Conceptual overview. White's queen is attacked. It can take something, give check, or retreat.</p>
+<p>Candidates. White could take the rook on c8 with check, but the knight on e7 takes the queen. White could give check on d8, or take on e7, b7 or c6. White could retreat the queen to f4, g3 or a5. Hint: from f4 the queen attacks the knight on g4 and the pawn on e4.</p>
+<p>The real move: queen to f4 (20.Qf4). The queen retreats and attacks two pieces.</p>
+<p>Move 20, Black. Pivotal.</p>
+<p>Conceptual overview. White's queen on f4 attacks the knight on g4 and the pawn on e4. Black's queen on c5 can give check on e3.</p>
+<p>Candidates. Black could take the pawn on c4 with check, which loses the queen to the bishop. Black could play the queen to e3, giving check. Black could take the pawn on h2 with the knight. Hint: the queen on e3 is protected by the knight on g4, and the queens would stand face to face.</p>
+<p>The real move: queen to e3, check (20...Qe3+). The queen offers a trade.</p>
+<p>Concept detected: the queen trade by check. How was it organised? Black placed the queen on c5 and the knight on g4, and both watch the square e3. How was it enabled? By White's queen going to f4, which stands next to e3. How was it executed? The check left White only four legal replies, and each lets the queens come off or lose time.</p>
+<p>Move 21, White. White has four legal replies: the king to c2 or b1, the queen takes e3, or the rook to d2. White blocks with the rook (21.Rd2).</p>
+<p>Move 21, Black. Black takes the queen with the queen (21...Qxf4), and White recaptures with the knight (22.Nxf4).</p>
+<p>Material now. White has two rooks, two bishops, one knight and five pawns, on a2, b3, c4, g2 and h2. Black has two rooks, one bishop, two knights and five pawns, on a7, b7, e4, f7 and h7. In round numbers each side has twenty-four points.</p>
+<p>Move 22, Black. Pivotal.</p>
+<p>Conceptual overview. The queens are off. White's knight on f4 attacks the rook on g6, and White's rook on d2 stands where a pawn on e3 could attack it.</p>
+<p>Candidates. Black could move the rook on g6 or take the pawn on h2 with the knight. Black could play the knight to f2 or e3. Black could push the pawn on e4 to e3. Hint: one pawn push attacks the rook on d2 and the square f2.</p>
+<p>The real move: the pawn to e3 (22...e3). The pawn attacks the rook on d2, and Black's own rook on g6 is attacked as well.</p>
+<p>Move 23, White. Pivotal.</p>
+<p>Conceptual overview. Each side has a rook attacked: White's on d2 by the pawn, Black's on g6 by the knight.</p>
+<p>Candidates. White could take the rook on g6 with the knight. White could move the rook on d2 to c2, e2, f2 or d1. White could give check on d8. Hint: one rook move leaves the pawn's attack and guards the second rank.</p>
+<p>The real move: rook to c2 (23.Rc2). The knight still attacks the rook on g6.</p>
+<p>Move 23, Black. The rook goes to g5 (23...Rg5). It leaves the knight's attack and protects the knight on g4.</p>
+<p>Move 24, White.</p>
+<p>Conceptual overview. White's rook on h1 is shut in by the bishop on f1.</p>
+<p>Candidates. White could play the bishop to e2 or d3. White could play the rook to g1 or the king to b1. Hint: if the bishop leaves f1, the rook gets the first rank.</p>
+<p>The real move: bishop to e2 (24.Be2). The rook on h1 can now go along the first rank.</p>
+<p>Move 24, Black. Black could take the pawn on g2 with the bishop, or the pawn on h2 with the knight. Black plays the knight to f2 (24...Nf2). The knight attacks the rook on h1.</p>
+<p>Move 25, White. White could play the rook to e1, f1, g1 or d1. White plays the rook to e1 (25.Re1). It stands behind the bishop on e2.</p>
+<p>Move 25, Black. Black could give check with the knight on d3, or take on g2. Black plays the rook to d8 (25...Rd8). The rook comes to the open d-file.</p>
+<p>Move 26, White. White plays the pawn to g3 (26.g3). The pawn protects the knight on f4.</p>
+<p>Move 26, Black. Black plays the rook to f5 (26...Rf5). The rook attacks the knight on f4.</p>
+<p>Move 27, White. Pivotal.</p>
+<p>Conceptual overview. White's bishop on e2 stands in front of the rook on e1, and the pawn on e3 is protected by nothing.</p>
+<p>Candidates. White could play the bishop to f1, h5, g4, f3, d3 or d1. White could play the knight away, or the rook to c3 or d2. Hint: if the bishop leaves the e-file, the rook on e1 attacks the pawn on e3.</p>
+<p>The real move: bishop to f1 (27.Bf1). The rook now attacks the pawn on e3.</p>
+<p>Move 27, Black. Pivotal.</p>
+<p>Conceptual overview. White threatens to win the pawn on e3.</p>
+<p>Candidates. Black could take the knight on f4 with the rook. Black could give check with the knight on d3 or with the rook on d1. Black could push the pawn to e2. Hint: one capture gives a rook for a knight, and takes away the guard of d3.</p>
+<p>The real move: rook takes f4 (27...Rxf4). Black gives the exchange.</p>
+<p>Concept detected: the exchange given for activity. How was it organised? The Black knight on f2 and rook on d8 both aim at d3. How was it enabled? By removing the knight on f4, which guards d3, and by pulling the g-pawn onto the f-file. How was it executed? By a capture that is followed at once by a check. Inference: Black wanted to trade pieces and break up White's pawns.</p>
+<p>Move 28, White. White takes the rook with the pawn (28.gxf4).</p>
+<p>Move 28, Black. Black could give check with the knight on d3 or the rook on d1. Black plays the knight to d3, check (28...Nd3+). The knight attacks the king, the rook on e1 and the bishop on b2.</p>
+<p>Move 29, White. White has three legal replies, the king to d1 or b1, or the bishop takes d3. White takes the knight (29.Bxd3).</p>
+<p>Move 29, Black. Black takes the bishop with the rook (29...Rxd3).</p>
+<p>Material now. White has two rooks, one bishop and five pawns, on a2, b3, c4, f4 and h2. Black has one rook, one bishop, one knight and five pawns, on a7, b7, e3, f7 and h7. In round numbers, White has eighteen points and Black sixteen. White is ahead by the exchange.</p>
+<p>Move 30, White. White plays the rook to c3 (30.Rc3). The rook attacks the rook on d3 and offers a trade.</p>
+<p>Move 30, Black. Black takes the rook, giving check (30...Rxc3+). White has three legal replies, and takes with the bishop (31.Bxc3).</p>
+<p>Material now. White has a rook, a bishop and five pawns, on a2, b3, c4, f4 and h2. Black has a bishop, a knight and five pawns, on a7, b7, e3, f7 and h7. White is the exchange up.</p>
+<p>Move 31, Black. The knight goes to f5 (31...Nf5). It protects the pawn on e3.</p>
+<p>Move 32, White. Pivotal.</p>
+<p>Conceptual overview. The pawn on e3 is protected once, by the knight on f5, and attacked once, by the rook on e1.</p>
+<p>Candidates. White could play the bishop to d2, d4, b4, a5, e5, f6, g7, h8, b2 or a1. White could take the pawn with the rook, giving check, which loses the rook to the knight. Hint: two bishop moves add a second attacker, d2 and d4, but the knight on f5 attacks d4.</p>
+<p>The real move: bishop to d2 (32.Bd2). The pawn on e3 is now attacked twice.</p>
+<p>Concept detected: the double attack on a pawn. How was it organised? White kept the rook on the e-file after the trades. How was it enabled? By the bishop coming to d2. How was it executed? The pawn on e3 had one defender and two attackers.</p>
+<p>Move 32, Black. The king goes to d7 (32...Kd7). It steps towards the centre.</p>
+<p>Move 33, White. White takes the pawn with the bishop (33.Bxe3). Black could take the bishop with the knight, but then the rook takes the knight.</p>
+<p>Move 33, Black. The knight on f5 attacks the bishop on e3. Black plays the pawn to b6 (33...b6), which takes the squares a5 and c5 away from White's bishop.</p>
+<p>Material now. White has a rook, a bishop and five pawns, on a2, b3, c4, f4 and h2. Black has a bishop, a knight and four pawns, on a7, b6, f7 and h7. White is ahead by the exchange and a pawn.</p>
+<p>Move 34, White. White plays the bishop to f2 (34.Bf2). The bishop retreats from the knight.</p>
+<p>Move 34, Black. Black plays the pawn to f6 (34...f6). The pawn takes e5 and g5 away from White's pieces.</p>
+<p>Concepts detected over the stretch:</p>
+<ul><li>opening the file against an uncastled king</li><li>the queen trade by check</li><li>the pawn on e3 that attacks a rook</li><li>the exchange given for activity</li><li>the double attack on a pawn</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>When the king is uncastled, open the file against it.</li><li>A pawn on the sixth rank from your side is a thorn.</li><li>A check can be used to offer a trade, and the opponent decides the reply.</li><li>Count attackers and defenders on a pawn before taking it.</li><li>An exchange sacrifice only works if the move that follows is forcing.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after Black's 34th move, the pawn to f6. White has a rook on e1, a bishop on f2 and five pawns, on a2, b3, c4, f4 and h2. Black has a bishop on c6, a knight on f5 and four pawns, on a7, b6, f6 and h7. White's king is on c1 and Black's king on d7.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Keres won. The score continues for five more moves, and the file gives the game as 1-0. This was the only one of the five games Keres won against Botvinnik in the tournament. According to the Wikipedia article, Keres lost his first four games against Botvinnik, and then won the fifth when Botvinnik was already settled as the winner of the tournament, and for that reason suspicions have sometimes been raised that Keres was made to throw games. The article summarises the historian Taylor Kingston as concluding that Soviet officials gave Keres strong hints not to hinder Botvinnik, but that Keres probably did not deliberately lose games to Botvinnik or anyone else. It also says that Keres told Bent Larsen in private that the rumours were false. I cannot settle that debate, and this study does not try to. I do not know how the game ended on move 39, so I do not say whether Botvinnik resigned. Inference: if he did, being down the exchange and a pawn would be the likely reason.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Keres versus Botvinnik, The Hague and Moscow 1948, five best moves, in order.</p>
+<p>Quick board picture. A French Defence. White has castled long, and Black's king is still on e8. White's queen is on h4 and Black's queen is on f5.</p>
+<p>Best move 1.<br>
+Overview: the pawn push that opens the file.<br>
+The real move: the pawn to d5 (15.d5). Black takes it (15...exd5 16.fxe4 dxe4).</p>
+<p>Best move 2.<br>
+Overview: the queen raid wins a pawn.<br>
+The real move: queen takes c7 (19.Qxc7). Black attacks the queen (19...Rc8 20.Qf4).</p>
+<p>Best move 3.<br>
+Overview: the queen trade by check.<br>
+The real move: queen to e3, check (20...Qe3+). The queens come off (21.Rd2 Qxf4 22.Nxf4).</p>
+<p>Best move 4.<br>
+Overview: the exchange given.<br>
+The real move: rook takes f4 (27...Rxf4). The pawn takes back, and a knight checks (28.gxf4 Nd3+ 29.Bxd3 Rxd3).</p>
+<p>Best move 5.<br>
+Overview: a second attacker on the pawn.<br>
+The real move: bishop to d2 (32.Bd2). Black's king steps up, and the pawn is taken (32...Kd7 33.Bxe3).</p>
+<p>Result, kept for the end: White won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="42-lasker-lasker-1924.html">Previous study</a></li><li><a href="44-spassky-tal-1958.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

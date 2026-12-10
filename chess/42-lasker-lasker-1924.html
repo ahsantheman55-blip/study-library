@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 42: The Knight and the Square in Front of the Pawn, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="41-hoffmann-petrov-1844.html">Previous study</a></li><li><a href="43-keres-botvinnik-1948.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 42: The Knight and the Square in Front of the Pawn</h1>
+<p>Emanuel Lasker versus Edward Lasker, New York, 1924<br>
+Event: New York, 1924 (the round is not given in the sources)<br>
+Theme: a pawn race that ends in a promotion given up for a rook, a knight against a rook and a pawn, and a king and knight watching one square<br>
+Stretch covered: moves 80 to 103 (24 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the PGN Mentor file for Emanuel Lasker (Event "New York", Date 1924, ECO C99), and a second full score from playstockfish.com, which I compared by script with the PGN Mentor score: all 206 half-moves are identical. The event name and the year come from the PGN Mentor header; the round and the exact date are not recorded. The game appears in the English Wikipedia article on fortresses, and the facts I take from it are paraphrased below. The Wikipedia page that links to the chessgames.com copy could not be opened from this box, so I did not use that copy. Every bracketed sequence in this file was replayed move by move with python-chess. No engine analysis is used, no annotator is quoted, and anything about what the players thought is marked as inference.</p>
+<p>How to use this file: Part One is the full study, with candidate moves and hints. Part Two is a short fun mode. Every move is spoken first, with the notation in brackets. Pause at each candidates list before you hear the real move. The result is kept for the end of Part One, because this game turns on how it ends.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. New York, 1924. An international tournament is being played, and in one of its games a former world champion sits down against a man who bears his name.</p>
+<p>The players. Emanuel Lasker was born in 1868 and held the world championship for twenty-seven years, from 1894 until he lost the title to Capablanca in 1921. So in this game he is a former champion, in his middle fifties. The English Wikipedia article on him calls Edward Lasker his namesake, and says that Edward introduced him to the board game Go, probably in 1907 or 1908, and helped him to prepare for his 1908 match against Tarrasch. So the two knew each other well.</p>
+<p>Why this game. The Wikipedia article on fortresses uses it as its example of a knight against a rook and a pawn. It says that Emanuel Lasker was in trouble and surprised everyone by finding a new fortress, by moving the knight back and forth between two squares. I will not tell you the squares yet, but you will hear them many times. The question that runs through the stretch is a plain one: can a rook and a pawn beat a knight, if the knight has one square to guard and a king to help it?</p>
+<p>How to listen. This stretch is an endgame, and I will keep the material count in front of you. After every move, ask which pieces are guarding which pawn, and which squares each king can use.</p>
+<p>Psychology. My sources say nothing about what either man felt. Inference: since the Wikipedia article says Emanuel was in trouble, Edward probably thought he was winning for a long time.</p>
+<p>The opening, at medium length. The game is a Closed Ruy Lopez. White opens with the pawn to e4 (1.e4), and Black answers with the pawn to e5 (1...e5). White's knight comes to f3 (2.Nf3) and Black develops the knight to c6 (2...Nc6). White's bishop goes to b5 (3.Bb5), pinning the knight in the way that gives the opening its name, and Black plays the pawn to a6 (3...a6). The bishop retreats to a4 (4.Ba4), the knight comes to f6 (4...Nf6), White castles (5.O-O), and Black develops the bishop to e7 (5...Be7). White puts the rook on e1 (6.Re1), Black plays the pawn to b5 (6...b5), and the bishop goes to b3 (7.Bb3). Black castles (7...O-O).</p>
+<p>Then White plays the pawn to c3 (8.c3), preparing a pawn to d4, and Black plays the pawn to d6 (8...d6). White plays the pawn to h3 (9.h3), a quiet move to stop a pin on g4, and Black sends a knight to the edge, to a5 (9...Na5), attacking the bishop. The bishop goes to c2 (10.Bc2), and Black strikes in the centre with the pawn to c5 (10...c5). White plays the pawn to d4 (11.d4), Black puts the queen on c7 (11...Qc7), and White's knight comes out to d2 (12.Nbd2). That is the main line of the Chigorin variation, which the file records as ECO C99.</p>
+<p>After the pawn trades at d4 (12...cxd4 13.cxd4), the play becomes sharp. White's knight wins a pawn on e5 (17.Nxe5), Black's bishop takes a pawn on h3 (17...Bxh3), and White's knight takes a pawn on f7 (18.Nxf7). I will not follow the next fifty moves one by one. Pieces are traded, White gives a knight for two pawns around Black's king at move 51, and at move 69 the queens come off. At that point White has a knight and three pawns, on b4, f4 and g3, and Black has a rook and two pawns, on a6 and b5. Then both sides push on the queenside. Black plays the pawn to a5 and White takes it, Black pushes the b-pawn, and the White pawn reaches a7 while Black's pawn reaches b3. That is where we pick up.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>We are after Black's 79th move, the rook to a8 (79...Ra8). White to play move 80.</p>
+<p>White's pieces:</p>
+<ul><li>King on e4.</li><li>Knight on d1.</li><li>Pawns on a7, f4 and g4.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on c5.</li><li>Rook on a8.</li><li>Pawn on b3.</li></ul>
+<p>Material: a knight and three pawns against a rook and a pawn. In round numbers that is six points each.</p>
+<p>The a-pawn. White's pawn on a7 stands one step from promotion, but the rook on a8 blocks it and attacks it, and nothing defends it. It will be lost.</p>
+<p>The b-pawn. Black's pawn on b3 is two steps from queening, on b2 and then b1. White's knight on d1 controls b2, so the pawn cannot advance for now.</p>
+<p>The kingside. White has two connected pawns, on f4 and g4, and the Black king is far away on c5, on the other side of the board. Black's rook is the only Black piece that can stop them.</p>
+<p>The kings. White's king on e4 stands in the centre and can help the kingside pawns, or go back to the queenside. Black's king on c5 supports the b-pawn.</p>
+<p>Plans for White: use the tempo to push the g-pawn, so that Black's rook is tied to it, and keep the knight on the squares that stop the b-pawn.</p>
+<p>Plans for Black: win the a-pawn, stop the g-pawn with the rook, and bring the king to help the b-pawn.</p>
+<p>Plan health check. Both plans are healthy. The knight is White's only piece against the b-pawn, and that is a thin defence.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 80, White. Pivotal.</p>
+<p>Conceptual overview. White's pawn on a7 is lost. The question is what to do with the move that remains.</p>
+<p>Candidates. White could move the king, to d3, e3, e5, f3 or f5. White could move the knight to b2, c3, e3 or f2. White could push a pawn, with f5 or g5. Hint: the pawn on a7 will be taken whatever White does. One of the pawn moves makes use of the tempo to start a passed pawn, which will tie Black's rook to the kingside. Which pawn?</p>
+<p>The real move: the pawn to g5 (80.g5). White lets the pawn on a7 go, and pushes the g-pawn.</p>
+<p>Move 80, Black.</p>
+<p>Conceptual overview. Black can take the pawn on a7, push the pawn to b2, give check on e8, or move the king.</p>
+<p>Candidates. Black could take the pawn with the rook. Black could push the pawn to b2, which the knight on d1 would take. Black could give check with the rook on e8. Hint: one of these wins a pawn for nothing.</p>
+<p>The real move: rook takes a7 (80...Rxa7). The rook now stands on the seventh rank.</p>
+<p>Material now. White has a knight and two pawns, on f4 and g5, five points. Black has a rook and a pawn, six points.</p>
+<p>Move 81, White.</p>
+<p>Conceptual overview. The g-pawn is on g5 with the f-pawn beside it.</p>
+<p>Candidates. White could push the pawn to g6. White could push the f-pawn to f5. White could move the knight or the king. Hint: one pawn push makes the g-pawn run. Which?</p>
+<p>The real move: the pawn to g6 (81.g6). The pawn is on the sixth rank, two steps from queening.</p>
+<p>Move 81, Black. Pivotal.</p>
+<p>Conceptual overview. Black's rook on a7 stands on the seventh rank, and so it already watches g7. But it can do more.</p>
+<p>Candidates. Black could give check with the rook on a4 or on e7. Black could play the rook to d7. Black could push the pawn to b2. Hint: a rook move to the d-file attacks the White knight on d1, since nothing stands between them, and the rook still watches the seventh rank. Which square?</p>
+<p>The real move: rook to d7 (81...Rd7). The rook attacks the knight and keeps the g7 square covered.</p>
+<p>Move 82, White. Pivotal.</p>
+<p>Conceptual overview. The knight on d1 is attacked, and White cannot allow the knight to be lost, since it is the only piece that stops the b-pawn.</p>
+<p>Candidates. White could move the knight to b2, c3, e3 or f2. White could push the pawn to g7, or the f-pawn to f5. Hint: the pawn push to g7 puts the pawn on a square the rook attacks, and loses it. One knight move keeps the knight in front of the b-pawn. Which?</p>
+<p>The real move: knight to b2 (82.Nb2). The knight stands on the square directly in front of the pawn on b3, and the pawn cannot advance.</p>
+<p>Concept detected: the blockade by a knight. How was it organised? White kept the knight at the back of the board, near the b-pawn, from move 79. How was it enabled? By the rook's attack on d1, which forced the knight to choose a square. How was it executed? The knight went to the square in front of the pawn. A knight is a good blockader because the pawn cannot attack it.</p>
+<p>Move 82, Black. Pivotal.</p>
+<p>Conceptual overview. Black can attack the knight on b2 with the rook along the second rank.</p>
+<p>Candidates. Black could give check with the rook on d4, protected by the king, or on e7. Black could play the rook to d2. Hint: the rook on d2 attacks the knight from the side, along the second rank. But the rook leaves the seventh rank, and White's g-pawn can then advance.</p>
+<p>The real move: rook to d2 (82...Rd2). The rook attacks the knight on b2.</p>
+<p>Move 83, White. Pivotal.</p>
+<p>Conceptual overview. The knight on b2 is attacked by the rook and has no defender. White's king is on e4.</p>
+<p>Candidates. White could play the king to e3 or f3, or push the g-pawn. White could move the knight away, to a4, c4, d1 or d3. Hint: two knight moves, to a4 and to d3, give check and save the knight. The king move does not save it.</p>
+<p>The real move: king to f3 (83.Kf3). The king steps back and leaves the knight attacked.</p>
+<p>Black could have taken the knight with the rook. I do not judge here whether that was better, because that would need deeper analysis than this study uses.</p>
+<p>Move 83, Black. Pivotal.</p>
+<p>Conceptual overview. Black has several choices: take the knight, give check, or return the rook.</p>
+<p>Candidates. Black could take the knight on b2 with the rook. Black could give check with the rook on d3 or f2. Black could return the rook to d8. Hint: one rook move guards the eighth rank, where the g-pawn will queen. Which one?</p>
+<p>The real move: rook to d8 (83...Rd8). The rook returns to the eighth rank, and watches the square g8.</p>
+<p>Moves 84 to 86. The moves now repeat. White plays the king back to e4 (84.Ke4), and Black's rook goes to d2 again (84...Rd2). White's king goes to f3 (85.Kf3), and Black's rook goes back to d8 (85...Rd8). White plays the king to e4 (86.Ke4). Twice the knight on b2 was attacked by the rook, and twice Black did not take it.</p>
+<p>Move 86, Black. Pivotal.</p>
+<p>Conceptual overview. Black can repeat the position again, or break the pattern.</p>
+<p>Candidates. Black could play the rook to d2 once more. Black could play the king, to b4, b5, b6, c6 or d6. Hint: one king move heads towards the g-pawn. Which?</p>
+<p>The real move: the king goes to d6 (86...Kd6). The king leaves the b-pawn and heads towards the g-pawn.</p>
+<p>Move 87, White.</p>
+<p>Conceptual overview. The Black king on d6 stands on the d-file between the Black rook on d8 and the White king.</p>
+<p>Candidates. White could play the king to d3, d4, e3, f3 or f5. White could give check with the knight on c4. White could play the knight or the g-pawn. Hint: one king move brings White's king towards the b-pawn and the Black king. Which?</p>
+<p>The real move: king to d4 (87.Kd4). The White king goes to the queenside, where the b-pawn is, and stands behind the Black king on the d-file.</p>
+<p>Move 87, Black.</p>
+<p>Conceptual overview. Black has many choices. Any king move discovers a check from the rook.</p>
+<p>Candidates. Black could play the king to c6, c7, d7, e6 or e7. All but d7 uncover a check from the rook. Black could move the rook along the eighth rank or the c-file. Hint: which rook move keeps the eighth rank guarded and takes the rook off the line of the White king?</p>
+<p>The real move: rook to c8 (87...Rc8). The rook stays on the eighth rank.</p>
+<p>Move 88, White. Pivotal.</p>
+<p>Conceptual overview. White's g-pawn is on g6, the king on d4 stands near the b-pawn, and the knight on b2 stops the b-pawn.</p>
+<p>Candidates. White could push the g-pawn to g7. White could move the king to d3, e3 or f3. White could move the knight. Hint: the pawn on g7 threatens to queen on g8, and Black's rook on c8 sees g8.</p>
+<p>The real move: the pawn to g7 (88.g7). The pawn is one step from promotion.</p>
+<p>Move 88, Black.</p>
+<p>Conceptual overview. The pawn threatens to queen. Black can place a rook on g8, or let the pawn queen and take it.</p>
+<p>Candidates. Black could play the rook to g8, in front of the pawn. Black could give check with the rook on c4. Black could play the king to e6 or e7. Hint: which king move heads for the f-pawn while the rook still guards g8?</p>
+<p>The real move: the king goes to e6 (88...Ke6). The king stands in front of the f-pawn.</p>
+<p>Move 89, White. Pivotal.</p>
+<p>Conceptual overview. White can queen the pawn, but the rook on c8 will take the new piece on g8. White can also keep the pawn on g7 and try to hold it.</p>
+<p>Candidates. White could promote to a queen, a rook, a bishop or a knight on g8. All four are legal, and the queen and the bishop give check. White could instead move the king or the knight. Hint: any piece that stands on g8 is taken by the rook.</p>
+<p>The real move: the pawn promotes, with check, to a queen (89.g8=Q+). Black must reply.</p>
+<p>Concept detected: the promotion given up for a rook. How was it organised? White advanced the g-pawn in a race with the b-pawn. How was it enabled? By the rook being tied to the eighth rank, which forced it to take the new queen. How was it executed? White gave up the pawn and the new queen was taken by the rook, which ended the rook's work on the other side.</p>
+<p>Move 89, Black. The rook takes the queen (89...Rxg8). It is Black's only capture, and Black's other choices are king moves.</p>
+<p>Material now. White has a knight and the f-pawn, on f4, four points. Black has a rook and a pawn, on b3, six points. The race is over, and what remains is a knight against a rook, with a pawn each.</p>
+<p>Move 90, White. Pivotal.</p>
+<p>Conceptual overview. White's king is on d4. The Black rook is on the eighth rank, and nothing protects the pawn on b3.</p>
+<p>Candidates. White could play the king to c3, c4, c5, d3, e3 or e4. White could move the knight, to a4, c4, d1 or d3. White could push the pawn to f5, giving check. Hint: the king on c4 attacks the pawn on b3. What does Black have to do?</p>
+<p>The real move: king to c4 (90.Kc4). The king attacks the b-pawn.</p>
+<p>Move 90, Black. Pivotal.</p>
+<p>Conceptual overview. The pawn on b3 is attacked by the king, and by nothing else.</p>
+<p>Candidates. Black could give check with the rook on c8. Black could move the rook along the g-file or to the third rank. Hint: if the rook goes to the third rank, it protects the pawn from the side, along the whole rank, if nothing stands in the way.</p>
+<p>The real move: rook to g3 (90...Rg3). The rook protects the pawn on b3 along the third rank.</p>
+<p>Move 91, White.</p>
+<p>Conceptual overview. The king cannot take the pawn. The knight stands on b2, in front of the pawn.</p>
+<p>Candidates. White could play the king to b4, b5, c5 or d4. White could play the knight to a4, d1 or d3. White could push the f-pawn, giving check. Hint: two knight moves, to a4 and to d1, still control the square b2. Which of them stands on the edge of the board?</p>
+<p>The real move: knight to a4 (91.Na4). The knight leaves b2, but still controls it from a4. If the pawn goes to b2, the knight takes it.</p>
+<p>Move 91, Black.</p>
+<p>Conceptual overview. White's f-pawn on f4 is unprotected, and the Black king is far away on e6.</p>
+<p>Candidates. Black could push the b-pawn, or give check with the rook on c3, which would lose the rook. Black could move the king, to d6, d7, e7, f5, f6 or f7. Hint: the king on f5 attacks the pawn on f4. Which move does that?</p>
+<p>The real move: the king goes to f5 (91...Kf5). It attacks the pawn on f4.</p>
+<p>Move 92, White. Pivotal.</p>
+<p>Conceptual overview. The f-pawn is attacked. White can defend it or let it go.</p>
+<p>Candidates. White could play the king to b4, b5, c5, d4 or d5. White could play the knight to b2, b6, c3 or c5. Hint: the king on b4 attacks the pawn on b3 again, and with a knight on c5 it could attack it twice. But the f-pawn would be lost.</p>
+<p>The real move: king to b4 (92.Kb4). White does nothing for the f-pawn.</p>
+<p>Move 92, Black.</p>
+<p>Conceptual overview. The pawn is Black's for the taking.</p>
+<p>The real move: the king takes the pawn (92...Kxf4). Black wins the last pawn White has.</p>
+<p>Material now. White has only a knight, three points. Black has a rook and a pawn, on b3, six points. White can only draw if the knight and king can keep guard of the b-pawn.</p>
+<p>Concept detected: the king and knight against a pawn. How was it organised? White moved the king to b4 and the knight to a4, both next to the b-pawn. How was it enabled? By giving the f-pawn away at the cost of a tempo. How was it executed? The king attacks the pawn, the knight guards the square in front of it, and the rook alone has to defend the pawn.</p>
+<p>Move 93, White. White plays the knight back to b2 (93.Nb2). The knight stands on the square in front of the pawn again.</p>
+<p>Move 93, Black. The king goes to e4 (93...Ke4). It heads back towards the queenside.</p>
+<p>Move 94, White. The knight goes to a4 (94.Na4). It leaves the square in front of the pawn, but guards it.</p>
+<p>Move 94, Black. The king goes to d4 (94...Kd4). It stands next to c3 and c5, so the knight should not go to either.</p>
+<p>Move 95, White. The knight goes to b2 (95.Nb2).</p>
+<p>Move 95, Black. The rook goes to f3 (95...Rf3). It still guards b3 along the third rank.</p>
+<p>Move 96, White. The knight goes to a4 (96.Na4).</p>
+<p>Move 96, Black. The rook goes to e3 (96...Re3).</p>
+<p>Move 97, White. The knight goes to b2 (97.Nb2).</p>
+<p>Move 97, Black. The king goes to e4 (97...Ke4).</p>
+<p>Move 98, White. The knight goes to a4 (98.Na4).</p>
+<p>Move 98, Black. The king goes to f3 (98...Kf3).</p>
+<p>Do you hear the pattern? In moves 93 to 98, White's knight goes between b2 and a4 on every move. The king stays on b4. Black changes the squares of the king and the rook, looking for a way in, and cannot find one. The rook stays on the third rank and keeps the pawn safe, and the Black king does not make progress.</p>
+<p>Move 99, White. Pivotal.</p>
+<p>Conceptual overview. Black's king has gone to f3, far from the pawn. The pawn is defended only by the rook on e3.</p>
+<p>Candidates. White could play the king to a3, a5, b5, c4 or c5. White could play the knight to b2, b6, c3 or c5. Hint: the king on a3 would go on to b2, from where it attacks the pawn on b3 again, and the knight on c5 could attack it a second time. Which king move prepares that?</p>
+<p>The real move: king to a3 (99.Ka3). The king heads for b2.</p>
+<p>Move 99, Black. Pivotal.</p>
+<p>Conceptual overview. Black's king on f3 is a long way from the pawn. Two White pieces could soon attack the pawn, and only the rook defends it.</p>
+<p>Candidates. Black could move the king to e2, e4, f2, f4, g2, g3 or g4. Black could move the rook. Black could push the pawn to b2, which uncovers a check from the rook, but the king would take the pawn. Hint: what should the Black king do to help the pawn?</p>
+<p>The real move: the king goes back to e4 (99...Ke4). Black decides to return.</p>
+<p>Move 100, White. The king goes to b4 (100.Kb4). White did not play the king to b2, which was legal.</p>
+<p>Move 100, Black. The king goes to d4 (100...Kd4).</p>
+<p>Move 101, White. The knight goes to b2 (101.Nb2).</p>
+<p>Move 101, Black. Pivotal.</p>
+<p>Conceptual overview. The rook has been to g3, f3 and e3. It now goes further.</p>
+<p>Candidates. Black could move the king, to d5, e4 or e5. Black could move the rook along the third rank or the e-file. Hint: the rook on h3 still guards the pawn along the third rank, from far away.</p>
+<p>The real move: rook to h3 (101...Rh3). The rook goes to the far end of the rank.</p>
+<p>Move 102, White. The knight goes to a4 (102.Na4).</p>
+<p>Move 102, Black. Pivotal.</p>
+<p>Conceptual overview. Black can try the king's march to c2, which Black's side needs in order to win.</p>
+<p>Candidates. Black could play the king to d3. Black could play the king to d5, e3, e4 or e5. Black could push the pawn to b2. Hint: the king on d3 stands on the third rank, between the rook on h3 and the pawn on b3. What does that do to the rook's guard?</p>
+<p>The real move: the king goes to d3 (102...Kd3). The king blocks the rook's line to the pawn.</p>
+<p>Move 103, White. Pivotal.</p>
+<p>Conceptual overview. The pawn on b3 is no longer protected.</p>
+<p>Candidates. White could take the pawn with the king. White could check with the knight on b2 or c5. White could move the king or the knight elsewhere. Hint: the king stands next to the pawn, and nothing guards it.</p>
+<p>The real move: king takes b3 (103.Kxb3). White wins the pawn.</p>
+<p>Move 103, Black. The king goes to d4, with check (103...Kd4+). The king steps off the third rank, and the rook on h3 now gives check along it.</p>
+<p>Concepts detected over the stretch:</p>
+<ul><li>the blockade by a knight</li><li>the promotion given up for a rook</li><li>the king and knight against a passed pawn</li><li>a guard along a rank</li><li>a king that blocks its own rook's guard</li><li>waiting moves to keep a defence</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>A passed pawn can be stopped by a knight on the square in front of it.</li><li>A pawn on the third rank can be guarded along the rank by a rook, but a king standing between them ends the guard.</li><li>When one side cannot make progress, it will repeat, and a shuffle is a legitimate defence.</li><li>A pawn cashed in for a rook is worth the move when the alternative is losing it for nothing.</li><li>Count the guards: how many pieces attack the pawn, and how many defend it?</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after Black's 103rd move, the king to d4, check. White has a king on b3 and a knight on a4. Black has a king on d4 and a rook on h3. There are no pawns left. The king on b3 is in check from the rook along the third rank.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>The score ends there, and the record gives the game as a draw. The knight had spent the stretch moving between b2 and a4. The Wikipedia article on fortresses explains the defence as follows, in my words: Black's only real winning try was to bring the king to c2, but to do that Black has to leave the pawn so far behind that White can play the king to b2 and the knight to c5, win the pawn, and reach a rook against knight ending that the article calls an easy draw. In the game, Black went for that plan, and White took the pawn. I do not have the move at which the draw was agreed, and I do not know whether it was agreed or claimed, since the score stops here. The game was drawn, 1/2-1/2. Emanuel Lasker had been in trouble for much of it, and, according to the article, he found a defence that was new to the players of his time.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Emanuel Lasker versus Edward Lasker, New York 1924, five best moves, in order.</p>
+<p>Quick board picture. An endgame. White has a knight and pawns on a7, f4 and g4. Black has a rook and a pawn on b3.</p>
+<p>Best move 1, at move 82, White.<br>
+Overview: the knight goes in front of the pawn.<br>
+The real move: knight to b2 (82.Nb2). The rook attacks it (82...Rd2).</p>
+<p>Best move 2, at move 89, White.<br>
+Overview: the pawn is cashed in for the rook.<br>
+The real move: the pawn promotes, with check (89.g8=Q+). The rook takes the new queen (89...Rxg8).</p>
+<p>Best move 3, at move 91, White.<br>
+Overview: the knight steps to the rim, and still guards the square in front of the pawn.<br>
+The real move: knight to a4 (91.Na4). Black's king attacks the pawn on f4 (91...Kf5).</p>
+<p>Best move 4, at move 92, White.<br>
+Overview: the f-pawn is given up, so that the king can reach the queenside.<br>
+The real move: king to b4 (92.Kb4). Black takes the pawn (92...Kxf4).</p>
+<p>Best move 5, at move 103, White.<br>
+Overview: the Black king blocks its own rook, and the pawn falls.<br>
+The real move: king takes b3 (103.Kxb3). Black's king steps off the rank with check (103...Kd4+).</p>
+<p>Result, kept for the end: a draw.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="41-hoffmann-petrov-1844.html">Previous study</a></li><li><a href="43-keres-botvinnik-1948.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

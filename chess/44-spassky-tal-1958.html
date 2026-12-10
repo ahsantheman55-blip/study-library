@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 44: The Race to the Eighth Rank, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="43-keres-botvinnik-1948.html">Previous study</a></li><li><a href="45-lazarevic-gaprindashvili-1961.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 44: The Race to the Eighth Rank</h1>
+<p>Boris Spassky versus Mikhail Tal, 25th USSR Championship, Riga, 1958<br>
+Event: the 25th USSR Championship, Riga, 1958 (the round is not given)<br>
+Theme: a Nimzo-Indian Samisch that thins out into queen and rooks, the queen trade, a pawn race in which both sides promote, and a king under checks<br>
+Stretch covered: moves 26 to 45 (20 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the PGN Mentor file for Boris Spassky (Event "URS-ch25", Site Riga, Date 1958, ECO E26), and two further web scores, from mansubat.com and classicchess.com, which I compared by script with the PGN Mentor score. All 146 half-moves are identical. The English Wikipedia article on Mikhail Tal lists the game among his notable games, as a Nimzo-Indian Defence, Samisch Variation, and I paraphrase the background from that article and from the article on Spassky. Every bracketed sequence in this file was replayed move by move with python-chess. No engine analysis is used, no annotator is quoted, and anything about why a move was chosen is marked as inference. The round number and exact date are not recorded in the file.</p>
+<p>How to use this file: Part One is the full study, with candidate moves and hints. Part Two is a short fun mode. Every move is spoken first, with the notation in brackets. Pause at each candidates list before you hear the real move. The result is kept for the end of Part One.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Riga, 1958. The 25th championship of the Soviet Union is being played in the home city of one of its players.</p>
+<p>The players. Mikhail Tal, with Black, was born in Riga in November 1936. The Wikipedia article says that he earned the nickname "The Magician from Riga", that he became a grandmaster in 1957, and that he won the Soviet championship in 1957 and again in 1958. It describes a player known for improvisation and unpredictability. Boris Spassky, with White, was born in Leningrad in January 1937, so he was only a few months younger, and he had been a grandmaster since 1955. He was to become world champion in 1969. So this is a meeting between two very young masters, one of whom was playing at home.</p>
+<p>Why this game. The file lists it under Tal's notable games, and it has everything an endgame lover enjoys: a middlegame that fades into queens and rooks, a queen trade, and then a pawn race in which both players promote. The question that runs through the stretch is a simple one: when both sides have a pawn two steps from queening, who is really faster?</p>
+<p>How to listen. The material is level for most of the stretch, so I will count it at each turning point. After every move, ask which pawns are passed, which king is open, and who has a check.</p>
+<p>Psychology. My sources do not record what either player felt. Inference: Tal was the reigning champion of the country and was playing at home, so he may have felt little reason to avoid complications.</p>
+<p>The opening, at medium length. White plays the pawn to d4 (1.d4), and Black the knight to f6 (1...Nf6). White plays the pawn to c4 (2.c4), Black the pawn to e6 (2...e6), and White the knight to c3 (3.Nc3). Black pins it with the bishop to b4 (3...Bb4). White plays the pawn to a3 (4.a3), asking the bishop to decide, and Black takes the knight (4...Bxc3+). White recaptures with the pawn (5.bxc3), which leaves White with doubled pawns on the c-file but with two bishops. That is the Samisch Variation of the Nimzo-Indian, with the code E26 in the file.</p>
+<p>Black plays the pawn to c5 (5...c5), White plays the pawn to e3 (6.e3), and Black develops the knight to c6 (6...Nc6). White develops the bishop to d3 (7.Bd3), and Black plays the pawn to e5 (7...e5), a central strike. White plays the knight to e2 (8.Ne2), and Black pushes the pawn to e4 (8...e4), attacking the bishop. The bishop goes to b1 (9.Bb1). I will not follow the next sixteen moves one by one. White's knight travels to g3, f5 and d6, Black takes a pawn on c4 with the bishop, the bishops and many pawns are traded, and by move 25 each side has a queen, two rooks and six pawns. White's king has gone to f2.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>We are after Black's 25th move, the queen to d6. White to play move 26.</p>
+<p>White's pieces:</p>
+<ul><li>King on f2, queen on b3.</li><li>Rooks on c1 and f1.</li><li>Pawns on a4, d4, e3, f3, g2 and h2, six in all.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8, queen on d6.</li><li>Rooks on a8 and c8.</li><li>Pawns on b4, b6, d5, f7, g7 and h7, six in all.</li></ul>
+<p>Material: queen, two rooks and six pawns each. The material is level.</p>
+<p>The c-file. The rook on c1 faces the rook on c8, and nothing stands between them, so either side can trade rooks there.</p>
+<p>The queenside pawns. Black has two pawns on the b-file, on b4 and b6. The pawn on b4 is a passed pawn, because no White pawn stands in front of it, and it is attacked by the White queen and protected by the Black queen. White's pawn on a4 is protected by nothing but the queen on b3.</p>
+<p>The kings. White's king on f2 is in front of its own pawns, with the rook on f1 behind it. Black's king on g8 has the pawns on f7, g7 and h7 in front of it.</p>
+<p>Plans for White: trade the rooks on the c-file, keep the queen near the pawn on b4, and advance the a-pawn.</p>
+<p>Plans for Black: keep the passed pawn on b4 safe, win the pawn on a4 with the rook, and bring the king into play.</p>
+<p>Plan health check. Both plans are healthy. The passed pawn is Black's main asset, and the open king is White's main worry.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 26, White.</p>
+<p>Conceptual overview. White can trade rooks on the c-file, or take a pawn, or give the king a square.</p>
+<p>Candidates. White could take the pawn on b4 or on d5 with the queen, but the Black queen protects both. White could take the rook on c8 with check. White could push the pawn to a5 or e4. Hint: one quiet pawn move gives the king a square on the second rank.</p>
+<p>The real move: the pawn to h3 (26.h3). The king can now use h2.</p>
+<p>Move 26, Black.</p>
+<p>Conceptual overview. The rooks face each other on the c-file, and the king on g8 stands on the back rank.</p>
+<p>Candidates. Black could play the king to f8 or h8. Black could give check with the rook on c2 or the queen on g3. Black could take the pawn on a4 with the rook. Hint: one king move steps off the back rank, toward the centre.</p>
+<p>The real move: the king goes to f8 (26...Kf8).</p>
+<p>Move 27, White. White plays the rook to c2 (27.Rc2). The rooks still face each other on the c-file, and the rook now guards the second rank.</p>
+<p>Move 27, Black. Black takes the rook, with check (27...Rxc2+). White has three legal replies, the king to g1 or e1, or the queen takes the rook. White takes with the queen (28.Qxc2).</p>
+<p>Material now. White has queen, rook and six pawns, on a4, d4, e3, f3, g2 and h3. Black has queen, rook and six pawns, on b4, b6, d5, f7, g7 and h7.</p>
+<p>Move 28, Black. Black plays the pawn to g6 (28...g6). The pawn gives the king a square on g7.</p>
+<p>Move 29, White. White could give check with the queen on c8, or take the pawn on g6, or move a rook. White plays the rook to c1 (29.Rc1). The rook takes the c-file.</p>
+<p>Move 29, Black. Black plays the queen to d7 (29...Qd7). The queen guards the c-file, and the c8 square.</p>
+<p>Move 30, White. Pivotal.</p>
+<p>Conceptual overview. White has the c-file, and Black's queen on d7 stands in front of the rook on a8.</p>
+<p>Candidates. White could take the pawn on g6. White could give check on c8, which trades queens and wins the c-file. White could give check on c5. White could play the queen to c6, offering a queen trade. Hint: if the queen goes to c6 and Black takes it, the rook recaptures on c6 and attacks the pawn on b6.</p>
+<p>The real move: queen to c6 (30.Qc6). The queen offers a trade.</p>
+<p>Move 30, Black. Black takes the queen (30...Qxc6), and White takes back with the rook (31.Rxc6).</p>
+<p>Material now. White has a rook and six pawns, on a4, d4, e3, f3, g2 and h3. Black has a rook and six pawns, on b4, b6, d5, f7, g6 and h7. The material is level in a pure rook ending. White's rook on c6 attacks the pawn on b6.</p>
+<p>Move 31, Black. Pivotal.</p>
+<p>Conceptual overview. The rook on c6 attacks the pawn on b6, and nothing protects it. Black's rook is on a8.</p>
+<p>Candidates. Black could play the rook to a6, to b8 or to a7. Black could take the pawn on a4 with the rook. Black could push the pawn to b3. Hint: one rook move both protects b6 and attacks a4.</p>
+<p>The real move: rook to a6 (31...Ra6). The rook attacks the pawn on a4.</p>
+<p>Move 32, White. Pivotal.</p>
+<p>Conceptual overview. The pawn on a4 is attacked by the rook, and protected by nothing. The rook on c6 faces the pawn on b6, which the Black rook protects.</p>
+<p>Candidates. White could play the pawn to a5, which attacks the pawn on b6. White could play the rook to c8, giving check. White could take the pawn on g6 or the pawn on b6 with the rook. Hint: if the pawn goes to a5, it leaves the rook's attack and attacks b6.</p>
+<p>The real move: the pawn to a5 (32.a5). The pawn now attacks b6, which is protected by the rook.</p>
+<p>Move 32, Black. Pivotal.</p>
+<p>Conceptual overview. Black can take the pawn on a5 with the rook or the pawn. Black can also push the passed pawn.</p>
+<p>Candidates. Black could take the pawn on a5 with the rook or with the b-pawn. Black could push the passed pawn to b3. Black could play the king, to g8, e8, g7 or e7. Hint: the passed pawn on b4 can advance to b3, and from b3 it needs only two more moves to queen.</p>
+<p>The real move: the pawn to b3 (32...b3). The passed pawn runs.</p>
+<p>Move 33, White. Pivotal.</p>
+<p>Conceptual overview. The Black pawn on b3 needs two moves to queen. White's pawn on a5 can take the pawn on b6 and make a passed pawn of its own.</p>
+<p>Candidates. White could take the pawn on b6 with the a-pawn, or with the rook. White could give check on c8. White could take the pawn on g6. Hint: if the a-pawn takes on b6, the rook on c6 protects it, and White has a passed pawn.</p>
+<p>The real move: the pawn takes b6 (33.axb6). White has a passed pawn too.</p>
+<p>Concept detected: the pawn race. How was it organised? Black pushed the b-pawn to b3, and White answered by turning the a-pawn into a passed b-pawn. How was it enabled? By the capture on b6, which removed Black's second b-pawn. How was it executed? By each side pushing a pawn towards the eighth rank, and counting the moves.</p>
+<p>Material now. White has a rook and six pawns, on b6, d4, e3, f3, g2 and h3. Black has a rook and five pawns, on b3, d5, f7, g6 and h7. White is a pawn up, but Black's pawn is the more advanced.</p>
+<p>Move 33, Black. Pivotal.</p>
+<p>Conceptual overview. Black's pawn on b3 is two squares from queening. White's pawn on b6 is two squares from queening too, on b7 and b8.</p>
+<p>Candidates. Black could take the pawn on b6 with the rook. Black could push the pawn to b2. Black could move the king, to g8, e8, g7 or e7. Hint: the pawn on b3 is two steps from the eighth rank, and each step now forces White to respond.</p>
+<p>The real move: the pawn to b2 (33...b2). The pawn is one step from queening.</p>
+<p>Move 34, White. Pivotal.</p>
+<p>Conceptual overview. Black will queen on the next move. White's pawn on b6 needs two moves. White has a check, and White's rook on c6 is next to the Black rook on a6, with the b6 pawn between them.</p>
+<p>Candidates. White could give check with the rook on c8. White could take the pawn on g6 with the rook. White could push the pawn to b7. Hint: once the pawn goes to b7, it clears the sixth rank, and the two rooks on c6 and a6 face each other.</p>
+<p>The real move: the pawn to b7 (34.b7). The pawn is one step from promotion.</p>
+<p>Move 34, Black. Pivotal.</p>
+<p>Conceptual overview. Both sides can now take a rook, and both can promote. Black's rook on a6 attacks the rook on c6, and White's rook on c6 attacks the rook on a6.</p>
+<p>Candidates. Black could take the rook on c6 with the rook. Black could promote the pawn to a queen, a rook, a bishop or a knight. Black could move the king. Hint: the pawn on b2 queens with a threat to the pawn on b7, and it does not yet take the rook.</p>
+<p>The real move: the pawn promotes to a queen (34...b1=Q). Black ignores the rook on c6. I do not judge here whether the capture was better.</p>
+<p>Concept detected: both sides ignore a capture. How was it organised? Each side had a rook that could be taken for free. How was it enabled? By the pawn on b7 moving off b6, which opened the sixth rank. How was it executed? Black promoted instead of capturing, so that the new queen would attack the pawn on b7.</p>
+<p>Move 35, White. Pivotal.</p>
+<p>Conceptual overview. Black has a new queen on b1. White's pawn on b7 is attacked by it.</p>
+<p>Candidates. White could take the rook on a6 with the rook. White could promote on b8 with check, to a queen or a rook. White could give check on c8. Hint: the check on c8 forces the Black king to move, and keeps the pawn on b7 going.</p>
+<p>The real move: rook to c8, check (35.Rc8+). The rook stands on the eighth rank in front of the pawn.</p>
+<p>Move 35, Black. The Black king has two legal moves, g7 and e7. Black plays the king to g7 (35...Kg7).</p>
+<p>Move 36, White. Pivotal.</p>
+<p>Conceptual overview. White's pawn can now promote, and the rook on c8 supports it.</p>
+<p>Candidates. White could promote to a queen, a rook, a bishop or a knight. White could give check with the rook on g8. White could play the king to e2 or g3. Hint: the pawn on b7 queens on b8, next to the rook on c8.</p>
+<p>The real move: the pawn promotes to a queen (36.b8=Q). Each side now has a queen and a rook.</p>
+<p>Material now. White has queen, rook and five pawns, on d4, e3, f3, g2 and h3. Black has queen, rook and four pawns, on d5, f7, g6 and h7. White is a pawn up. But White's king on f2 is exposed.</p>
+<p>Move 36, Black. Pivotal.</p>
+<p>Conceptual overview. Black has several checks, and the new queen on b1 can reach the second rank.</p>
+<p>Candidates. Black could take the queen on b8 with the queen. Black could give check with the queen on c2, b2, a2, g1, f1 or e1. Black could give check with the rook on a2. Hint: the rook check on the second rank leaves White three legal replies, and keeps both of Black's pieces active.</p>
+<p>The real move: rook to a2, check (36...Ra2+). The rook gives check along the second rank.</p>
+<p>Move 37, White. White has three legal replies, the king to g3, the rook to c2, or the queen to b2. White plays the king to g3 (37.Kg3).</p>
+<p>Move 37, Black. Black could take the pawn on g2 with the rook, giving check, or take the queen on b8. Black plays the queen to e1, check (37...Qe1+). The queen checks along the diagonal to the king on g3.</p>
+<p>Move 38, White. White has three legal replies, the king to g4, f4 or h2. White plays the king to h2 (38.Kh2).</p>
+<p>Move 38, Black. Pivotal.</p>
+<p>Conceptual overview. White's pawn on e3 stands next to the Black queen, and nothing protects it.</p>
+<p>Candidates. Black could take the pawn on g2 with the rook, giving check. Black could give check with the queen on g1, h1 or g3. Black could take the pawn on e3 with the queen. Hint: one queen move takes a pawn and keeps the threat on g2.</p>
+<p>The real move: queen takes e3 (38...Qxe3). The pawns are now level, four each.</p>
+<p>Material now. White has queen, rook and four pawns, on d4, f3, g2 and h3. Black has queen, rook and four pawns, on d5, f7, g6 and h7. The material is level.</p>
+<p>Move 39, White. Pivotal.</p>
+<p>Conceptual overview. Black threatens to take on g2 with check. White has checks of its own.</p>
+<p>Candidates. White could give check with the rook on g8. White could give check with the queen on e5. White could play the king to g3 or h1. Hint: the rook check on g8 leaves the Black king only two squares.</p>
+<p>The real move: rook to g8, check (39.Rg8+). The rook checks along the g-file.</p>
+<p>Move 39, Black. The Black king has two legal moves, h6 and f6. Black plays the king to f6 (39...Kf6).</p>
+<p>Move 40, White. Pivotal.</p>
+<p>Conceptual overview. White has many checks, and the Black king stands on f6 with its own pawns around it.</p>
+<p>Candidates. White could take the pawn on g6 with the rook, giving check. White could give check with the queen on d6, d8, b6, e5 or f4. Hint: the queen check on d6 comes along the sixth rank, and Black can block on e6.</p>
+<p>The real move: queen to d6, check (40.Qd6+). Black has three legal replies.</p>
+<p>Move 40, Black. Black plays the queen to e6 (40...Qe6). The queen blocks on e6.</p>
+<p>Move 41, White. White plays the queen to f4, check (41.Qf4+). Black has two legal replies, the king to e7 or the queen to f5. Black plays the queen to f5 (41...Qf5).</p>
+<p>Move 42, White. White plays the queen to d6, check (42.Qd6+). Black has two legal replies, the king to g5 or the queen to e6. Black plays the queen to e6 (42...Qe6).</p>
+<p>Moves 40 to 42 repeat. The queen goes to d6 with check and to f4 with check, and Black blocks with the queen each time. Inference: White was looking for a way to break through, or for a repetition.</p>
+<p>Move 43, White. Pivotal.</p>
+<p>Conceptual overview. White can repeat once more, or change the plan. Black's king on f6 has its own pawns around it, and Black's rook on a2 and queen on e6 stand ready to attack the king on h2.</p>
+<p>Candidates. White could take the pawn on g6 with the rook, giving check. White could give check with the queen on d8, e7, e5 or f4. White could play the queen to g3. Hint: the queen on g3 stands on the g-file, and so does the rook on g8, and both attack the pawn on g6. Black could also take on h3 or g2 with check.</p>
+<p>The real move: queen to g3 (43.Qg3). The queen leaves the checks.</p>
+<p>Move 43, Black. Black plays the queen to e3 (43...Qe3). The queen attacks the pawns on f3 and d4.</p>
+<p>Move 44, White. White plays the pawn to h4 (44.h4). The pawn gives the king a square on h3.</p>
+<p>Move 44, Black. Black plays the rook to e2 (44...Re2). The rook attacks the pawn on g2, and the queen on e3 protects the rook.</p>
+<p>Move 45, White. White plays the queen to d6, check (45.Qd6+). Black has two legal replies, and plays the queen to e6 (45...Qe6).</p>
+<p>Concepts detected over the stretch:</p>
+<ul><li>the pawn race</li><li>both sides ignoring a capture to promote</li><li>the check that leaves only two replies</li><li>repeated checks answered by blocking</li><li>the passed pawn on the b-file</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>When a pawn is two steps from queening, count its moves before every decision.</li><li>A passed pawn can be created by capturing, as White did on b6.</li><li>In a race, the side that promotes with check or with a threat gains a tempo.</li><li>A defender who blocks checks with the queen is keeping a king alive, not winning.</li><li>Count the legal replies to a check. When there are two, the checks are strong.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after Black's 45th move, the queen to e6. White has a queen on d6, a rook on g8, a king on h2 and four pawns, on d4, f3, g2 and h4. Black has a queen on e6, a rook on e2, a king on f6 and four pawns, on d5, f7, g6 and h7. White to play move 46.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>The score runs for twenty-eight more moves, to move 73, and the file gives the game as 0-1. Tal won. The score ends with White's queen giving check on c8 and Black's pawn going to f5 (73.Qc8+ f5). I do not have a record of how the game ended, whether by resignation or otherwise. Inference: it ended by resignation, but I cannot confirm that. The Wikipedia article on Tal lists the game among his notable games.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Spassky versus Tal, Riga 1958, five best moves, in order.</p>
+<p>Quick board picture. A queen, two rooks and six pawns each. White's king is on f2, and Black has a passed pawn on b4.</p>
+<p>Best move 1.<br>
+Overview: the queen offers a trade to take the c-file.<br>
+The real move: queen to c6 (30.Qc6). Black takes it (30...Qxc6 31.Rxc6 Ra6).</p>
+<p>Best move 2.<br>
+Overview: the passed pawn runs.<br>
+The real move: the pawn to b3 (32...b3). White takes on b6 (33.axb6 b2).</p>
+<p>Best move 3.<br>
+Overview: both sides promote.<br>
+The real move: the pawn promotes (34...b1=Q). White gives check (35.Rc8+ Kg7 36.b8=Q).</p>
+<p>Best move 4.<br>
+Overview: the rook checks along the second rank.<br>
+The real move: rook to a2, check (36...Ra2+). The queen follows with check (37.Kg3 Qe1+ 38.Kh2).</p>
+<p>Best move 5.<br>
+Overview: the queen takes the last pawn on the side of the king.<br>
+The real move: queen takes e3 (38...Qxe3). The rook gives check, and Black answers it (39.Rg8+ Kf6).</p>
+<p>Result, kept for the end: Black won, 0-1.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="43-keres-botvinnik-1948.html">Previous study</a></li><li><a href="45-lazarevic-gaprindashvili-1961.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>
