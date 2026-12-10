@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 52: The Pawn to h5, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="51-labourdonnais-mcdonnell-1834-match4-game4.html">Previous study</a></li><li><a href="53-anderssen-steinitz-1866-game13.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 52: The Pawn to h5</h1>
+<p>Count Bruehl versus Francois-Andre Danican Philidor, London, 1783<br>
+Event: London, 1783 (the file gives the year only, and no round number)<br>
+Theme: the Bishop's Opening, a pawn advanced to h5 on the king's side, a strong pawn on e4, the queens traded by a check, a bishop that attacks a rook on a3, and a rook that goes deep into White's position<br>
+Stretch covered: moves 13 to 38 (26 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the PGN Mentor file for Philidor (Event London, Date 1783, ECO C23). The catalog also records a second score, a Spanish annotated score on a FIDE history page. According to the catalog, the second score agrees with the PGN Mentor score on moves 1 to 45 and on Black's 46th and 47th moves, but differs on White's 46th and 47th moves. The stretch in this study ends at move 38, before that difference, and both scores give the same result. Every bracketed sequence in this file was replayed move by move with python-chess. No engine analysis is used. The Spanish annotator is a modern writer, so I do not quote him; where I mention an idea of his, I paraphrase it. Anything about why a move was chosen, or what the players thought, is marked as inference.</p>
+<p>How to use this file: Part One is the full study, with candidate moves and hints. Part Two is a short fun mode. Every move is spoken first, with the notation in brackets. Pause at each list of candidates before you hear the real move. The result is kept for the end of Part One.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. London, 1783. Philidor is playing Black against Count Bruehl.</p>
+<p>The players. Francois-Andre Danican Philidor, with Black, was a French composer and chess master, born in Dreux in 1726 and died in London in 1795. He wrote the book Analyse du jeu des Echecs in 1749, which was regarded as a standard chess manual for at least a century, and he is often linked with the saying that the pawns are the soul of chess. Count Bruehl, with White, was one of the players Philidor met in London. I have no biography of him that I could check.</p>
+<p>Why this game. Philidor is famous for his ideas about pawns, and this game shows a slow pawn struggle. The stretch runs from move 13, when Black advances the pawn on the h-file, to move 38, when Black's knight takes a pawn on f4.</p>
+<p>How to listen. After every move, ask three questions. Which pawns are advanced, and which pieces support them? Which files are open for the rooks? And where are the kings?</p>
+<p>Psychology. My sources do not record what either player felt. Inference: Philidor's reputation rests on patient play with pawns, and the moves in this game fit that reputation.</p>
+<p>The opening, at medium length. White plays the pawn to e4 (1.e4), and Black the pawn to e5 (1...e5). White plays the bishop to c4 (2.Bc4), the Bishop's Opening. Black plays the pawn to c6 (2...c6). White plays the queen to e2 (3.Qe2), and Black the pawn to d6 (3...d6). White plays the pawn to c3 (4.c3), and Black the pawn to f5 (4...f5). White plays the pawn to d3 (5.d3), and Black the knight to f6 (5...Nf6). White takes the pawn on f5 (6.exf5), and Black takes back with the bishop (6...Bxf5). White plays the pawn to d4 (7.d4), and Black pushes the pawn to e4 (7...e4). White plays the bishop to g5 (8.Bg5), and Black the pawn to d5 (8...d5). White retreats the bishop to b3 (9.Bb3), and Black plays the bishop to d6 (9...Bd6). White plays the knight to d2 (10.Nd2), and Black the knight from b8 to d7 (10...Nbd7). White plays the pawn to h3 (11.h3), and Black the pawn to h6 (11...h6). White retreats the bishop to e3 (12.Be3), and Black plays the queen to e7 (12...Qe7). We are at move 13.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>We are after Black's 12th move, the queen to e7. White to play move 13.</p>
+<p>White's pieces:</p>
+<ul><li>King on e1.</li><li>Queen on e2.</li><li>Rooks on a1 and h1.</li><li>Bishops on b3 and e3.</li><li>Knights on d2 and g1.</li><li>Pawns on a2, b2, c3, d4, f2, g2 and h3, seven in all.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on e8.</li><li>Queen on e7.</li><li>Rooks on a8 and h8.</li><li>Bishops on d6 and f5.</li><li>Knights on d7 and f6.</li><li>Pawns on a7, b7, c6, d5, e4, g7 and h6, seven in all.</li></ul>
+<p>Material: each side has a queen, two rooks, two bishops, two knights and seven pawns. In points, 38 each. The material is level.</p>
+<p>The kings. Both kings are still in the centre, on e1 and e8. Both sides can castle.</p>
+<p>The pawns. Black has a pawn on e4, advanced into White's half of the board. It is attacked by the knight on d2, and protected by the pawn on d5, the bishop on f5, the knight on f6 and the queen on e7. White has pawns on c3 and d4.</p>
+<p>The pieces. White's bishop on b3 looks at the pawn on d5. Black's bishop on f5 is active on the diagonal. White's knight on g1 has not moved yet.</p>
+<p>Plans for White: bring out the knight on g1, castle, and challenge Black's pawn on e4. Plans for Black: keep the pawn on e4 safe, bring the pieces to good squares, and use the pawns on the king's side.</p>
+<p>Plan health check. Both plans are healthy. Neither side has a weakness yet.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 13, White.</p>
+<p>Candidates. White could push the pawn to f4. White could play the knight from g1 to f3, or push the pawn to c4. Hint: one pawn move goes to f4, where the pawn blocks the way of Black's pawn on e4.</p>
+<p>The real move: the pawn to f4 (13.f4). The pawn on f4 is protected by the bishop on e3.</p>
+<p>Move 13, Black. Pivotal.</p>
+<p>Candidates. Black could push the pawn to h5. Black could castle on the king's side, or play the pawn to g5. Hint: one pawn move goes to h5, and it stops White from pushing the pawn to g4 easily.</p>
+<p>The real move: the pawn to h5 (13...h5). The modern Spanish annotator paraphrased in the catalog sees this as a modern idea: Black stops White's expansion with the pawn to g4. The pawn on h5 is attacked by the queen on e2, and protected by the knight on f6 and the rook on h8.</p>
+<p>Concept detected: restraining the enemy pawns. How was it organised? White has just played the pawn to f4. How was it enabled? Black's pawn on h6 can go to h5. How was it executed? By 13...h5, which takes control of the square g4.</p>
+<p>Move 14, White.</p>
+<p>Candidates. White could push the pawn to c4, attacking the pawn on d5. White could play the knight from g1 to f3. Hint: one pawn move attacks the pawn on d5.</p>
+<p>The real move: the pawn to c4 (14.c4). The pawn on c4 attacks the pawn on d5.</p>
+<p>Move 14, Black.</p>
+<p>Candidates. Black could push the pawn to a6. Black could castle, or push the pawn to c5. Hint: one pawn move goes to a6.</p>
+<p>The real move: the pawn to a6 (14...a6).</p>
+<p>Move 15, White.</p>
+<p>Candidates. White could take the pawn on d5 with the pawn on c4. White could play the queen to f2. Hint: the pawn on c4 takes the pawn on d5.</p>
+<p>The real move: the pawn takes d5 (15.cxd5).</p>
+<p>Move 15, Black.</p>
+<p>Candidates. Black could take the pawn on d5 with the pawn on c6. Black could take with the knight. Hint: the pawn on c6 takes back.</p>
+<p>The real move: the pawn takes d5 (15...cxd5). The c-file is now open.</p>
+<p>Move 16, White.</p>
+<p>Candidates. White could play the queen to f2. White could play the knight from g1 to f3. Hint: one queen move goes to f2.</p>
+<p>The real move: queen to f2 (16.Qf2).</p>
+<p>Move 16, Black.</p>
+<p>Candidates. Black could castle on the king's side. Black could move the queen. Hint: Black castles.</p>
+<p>The real move: Black castles on the king's side (16...O-O). The king is now on g8.</p>
+<p>Move 17, White.</p>
+<p>Candidates. White could play the knight from g1 to e2. White could castle. Hint: one knight move goes to e2.</p>
+<p>The real move: knight to e2 (17.Ne2).</p>
+<p>Move 17, Black.</p>
+<p>Candidates. Black could push the pawn to b5. Black could move a knight. Hint: one pawn move goes to b5, gaining space on the queen's side.</p>
+<p>The real move: the pawn to b5 (17...b5).</p>
+<p>Move 18, White.</p>
+<p>Candidates. White could castle on the king's side. White could play the knight to g3. Hint: White castles.</p>
+<p>The real move: White castles on the king's side (18.O-O). The king is now on g1.</p>
+<p>Move 18, Black.</p>
+<p>Candidates. Black could play the knight from d7 to b6. Black could move the other knight. Hint: one knight move goes to b6, where it protects the pawn on d5.</p>
+<p>The real move: knight to b6 (18...Nb6).</p>
+<p>Move 19, White.</p>
+<p>Candidates. White could play the knight from e2 to g3, attacking the bishop on f5 and the pawn on h5. White could move a rook. Hint: one knight move attacks the bishop on f5.</p>
+<p>The real move: knight to g3 (19.Ng3). The bishop on f5 is attacked by the knight on g3, and it is not protected.</p>
+<p>Move 19, Black.</p>
+<p>Candidates. Black could push the pawn to g6, protecting the bishop on f5. Black could move the bishop. Hint: one pawn move protects the bishop.</p>
+<p>The real move: the pawn to g6 (19...g6). The bishop on f5 is now protected by the pawn on g6.</p>
+<p>Move 20, White.</p>
+<p>Candidates. White could play the rook from a1 to c1, on the open c-file. White could take the bishop on f5. Hint: one rook move puts the rook on the open c-file.</p>
+<p>The real move: rook to c1 (20.Rac1).</p>
+<p>Move 20, Black.</p>
+<p>Candidates. Black could play the knight from b6 to c4. Black could move a rook. Hint: one knight move goes to c4, a square supported by the pawns on b5 and d5.</p>
+<p>The real move: knight to c4 (20...Nc4). The knight on c4 is attacked by the rook on c1, the knight on d2 and the bishop on b3, and protected by the pawns on b5 and d5.</p>
+<p>Move 21, White.</p>
+<p>Candidates. White could take the bishop on f5 with the knight from g3. White could take the knight on c4. Hint: the knight takes the bishop on f5.</p>
+<p>The real move: knight takes f5 (21.Nxf5).</p>
+<p>Move 21, Black.</p>
+<p>Candidates. Black could take the knight on f5 with the pawn on g6. Black could move the king, or a rook. Hint: the pawn on g6 takes the knight.</p>
+<p>The real move: the pawn takes f5 (21...gxf5). The knight and the bishop have been traded, and the material is level again, 34 points each.</p>
+<p>Move 22, White.</p>
+<p>Candidates. White could play the queen to g3, with check. White could take the knight on c4. Hint: one queen move gives check on the g-file.</p>
+<p>The real move: queen to g3, check (22.Qg3+).</p>
+<p>Move 22, Black. Black has five legal moves.</p>
+<p>Candidates. Black could play the queen to g7, blocking the check. Black could move the king. Hint: the queen goes to g7.</p>
+<p>The real move: queen to g7 (22...Qg7).</p>
+<p>Move 23, White. Pivotal.</p>
+<p>Candidates. White could take the queen on g7 with the queen, with check. White could move the queen away. Hint: the queens are traded.</p>
+<p>The real move: queen takes g7, check (23.Qxg7+).</p>
+<p>Move 23, Black. Black has one legal move.</p>
+<p>The real move: king takes g7 (23...Kxg7).</p>
+<p>Material count. The queens are gone. Each side has two rooks, two bishops, one knight and seven pawns. In points, 25 each. The material is level.</p>
+<p>Move 24, White.</p>
+<p>Candidates. White could take the knight on c4 with the bishop from b3. White could take the pawn on c4 with a knight. Hint: the bishop takes the knight on c4.</p>
+<p>The real move: bishop takes c4 (24.Bxc4).</p>
+<p>Move 24, Black.</p>
+<p>Candidates. Black could take the bishop on c4 with the pawn on b5. Black could take with the pawn on d5. Hint: the pawn on b5 takes the bishop.</p>
+<p>The real move: the pawn takes c4 (24...bxc4). Black's pawn on c4 is attacked by the rook on c1 and the knight on d2, and protected by the pawn on d5.</p>
+<p>Move 25, White.</p>
+<p>Candidates. White could push the pawn to g3. White could take the pawn on c4. Hint: one pawn move goes to g3.</p>
+<p>The real move: the pawn to g3 (25.g3).</p>
+<p>Move 25, Black.</p>
+<p>Candidates. Black could play the rook from a8 to b8, on the b-file. Black could move the other rook. Hint: one rook move goes to b8, attacking the pawn on b2.</p>
+<p>The real move: rook to b8 (25...Rab8).</p>
+<p>Move 26, White.</p>
+<p>Candidates. White could push the pawn to b3, attacking the pawn on c4. White could move a rook. Hint: one pawn move attacks the pawn on c4.</p>
+<p>The real move: the pawn to b3 (26.b3).</p>
+<p>Move 26, Black. Pivotal.</p>
+<p>Candidates. Black could play the bishop from d6 to a3, attacking the rook on c1. Black could take the pawn on b3. Hint: one bishop move attacks the rook on c1.</p>
+<p>The real move: bishop to a3 (26...Ba3). The rook on c1 is attacked by the bishop on a3.</p>
+<p>Concept detected: driving a rook away. How was it organised? Black's rook is on b8, and the c-file is open. How was it enabled? The bishop on d6 can reach a3. How was it executed? By 26...Ba3. The rook on c1 has to deal with the bishop.</p>
+<p>Move 27, White.</p>
+<p>Candidates. White could play the rook from c1 to c2. White could move the bishop. Hint: one rook move goes to c2.</p>
+<p>The real move: rook to c2 (27.Rc2).</p>
+<p>Move 27, Black.</p>
+<p>Candidates. Black could take the pawn on b3 with the pawn on c4. Black could move the bishop. Hint: the pawn on c4 takes the pawn on b3.</p>
+<p>The real move: the pawn takes b3 (27...cxb3).</p>
+<p>Move 28, White.</p>
+<p>Candidates. White could take the pawn on b3 with the pawn on a2. White could take with the knight. Hint: the pawn on a2 takes the pawn on b3.</p>
+<p>The real move: the pawn takes b3 (28.axb3).</p>
+<p>Move 28, Black.</p>
+<p>Candidates. Black could play the rook from b8 to c8, on the c-file. Black could move the other rook. Hint: one rook move goes to the c-file.</p>
+<p>The real move: rook to c8 (28...Rbc8). The rooks on c2 and c8 attack each other.</p>
+<p>Move 29, White.</p>
+<p>Candidates. White could take the rook on c8 with the rook. White could move the rook away. Hint: the rooks are traded.</p>
+<p>The real move: rook takes c8 (29.Rxc8).</p>
+<p>Move 29, Black.</p>
+<p>Candidates. Black could take the rook on c8 with the rook from f8. Hint: Black takes back.</p>
+<p>The real move: rook takes c8 (29...Rxc8). Black has the open c-file.</p>
+<p>Material count. Each side has one rook, one bishop and one knight. White has five pawns and Black has six pawns. White has 16 points and Black has 16 points. The material is level, but Black has one more pawn.</p>
+<p>Move 30, White.</p>
+<p>Candidates. White could play the rook from f1 to a1. White could move the king. Hint: one rook move goes to a1.</p>
+<p>The real move: rook to a1 (30.Ra1). The bishop on a3 attacks the rook on a1.</p>
+<p>Move 30, Black.</p>
+<p>Candidates. Black could play the bishop from a3 to b4. Black could move the rook. Hint: one bishop move goes to b4.</p>
+<p>The real move: bishop to b4 (30...Bb4).</p>
+<p>Move 31, White.</p>
+<p>Candidates. White could take the pawn on a6 with the rook. White could move the rook. Hint: the rook takes the pawn on a6.</p>
+<p>The real move: rook takes a6 (31.Rxa6).</p>
+<p>Move 31, Black.</p>
+<p>Candidates. Black could play the rook from c8 to c3, on the third rank. Black could move the bishop. Hint: one rook move goes to c3.</p>
+<p>The real move: rook to c3 (31...Rc3). The rook on c3 attacks the bishop on e3 and the pawn on b3.</p>
+<p>Move 32, White.</p>
+<p>Candidates. White could play the king to f2, protecting the bishop on e3. White could move the rook. Hint: one king move protects the bishop.</p>
+<p>The real move: king to f2 (32.Kf2).</p>
+<p>Move 32, Black.</p>
+<p>Candidates. Black could play the rook from c3 to d3. Black could take the bishop on e3. Hint: one rook move goes to d3.</p>
+<p>The real move: rook to d3 (32...Rd3).</p>
+<p>Move 33, White.</p>
+<p>Candidates. White could play the rook from a6 to a2. White could move the king. Hint: one rook move goes to a2.</p>
+<p>The real move: rook to a2 (33.Ra2).</p>
+<p>Move 33, Black.</p>
+<p>Candidates. Black could take the knight on d2 with the bishop on b4. Black could move the rook. Hint: the bishop takes the knight on d2.</p>
+<p>The real move: bishop takes d2 (33...Bxd2).</p>
+<p>Move 34, White.</p>
+<p>Candidates. White could take the bishop on d2 with the rook from a2. Hint: the rook takes the bishop.</p>
+<p>The real move: rook takes d2 (34.Rxd2).</p>
+<p>Move 34, Black.</p>
+<p>Candidates. Black could take the pawn on b3 with the rook. Black could take the rook on d2. Hint: the rook takes the pawn on b3.</p>
+<p>The real move: rook takes b3 (34...Rxb3).</p>
+<p>Material count. Each side has one rook, one bishop and pawns. White has five pawns and Black has six pawns. White has 12 points and Black has 12 points. The material is level, but Black has one more pawn.</p>
+<p>Move 35, White.</p>
+<p>Candidates. White could play the rook from d2 to c2. White could move the king. Hint: one rook move goes to c2.</p>
+<p>The real move: rook to c2 (35.Rc2).</p>
+<p>Move 35, Black. Pivotal.</p>
+<p>Candidates. Black could push the pawn to h4, attacking the pawn on g3. Black could move the rook. Hint: one pawn move attacks the pawn on g3.</p>
+<p>The real move: the pawn to h4 (35...h4).</p>
+<p>Move 36, White.</p>
+<p>Candidates. White could play the rook to c7, with check. White could take the pawn on h4. Hint: one rook move gives check on the seventh rank.</p>
+<p>The real move: rook to c7, check (36.Rc7+).</p>
+<p>Move 36, Black.</p>
+<p>Candidates. Black could play the king to g6. Black could move the king elsewhere. Hint: the king goes to g6.</p>
+<p>The real move: king to g6 (36...Kg6).</p>
+<p>Move 37, White.</p>
+<p>Candidates. White could take the pawn on h4 with the pawn on g3. White could move the rook. Hint: the pawn takes the pawn on h4.</p>
+<p>The real move: the pawn takes h4 (37.gxh4).</p>
+<p>Move 37, Black.</p>
+<p>Candidates. Black could play the knight from f6 to h5. Black could move the rook. Hint: one knight move goes to h5.</p>
+<p>The real move: knight to h5 (37...Nh5). The knight on h5 is attacked by the pawn on f4.</p>
+<p>Move 38, White.</p>
+<p>Candidates. White could play the rook from c7 to d7, attacking the pawn on d5. White could move the rook elsewhere. Hint: one rook move attacks the pawn on d5.</p>
+<p>The real move: rook to d7 (38.Rd7). The pawn on d5 is attacked by the rook on d7, and it is not protected.</p>
+<p>Move 38, Black.</p>
+<p>Candidates. Black could take the pawn on f4 with the knight from h5. Black could move the rook. Hint: the knight takes the pawn on f4.</p>
+<p>The real move: knight takes f4 (38...Nxf4).</p>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after Black's 38th move, the knight takes f4. White has a king on f2, a bishop on e3, a rook on d7, and three pawns, on d4, h3 and h4. Black has a king on g6, a rook on b3, a knight on f4, and three pawns, on d5, e4 and f5. White is to play move 39.</p>
+<p>Each side has 11 points. White has a rook, a bishop and three pawns. Black has a rook, a knight and three pawns. Black's pawn on d5 is attacked by the rook on d7. Black's pawns on e4 and f5 are advanced, and Black's knight on f4 stands in White's half of the board.</p>
+<p>Looking back over the stretch, there are four moments to remember. First, Black's pawn goes to h5, taking control of the square g4. Second, the queens come off on g7, and the game becomes an ending. Third, Black's bishop goes to a3 and attacks the rook on c1, and later Black's rook reaches the third rank. Fourth, Black's pawn goes to h4, and the knight goes to h5 and takes the pawn on f4. The material has stayed level or nearly level for most of the stretch, so the difference lies in the activity of the pieces and the pawns.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>The score runs for nine more moves, to move 47. White takes the knight with the bishop (39.Bxf4), and Black's rook gives check on f3 (39...Rf3+) and then takes the bishop (40...Rxf4). Later Black's pawns advance: the pawn to f4 (43...f4), the pawn to e3 (46...e3) and the pawn to f3 (47...f3). The file gives the game as 0-1. Philidor won. The catalog notes that the rook-and-bishop ending gives Black two connected passed pawns. The final position is not checkmate, and White still has legal moves. Inference: Count Bruehl resigned, but I cannot confirm it from the score.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Count Bruehl versus Philidor, London 1783, five best moves, in order.</p>
+<p>Quick board picture. Black has an advanced pawn on e4. Neither king has castled. The pawns on the king's side are about to move.</p>
+<p>Best move 1.<br>
+Overview: a pawn goes to h5 on the king's side.<br>
+The real move: the pawn to h5 (13...h5).</p>
+<p>Best move 2.<br>
+Overview: a knight settles on c4, supported by two pawns.<br>
+The real move: knight to c4 (20...Nc4).</p>
+<p>Best move 3.<br>
+Overview: the queens meet on g7.<br>
+The real move: queen takes g7, check (23.Qxg7+). Black's king takes the queen (23...Kxg7).</p>
+<p>Best move 4.<br>
+Overview: a bishop attacks a rook from a3.<br>
+The real move: bishop to a3 (26...Ba3). White's rook goes to c2 (27.Rc2).</p>
+<p>Best move 5.<br>
+Overview: a pawn goes to h4, and a knight follows.<br>
+The real move: the pawn to h4 (35...h4). Later the knight goes to h5 (37...Nh5) and takes the pawn on f4 (38...Nxf4).</p>
+<p>Result, kept for the end: Black won, 0-1.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="51-labourdonnais-mcdonnell-1834-match4-game4.html">Previous study</a></li><li><a href="53-anderssen-steinitz-1866-game13.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

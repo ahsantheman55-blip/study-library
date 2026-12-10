@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 60: The Rook on d5, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="59-walther-fischer-1959.html">Previous study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 60: The Rook on d5</h1>
+<p>Mikhail Tal versus Robert Fischer, Candidates Tournament, Curacao, 1962, round 4<br>
+Event: Candidates Tournament, Curacao, 1962, round 4<br>
+Theme: the Najdorf Sicilian, a queenless middle game, rooks against rooks, a knight against a bishop, a rook given for a knight, advanced pawns, and two rooks against a rook and a bishop<br>
+Stretch covered: moves 41 to 58 (18 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the PGN Mentor file for Fischer (Event "Candidats Tournament", round 4, ECO B92). The catalog says that no second full score was found, so only the Wikipedia article on the fortress and the file headers back it. That Wikipedia article says that Tal had the advantage after 41 moves, but Fischer gave up the exchange and drew. Every bracketed sequence in this file was replayed move by move with python-chess. No engine analysis is used, no annotator is quoted, and anything about why a move was chosen, or what the players thought, is marked as inference.</p>
+<p>How to use this file: Part One is the full study, with candidate moves and hints. Part Two is a short fun mode. Every move is spoken first, with the notation in brackets. Pause at each list of candidates before you hear the real move. The result is kept for the end of Part One.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Curacao, 1962. The Candidates Tournament that decides who will challenge the world champion. Mikhail Tal is playing White against the young Robert Fischer.</p>
+<p>The players. Mikhail Tal, with White, was a Latvian and Soviet player who had been world champion from 1960 to 1961. He was famous for bold attacks. Robert Fischer, with Black, was an American player who later became world champion. In 1962 he was still a teenager.</p>
+<p>Why this game. It is an ending in which Black gives up a rook for a knight, and then holds the position with a rook and a bishop against two rooks. The stretch runs from move 41, when White's king goes to h2, to move 58, when White's rook goes to e4. The game ends there.</p>
+<p>How to listen. After every move, ask three questions. Which pieces does each side have? Where are the rooks? And where are the kings?</p>
+<p>Psychology. My sources do not record what either player felt. Inference: a player who is under pressure often looks for an active way to change the nature of the game, even at the cost of material.</p>
+<p>The opening, at medium length. White plays the pawn to e4 (1.e4), and Black the pawn to c5 (1...c5), the Sicilian Defence. White plays the knight to f3 (2.Nf3), and Black the pawn to d6 (2...d6). White plays the pawn to d4 (3.d4), and Black takes it (3...cxd4). White takes back with the knight (4.Nxd4), and Black the knight to f6 (4...Nf6). White plays the knight to c3 (5.Nc3), and Black the pawn to a6 (5...a6), the Najdorf. White plays the bishop to e2 (6.Be2), and Black the pawn to e5 (6...e5). White plays the knight to b3 (7.Nb3), and Black the bishop to e6 (7...Be6). White castles (8.O-O), and Black the knight from b8 to d7 (8...Nbd7). White plays the pawn to a4 (9.a4), and Black the bishop to e7 (9...Be7). White plays the pawn to f4 (10.f4), and Black the queen to c7 (10...Qc7). White plays the bishop to e3 (11.Be3), and Black castles (11...O-O). White plays the pawn to a5 (12.a5), and Black the pawn to b5 (12...b5).</p>
+<p>Later, the queens are traded on move 36, and the game becomes a fight of rooks and minor pieces. White's pawn reaches f6. Black plays the pawn to g6 (40...g6). We are at move 41.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>We are after Black's 40th move, the pawn to g6. White to play move 41.</p>
+<p>White's pieces:</p>
+<ul><li>King on h1.</li><li>Rooks on a7 and b1.</li><li>Knight on d5.</li><li>Pawns on e4, f6, g2 and h3, four in all.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8.</li><li>Rooks on c8 and d3.</li><li>Bishop on f8.</li><li>Pawns on d6, e5, f7, g6 and h4, five in all.</li></ul>
+<p>Material: each side has two rooks. White has a knight and Black has a bishop. White has four pawns and Black has five pawns. White has 17 points and Black has 18 points. Black is one point ahead.</p>
+<p>The kings. White's king is on h1, in the corner. Black's king is on g8, near its pawns.</p>
+<p>The rooks. White's rook on a7 is on the seventh rank. Black's rook on d3 is deep in White's half of the board. White's rook on b1 is on the first rank, and Black's rook on c8 is on the eighth rank.</p>
+<p>The minor pieces. White's knight on d5 is in the centre, and it is protected by the pawn on e4. Black's bishop on f8 is on the back rank.</p>
+<p>The pawns. White has an advanced pawn on f6, and Black has a pawn on g6 next to it.</p>
+<p>Plans for White: use the rooks and the knight, and keep the advanced pawn on f6. Plans for Black: use the active rook on d3, and look for activity with the rooks and the bishop.</p>
+<p>Plan health check. Black has one more pawn, but White's pieces are well placed.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 41, White.</p>
+<p>Candidates. White could play the king to h2. White could move a piece. Hint: the king steps out of the corner.</p>
+<p>The real move: king to h2 (41.Kh2).</p>
+<p>Move 41, Black.</p>
+<p>Candidates. Black could take the knight on d5 with the rook from d3. The knight is protected by the pawn on e4. Black could move a piece. Hint: one rook takes the knight.</p>
+<p>The real move: rook takes d5 (41...Rxd5).</p>
+<p>Concept detected: the exchange. How was it organised? Black gives a rook for a knight. How was it enabled? The knight on d5 stood where Black's rook on d3 could reach it. How was it executed? Black takes the knight, and White takes the rook with the pawn on e4.</p>
+<p>Move 42, White.</p>
+<p>Candidates. White could take the rook on d5 with the pawn on e4. White could move a piece. Hint: the pawn takes the rook.</p>
+<p>The real move: the pawn takes d5 (42.exd5).</p>
+<p>Material count. White has two rooks and four pawns. Black has one rook, one bishop and five pawns. White has 14 points and Black has 13 points. White is one point ahead.</p>
+<p>Move 42, Black.</p>
+<p>Candidates. Black could play the bishop from f8 to h6. Black could move a piece. Hint: the bishop comes out to h6.</p>
+<p>The real move: bishop to h6 (42...Bh6).</p>
+<p>Move 43, White.</p>
+<p>Candidates. White could play the rook from a7 to e7, on the seventh rank. White could move a piece. Hint: one rook move goes to e7.</p>
+<p>The real move: rook to e7 (43.Re7).</p>
+<p>Move 43, Black.</p>
+<p>Candidates. Black could play the bishop from h6 to g5. White's pawn on f6 attacks g5. Black could move a piece. Hint: the bishop goes to g5.</p>
+<p>The real move: bishop to g5 (43...Bg5).</p>
+<p>Move 44, White.</p>
+<p>Candidates. White could play the rook from b1 to f1. White could move a piece. Hint: one rook move goes to f1.</p>
+<p>The real move: rook to f1 (44.Rf1).</p>
+<p>Move 44, Black.</p>
+<p>Candidates. Black could play the bishop from g5 to f4, with check. Black could move a piece. Hint: the bishop gives check on f4.</p>
+<p>The real move: bishop to f4, check (44...Bf4+).</p>
+<p>Move 45, White.</p>
+<p>Candidates. White could play the king to g1. White could move the king elsewhere. Hint: the king goes to g1.</p>
+<p>The real move: king to g1 (45.Kg1).</p>
+<p>Move 45, Black.</p>
+<p>Candidates. Black could push the pawn to g5. Black could move a piece. Hint: one pawn move goes to g5.</p>
+<p>The real move: the pawn to g5 (45...g5).</p>
+<p>Move 46, White.</p>
+<p>Candidates. White could play the rook from f1 to b1. White could move a piece. Hint: one rook move goes to b1.</p>
+<p>The real move: rook to b1 (46.Rb1).</p>
+<p>Move 46, Black.</p>
+<p>Candidates. Black could push the pawn to e4. Black could move a piece. Hint: one pawn move attacks the rook on e7.</p>
+<p>The real move: the pawn to e4 (46...e4).</p>
+<p>Move 47, White.</p>
+<p>Candidates. White could take the pawn on e4 with the rook from e7. White could move a piece. Hint: the rook takes the pawn on e4.</p>
+<p>The real move: rook takes e4 (47.Rxe4).</p>
+<p>Move 47, Black.</p>
+<p>Candidates. Black could play the king to h7. Black could move a piece. Hint: the king goes to h7.</p>
+<p>The real move: king to h7 (47...Kh7).</p>
+<p>Move 48, White.</p>
+<p>Candidates. White could play the rook from e4 to e7, attacking the pawn on f7. Black could move a piece. Hint: one rook move attacks the pawn on f7.</p>
+<p>The real move: rook to e7 (48.Re7).</p>
+<p>Move 48, Black.</p>
+<p>Candidates. Black could play the king to g6. Black could move a piece. Hint: the king goes to g6.</p>
+<p>The real move: king to g6 (48...Kg6).</p>
+<p>Move 49, White.</p>
+<p>Candidates. White could play the rook from b1 to b7, on the seventh rank with the other rook. Black could move a piece. Hint: one rook move joins the other rook on the seventh rank.</p>
+<p>The real move: rook to b7 (49.Rbb7).</p>
+<p>Move 49, Black.</p>
+<p>Candidates. Black could take the pawn on f6 with the king. White's rook on e7 attacks f6. Black could move a piece. Hint: the king takes the pawn on f6.</p>
+<p>The real move: king takes f6 (49...Kxf6).</p>
+<p>Move 50, White.</p>
+<p>Candidates. White could take the pawn on f7 with the rook from e7, with check. Black could move a piece. Hint: the rook takes the pawn on f7 and gives check.</p>
+<p>The real move: rook takes f7, check (50.Rxf7+).</p>
+<p>Move 50, Black.</p>
+<p>Candidates. Black could play the king to e5. Black could move a piece. Hint: the king goes to e5.</p>
+<p>The real move: king to e5 (50...Ke5).</p>
+<p>Move 51, White.</p>
+<p>Candidates. White could play the rook from f7 to c7. Black could move a piece. Hint: one rook move goes to c7.</p>
+<p>The real move: rook to c7 (51.Rfc7).</p>
+<p>Move 51, Black.</p>
+<p>Candidates. Black could play the rook from c8 to a8. Black could move a piece. Hint: the rook goes to a8.</p>
+<p>The real move: rook to a8 (51...Ra8).</p>
+<p>Move 52, White.</p>
+<p>Candidates. White could play the rook from b7 to b1. Black could move a piece. Hint: one rook move goes to b1.</p>
+<p>The real move: rook to b1 (52.Rb1).</p>
+<p>Move 52, Black.</p>
+<p>Candidates. Black could take the pawn on d5 with the king. Black could move a piece. Hint: the king takes the pawn on d5.</p>
+<p>The real move: king takes d5 (52...Kxd5).</p>
+<p>Material count. White has two rooks and two pawns. Black has one rook, one bishop and three pawns. White has 12 points and Black has 11 points. White is one point ahead.</p>
+<p>Move 53, White.</p>
+<p>Candidates. White could play the rook from b1 to d1, with check. Black could move a piece. Hint: one rook move gives check on d1.</p>
+<p>The real move: rook to d1, check (53.Rd1+).</p>
+<p>Move 53, Black.</p>
+<p>Candidates. Black could play the king to e6. Black could move the king elsewhere. Hint: the king goes to e6.</p>
+<p>The real move: king to e6 (53...Ke6).</p>
+<p>Move 54, White.</p>
+<p>Candidates. White could play the rook from c7 to c2. Black could move a piece. Hint: one rook move goes to c2.</p>
+<p>The real move: rook to c2 (54.Rc2).</p>
+<p>Move 54, Black.</p>
+<p>Candidates. Black could play the rook from a8 to a3. Black could move a piece. Hint: the rook goes to a3.</p>
+<p>The real move: rook to a3 (54...Ra3).</p>
+<p>Move 55, White.</p>
+<p>Candidates. White could play the king to f2. Black could move a piece. Hint: the king goes to f2.</p>
+<p>The real move: king to f2 (55.Kf2).</p>
+<p>Move 55, Black.</p>
+<p>Candidates. Black could play the rook from a3 to b3. Black could move a piece. Hint: the rook goes to b3.</p>
+<p>The real move: rook to b3 (55...Rb3).</p>
+<p>Move 56, White.</p>
+<p>Candidates. White could play the rook from c2 to e2, with check. Black could move a piece. Hint: one rook move gives check on e2.</p>
+<p>The real move: rook to e2, check (56.Re2+).</p>
+<p>Move 56, Black.</p>
+<p>Candidates. Black could play the king to f5. Black could move the king elsewhere. Hint: the king goes to f5.</p>
+<p>The real move: king to f5 (56...Kf5).</p>
+<p>Move 57, White.</p>
+<p>Candidates. White could play the rook from d1 to d5, with check. Black could move a piece. Hint: one rook move gives check on d5.</p>
+<p>The real move: rook to d5, check (57.Rd5+).</p>
+<p>Move 57, Black.</p>
+<p>Candidates. Black could play the king to f6. Black could move the king elsewhere. Hint: the king goes to f6.</p>
+<p>The real move: king to f6 (57...Kf6).</p>
+<p>Move 58, White.</p>
+<p>Candidates. White could play the rook from e2 to e4. Black's bishop on f4 attacks e4. Black could move a piece. Hint: one rook move goes to e4.</p>
+<p>The real move: rook to e4 (58.Re4).</p>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>We are after White's 58th move, the rook to e4. This is also the last move of the game in the file.</p>
+<p>White's pieces:</p>
+<ul><li>King on f2.</li><li>Rooks on d5 and e4.</li><li>Pawns on g2 and h3, two in all.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on f6.</li><li>Rook on b3.</li><li>Bishop on f4.</li><li>Pawns on d6, g5 and h4, three in all.</li></ul>
+<p>Material: White has two rooks and two pawns. Black has one rook, one bishop and three pawns. White has 12 points and Black has 11 points. White is one point ahead.</p>
+<p>The kings. White's king is on f2. Black's king is on f6, in the centre, near its pawns.</p>
+<p>The rooks. White's rooks are on d5 and e4, in the centre. Black's rook is on b3, on the third rank.</p>
+<p>The bishop. Black's bishop on f4 is on a dark square, and the rook on e4 attacks it. The pawn on g5 protects it.</p>
+<p>Black is not in check, and Black has twenty-four legal moves.</p>
+<p>A review of the material. At the start of the stretch, White had two rooks, a knight and four pawns, and Black had two rooks, a bishop and five pawns. Then Black gave a rook for a knight, and White took the rook with a pawn. After that, White has two rooks against Black's rook and bishop, and Black has one more pawn than White.</p>
+<p>A review of Black's king. Black's king travels a long way: from g8 to h7, then to g6, then to f6, then to e5, then to d5, then to e6, then to f5, and then to f6. Inference: Black's king becomes an active piece in the centre.</p>
+<p>A review of White's rooks. White's rooks move often. They go to the seventh rank, and they give checks on f7, d1, e2 and d5. Inference: White tries to keep the rooks active, and Black's king and bishop have to stay careful.</p>
+<p>Listening exercise on the checks. Find the moves that give check in the stretch. They are: bishop to f4 (44...Bf4+), rook takes f7 (50.Rxf7+), rook to d1 (53.Rd1+), rook to e2 (56.Re2+), and rook to d5 (57.Rd5+).</p>
+<p>Listening exercise on the captures. Find the captures in the stretch. They are: rook takes d5 (41...Rxd5), the pawn takes d5 (42.exd5), rook takes e4 (47.Rxe4), king takes f6 (49...Kxf6), rook takes f7 (50.Rxf7+), and king takes d5 (52...Kxd5).</p>
+<p>A note on the title. The title of this study is the rook on d5. Black's rook went to d5 on move 41, when it took White's knight.</p>
+<p>A longer look at the exchange on move 41. Before Black's move, White had a knight on d5, protected by the pawn on e4, and two rooks. Black had two rooks and a bishop. Black's rook on d3 took the knight on d5, and White's pawn on e4 took the rook on d5. After these two moves, White has two rooks against Black's one rook and one bishop. A rook is worth more than a knight, so Black gave up material in this exchange. Inference: Black accepted this loss of material to change the game and to keep the pieces active.</p>
+<p>A longer look at the pawns. At the start of the stretch, White has four pawns and Black has five pawns. During the stretch, White loses the pawn on f6, which Black's king takes on move 49, and the pawn on d5, which Black's king takes on move 52. Black loses the pawn on e4, which White's rook takes on move 47, and the pawn on f7, which White's rook takes on move 50. At the end of the stretch, White has two pawns, on g2 and h3, and Black has three pawns, on d6, g5 and h4. Black's pawns on g5 and h4 are on the king's side, and Black's pawn on d6 is in the centre.</p>
+<p>A longer look at the rooks of White. White begins the stretch with rooks on a7 and b1. During the stretch, the rooks visit e7, f1, b1, e4, e7, b7, f7, c7, b1, d1, c2, e2, d5 and e4. Notice that the rooks often go to the seventh rank, and that they often give check. Inference: White uses the rooks to press Black's position, and Black has to answer with the king and the bishop.</p>
+<p>A longer look at Black's rook and bishop. Black's rook starts on c8 and later goes to a8, then to a3, and then to b3. Black's bishop starts on f8 and goes to h6, then to g5, and then to f4, where it stays for the rest of the stretch. On f4 the bishop gives check to White's king on move 44. Inference: Black's bishop on f4 is a steady piece, and Black's rook on b3 is active on the third rank.</p>
+<p>Piece by piece, at the end of the stretch. White's king on f2 is near the centre. White's rook on d5 is on the fifth rank, and White's rook on e4 is on the fourth rank. White's pawns on g2 and h3 are on the king's side. Black's king on f6 is in the centre. Black's rook on b3 is on the third rank. Black's bishop on f4 is protected by the pawn on g5. Black's pawns are on d6, g5 and h4.</p>
+<p>Listening exercise on the kings. Follow each king through the stretch. White's king goes from h1 to h2, then to g1, and then to f2. Black's king goes from g8 to h7, then to g6, then to f6, then to e5, then to d5, then to e6, then to f5, and then to f6. Count how many times each king moves. White's king moves three times, and Black's king moves eight times.</p>
+<p>Listening exercise on the files. Notice the files on which the rooks stand. At the start, White's rooks are on the a-file and the b-file, and Black's rooks are on the c-file and the d-file. At the end, White's rooks are on the d-file and the e-file, and Black's rook is on the b-file. Ask yourself which files are open, and which pieces use them.</p>
+<p>How to think about two rooks against a rook and a bishop. Two rooks are worth ten points, and a rook and a bishop are worth eight points. So White has more in pieces, but Black has one more pawn. The question in such an ending is whether the side with two rooks can find open lines, and whether the side with the rook and the bishop can keep its pieces working together. In this stretch, Black's king comes to the centre, and Black's bishop stays on f4. Inference: Black's pieces seem to work together well enough to hold White's rooks.</p>
+<p>Teaching pointer: when you listen to an ending, keep a running count of the pieces. Say to yourself, after each capture, what each side has left. In this stretch, the key change comes on moves 41 and 42, when Black gives a rook for a knight. After that, the count stays the same until the end of the stretch, except for the pawns.</p>
+<p>Teaching pointer: watch the kings. A king that is safe in the middle game may become a strong piece in the ending. Black's king moves eight times in this stretch, and it takes two pawns, on f6 and on d5. Inference: Black's king is one of the reasons that Black can hold the position.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Now the result. The game was a draw. In the file the result is given as a draw, and the catalog agrees. The game ends after 58 moves, with White's rook to e4. The catalog says that the Wikipedia article on the fortress states that Tal had the advantage after 41 moves, but Fischer gave up the exchange and drew. Inference: Black's active king, rook and bishop held the position together, and White's two rooks could not break through. That is why this game is a good example of a defensive save by Black.</p>
+<p>The catalog lists this game as number 138.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Daniel again, and this time we play. You hear five of the best moves of the stretch, and you decide which is your favourite. Do not look at the end of this part until you have chosen.</p>
+<p>One: rook takes d5 (41...Rxd5).<br>
+Two: bishop to f4, check (44...Bf4+).<br>
+Three: rook takes e4 (47.Rxe4).<br>
+Four: king takes f6 (49...Kxf6).<br>
+Five: rook to d5, check (57.Rd5+).</p>
+<p>Which is your favourite?</p>
+<p>Result, kept for the end: the game was a draw.</p>
+<p>For the full explanation, with candidate moves and hints, go back to Part One.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="59-walther-fischer-1959.html">Previous study</a></li></ul></nav></footer>
+</body>
+</html>
