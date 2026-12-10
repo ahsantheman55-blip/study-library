@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 10: Kasparov's Immortal, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="09-karpov-unzicker-1974.html">Previous study</a></li><li><a href="11-anderssen-kieseritzky-1851.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 10: Kasparov's Immortal</h1>
+<p>Garry Kasparov versus Veselin Topalov, Hoogovens tournament, Wijk aan Zee, 1999<br>
+Theme: the rook sacrifice to open the king, the king hunt across the board, quiet moves in the middle of an attack, and counter-attack by the defender<br>
+Stretch covered: moves 15 to 44 (30 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Kasparov collection (Kasparov.pgn), Hoogovens, Wijk aan Zee, round 4, 20 January 1999, cross-checked against the Wikipedia article "Kasparov's Immortal", replayed move by move with python-chess. Annotations by Kasparov, Topalov, Robert Byrne and others are paraphrased, not quoted.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Wijk aan Zee, a seaside village in the Netherlands, January 1999. The Hoogovens tournament, named after the steelworks that sponsored it, is one of the strongest annual events in the world.</p>
+<p>White is Garry Kasparov, world champion since 1985 and the world's highest-rated player, rated 2812 at the time. He was thirty-five. His style was dynamic, aggressive and deeply prepared.</p>
+<p>Black is Veselin Topalov of Bulgaria, twenty-three, rated 2700, one of the rising stars of the elite. Topalov was a fighting, sharp player who loved complications. He would become FIDE world champion in 2005.</p>
+<p>More on the two players. Kasparov grew up in Baku, Azerbaijan, trained at Botvinnik's school like Karpov before him, and became the youngest undisputed world champion in 1985, at twenty-two, by beating Karpov. By 1999 he had held the world number one ranking for well over a decade. His preparation was legendary, and he played with enormous energy at the board.</p>
+<p>Topalov grew up in Bulgaria and became a grandmaster as a teenager. He was known for dynamic, uncompromising chess and a willingness to sacrifice material for activity. In other words, he was exactly the kind of opponent who would accept a complicated fight rather than steer for safety, which is part of why this game became so wild.</p>
+<p>Psychology on the day. The Wikipedia article notes that Topalov's first move gave a position Kasparov had never met before in classical play. That's documented. Topalov's later comments, analysing for hours with his second Silvio Danailov and telling the press he had drawing chances, are also documented. My inference: Kasparov, facing an unfamiliar opening against a dangerous young opponent, chose an aggressive set-up with opposite-side castling, the kind of position where the strongest calculator wins, and he trusted himself to be that player.</p>
+<p>The opening, at medium length. Kasparov opened with the king's pawn (1.e4), Topalov the pawn to d6 (1...d6), the Pirc Defence. Pawn to d4 (2.d4), knight to f6 (2...Nf6), knight to c3 (3.Nc3), pawn to g6 (3...g6), bishop to e3 (4.Be3), bishop to g7 (4...Bg7), queen to d2 (5.Qd2), and the pawn to c6 (5...c6). Pawn to f3 (6.f3), pawn to b5 (6...b5), knight to e2 (7.Nge2), knight to d7 (7...Nbd7), bishop to h6 (8.Bh6), bishop takes h6 (8...Bxh6), queen takes h6 (9.Qxh6). White's queen is now deep in Black's kingside, so Black will not castle short.</p>
+<p>Bishop to b7 (9...Bb7), pawn to a3 (10.a3), pawn to e5 (10...e5), White castles long (11.O-O-O), queen to e7 (11...Qe7), king to b1 (12.Kb1), pawn to a6 (12...a6), knight to c1 (13.Nc1), and Black castles long too (13...O-O-O). Knight to b3 (14.Nb3), and Black takes on d4 (14...exd4). Annotators approve this capture.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 14th move, pawn takes d4. White to play move 15.</p>
+<p>White's pieces:</p>
+<ul><li>King on b1, castled queenside.</li><li>Queen on h6.</li><li>Rooks on d1 and h1.</li><li>One bishop, on f1. The dark-squared bishop was exchanged.</li><li>Knights on b3 and c3.</li><li>Pawns on a3, b2, c2, e4, f3, g2 and h2. Seven pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on c8, castled queenside.</li><li>Queen on e7.</li><li>Rooks on d8 and h8.</li><li>One bishop, on b7.</li><li>Knights on d7 and f6.</li><li>Pawns on a6, b5, c6, d6, d4, f7, g6 and h7. Eight pawns.</li></ul>
+<p>Material: Black is a pawn up for the moment, because White has not yet recaptured on d4.</p>
+<p>Pawn structure. Black's queenside pawns on a6, b5 and c6 have advanced, which loosens the shelter in front of Black's own king on c8. White's queenside pawns are mostly at home, so White's king on b1 is safer. In the centre, White has the e4 pawn; Black has d6 and the pawn on d4.</p>
+<p>King safety. White: safe on b1. Black: the king on c8 is behind advanced pawns, and lines in front of it could open.</p>
+<p>Plans for White: recapture on d4, then open lines towards the black king, especially the d-file and the e-file.</p>
+<p>Plans for Black: use the extra space on the queenside and the central pawns; perhaps aim at White's king with a pawn storm.</p>
+<p>Plan health check. White's plan is healthy. Black's king position is a long-term worry.</p>
+<p>Conceptual overview of opposite-side castling. When the kings are on opposite wings, both sides usually attack the enemy king with pawns and pieces, because pawn advances on your own king's side would weaken it, but pawn advances on the enemy's side do not. The game becomes a race: whose attack arrives first? In this game, the pawn structure is unusual. Black has already advanced the queenside pawns, a6, b5 and c6, which in a normal race would be White's job. So Black's own pawn moves have loosened Black's king. White's pawns, by contrast, are mostly still at home in front of the king on b1. On paper that makes White's king safer.</p>
+<p>Black's compensation is central control and the bishop on b7 on the long diagonal. If Black's central pawns advance, to d5 and d4, they can open lines towards White's king and cramp White's pieces. That central counter-attack is the main theme of Black's play in this stretch.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 15, White.</p>
+<p>The real move: rook takes d4 (15.Rxd4). White recaptures with the rook.</p>
+<p>Black's reply: the pawn to c5 (15...c5). Black attacks the rook and opens the long diagonal for the b7 bishop.</p>
+<p>Move 16, White: rook to d1 (16.Rd1). Black's reply: knight to b6 (16...Nb6).</p>
+<p>Move 17, White: the pawn to g3 (17.g3). Preparing the bishop to h3. Black's reply: king to b8 (17...Kb8).</p>
+<p>Move 18, White: knight to a5 (18.Na5). The knight lands next to Black's king, attacking the b7 bishop. Black's reply: bishop to a8 (18...Ba8).</p>
+<p>Move 19, White: bishop to h3 (19.Bh3). Annotators give this a dubious mark, but the bishop is now on an active diagonal towards d7 and c8.</p>
+<p>Black's reply: the pawn to d5 (19...d5). Black strikes in the centre: a counter-attack, opening the bishop's diagonal and attacking e4.</p>
+<p>How close does this central counter-attack come? Very close, in my reading. The pawn to d5 attacks e4. If White takes on d5, the b7 bishop's diagonal opens towards White's king. If White ignores it, Black may play the pawn to d4, gaining space and hitting the c3 knight. The idea is organised around the long diagonal and the two black central pawns; it is enabled by White's last move, which took the bishop away from defending the centre. Plan health for Black: good. Plan health for White: Kasparov must act forcefully, because a slow move would let Black's centre roll.</p>
+<p>Move 20, White: queen to f4, check (20.Qf4+). Black's reply: king to a7 (20...Ka7).</p>
+<p>Move 21, White: rook to e1 (21.Rhe1). Black's reply: the pawn to d4 (21...d4). Black's central counter-attack continues: the pawn attacks the c3 knight.</p>
+<p>Candidates for White at move 21: take on d5, defend e4, or bring the last rook into play. Hint: the rook on h1 has done nothing, and the e-file is about to open. Teaching pointer: in sharp positions, bringing your last piece into play often matters more than winning a pawn.</p>
+<p>Move 22, White. Pivotal.</p>
+<p>Conceptual overview. The knight sacrifice in the centre. White's knight on c3 is attacked. Instead of retreating, White puts it on the strongest central square.</p>
+<p>Candidates. The knight could retreat. Or it could jump forward. Hint: the knight goes to a square where taking it opens the e-file for White.</p>
+<p>The real move: knight to d5 (22.Nd5).</p>
+<p>Black's reply. The documented note: if the f6 knight takes, then pawn takes d5, queen to d6, and queen takes f7, check, leaves White a piece up (22...Nfxd5 23.exd5 Qd6 24.Qxf7+ Kb8 25.Re6 Qc7 26.Re7 Nd7 27.Nc6 Bxc6 28.dxc6 Qxc6 29.Bxd7).</p>
+<p>The real reply: the b6 knight takes d5 (22...Nbxd5). Pawn takes d5 (23.exd5). Queen to d6 (23...Qd6).</p>
+<p>Move 24, White. The famous moment.</p>
+<p>Conceptual overview. The rook sacrifice to open the king. Black's king on a7 is shielded by the pawns on a6, b5 and c5. If one of those pawns is deflected, the king could be driven into the open.</p>
+<p>Candidates. White could defend d5. White could take on f7. Hint: the d4 pawn defends the black king's position by blocking White's queen and rook. Remove it.</p>
+<p>The real move: rook takes d4 (24.Rxd4). A rook sacrifice.</p>
+<p>How was this sacrifice organised and enabled? Look at what makes it work. White's knight on a5 is already next to the black king, and the white queen on f4 controls the long diagonal towards b8 and the c7 square. White's other rook on e1 can reach e7 with check. And the white pawn on d5, which arrived with the capture on move 23, controls c6 and e6, cutting the black king's escape squares. The Wikipedia notes document that, later in this very game, Kasparov calculated a long endgame line and only realised afterwards that Black could have fought for a draw in it. So even he did not see everything. That much is documented. My inference is that the sacrifice was based as much on judgement, a sense that the black king would never be safe, as on complete calculation.</p>
+<p>Black's reply: pawn takes d4 (24...cxd4). Black accepts.</p>
+<p>Move 25, White.</p>
+<p>Candidates. Hint: the rook on e1 can check.</p>
+<p>The real move: rook to e7, check (25.Re7+). A second rook offer.</p>
+<p>Black's options. If the queen takes the rook, the documented lines are all mating: queen takes d4, check, and then, for instance, king to b8, queen to b6, check, bishop to b7, knight to c6, check, king to a8, and queen to a7 is mate (25...Qxe7 26.Qxd4+ Kb8 27.Qb6+ Bb7 28.Nc6+ Ka8 29.Qa7#). Or king to b8, queen to b6, check, queen to b7, and knight to c6 is mate (25...Qxe7 26.Qxd4+ Kb8 27.Qb6+ Qb7 28.Nc6#). Or the queen blocks on c5, queen takes c5, check, king to b8, queen to b6, check, bishop to b7, and queen takes b7 is mate (25...Qxe7 26.Qxd4+ Qc5 27.Qxc5+ Kb8 28.Qb6+ Bb7 29.Qxb7#).</p>
+<p>The real reply: king to b6 (25...Kb6). The king steps forward.</p>
+<p>Move 26, White: queen takes d4, check (26.Qxd4+). Black's reply: king takes a5 (26...Kxa5). The king takes the knight and goes up the board.</p>
+<p>Move 27, White: the pawn to b4, check (27.b4+). Black's reply: king to a4 (27...Ka4).</p>
+<p>The king hunt. Concept detected: a king hunt drives the king out of shelter across the board with checks and quiet threats.</p>
+<p>Plan health for the attacker during a king hunt is a delicate thing. White has given up a rook and a knight. If the hunt stalls, White is simply lost on material. Every move must either check or create a threat that Black cannot ignore. Let me count White's attackers: the queen on d4, the rook on e7, the bishop on h3, and pawns on b4 and c2 that can give checks. Black's defenders: the queen on d6, the rooks on d8 and h8, the bishop on a8, the knight on f6. Black has much more material, but most of it is far from the black king.</p>
+<p>Move 28, White: queen to c3 (28.Qc3). Annotators mark this as dubious. The queen eyes b3 and a3, tightening the net around the black king.</p>
+<p>Black's reply. If the bishop takes d5, White plays the king to b2, followed by queen to b3, check, and pawn takes b3 mate, as noted by annotators. The real reply: queen takes d5 (28...Qxd5).</p>
+<p>Move 29, White: rook to a7 (29.Ra7). The rook attacks a6 and the a8 bishop. Black's reply: bishop to b7 (29...Bb7).</p>
+<p>Move 30, White: rook takes b7 (30.Rxb7).</p>
+<p>Move 30, Black. Pivotal for the defender.</p>
+<p>Conceptual overview. Counter-attack as defence. Black's king is in a mating net, but White's king is also exposed on b1.</p>
+<p>Candidates. Black could take the rook. Black could bring a rook to e8. Black could centralise the queen. Hint: if the queen takes the rook, queen to b3 is mate (30...Qxb7 31.Qb3#).</p>
+<p>The documented post-game claim by Topalov was that the rook to e8 would have given drawing chances. Later analysis, as documented in the Wikipedia notes, shows that White has a much stronger reply in that line, the bishop to f1 (30...Rhe8 31.Rb6 Ra8 32.Bf1).</p>
+<p>The real move: queen to c4 (30...Qc4). Black offers a queen trade and defends.</p>
+<p>Opposition response: this is Black's best kind of defence, a counter-attack. The queen on c4 attacks White's queen on d4 along the rank, offering an exchange, and it also eyes the c2 pawn and the b3 square next to White's king. If the queens come off, White's attack is over and Black's extra material should decide. So White must avoid the exchange and keep attacking.</p>
+<p>Move 31, White: queen takes f6 (31.Qxf6). White wins the knight.</p>
+<p>Move 31, Black. The documented note: Black had better drawing chances with the rook to d1, check, in a long endgame line that Kasparov analysed (31...Rd1+ 32.Kb2 Ra8 33.Qb6 Qd4+ 34.Qxd4 Rxd4 35.Rxf7 a5 36.Be6 axb4 37.Bb3+ Ka5 38.axb4+ Kb6 39.Rxh7 Rf8). Kasparov admitted he only realised after the game that Black could fight for a draw there.</p>
+<p>The real move: king takes a3 (31...Kxa3). Black prevents queen takes a6 mate.</p>
+<p>Move 32, White: queen takes a6, check (32.Qxa6+). Black's reply: king takes b4 (32...Kxb4).</p>
+<p>Move 33, White: the pawn to c3, check (33.c3+). Black's reply: king takes c3 (33...Kxc3).</p>
+<p>Move 34, White: queen to a1, check (34.Qa1+). Black's reply: king to d2 (34...Kd2).</p>
+<p>Move 35, White: queen to b2, check (35.Qb2+). Black's reply: king to d1 (35...Kd1).</p>
+<p>The black king has walked from a7 all the way to d1, White's own back rank.</p>
+<p>Let me measure how close each side is to winning at this moment, because it is extraordinary. Black's king is on d1, on White's own back rank, surrounded by White's queen, bishop and rook. White's king is on b1, near Black's queen. Black's queen is close to White's king, and one careless white move could let Black give checks or even mate, as the note about the queen to a2 will show. White threatens mate too. Whoever finds the right move first wins. This is where the quiet move comes in.</p>
+<p>Move 36, White. The second famous moment.</p>
+<p>Conceptual overview. The quiet move in the middle of a king hunt. Sometimes the strongest move gives no check at all, but takes squares away.</p>
+<p>Candidates. White could take the h8 rook. White could give another check. Hint: the bishop on h3 can come back to its home square, cutting off the black queen.</p>
+<p>The real move: bishop to f1 (36.Bf1). An astonishing retreat, offering the bishop.</p>
+<p>Black's reply. The documented lines: if the queen takes f1, queen to c2, check, king to e1, rook to e7, check, queen to e2, and queen takes e2 is mate (36...Qxf1 37.Qc2+ Ke1 38.Re7+ Qe2 39.Qxe2#). If the queen goes to d5, queen to c1 is mate (36...Qd5 37.Qc1#).</p>
+<p>The real reply: rook to d2 (36...Rd2). Black blocks.</p>
+<p>Move 37, White. Pivotal.</p>
+<p>Candidates. White could take the h8 rook. White could take the c4 queen. Hint: annotators warn that taking h8 allows queen to a2 mate (37.Qxh8 Qa2#), and taking the queen at once leads to a drawn rook ending (37.Bxc4 Rxb2+ 38.Kxb2 bxc4 39.Kc3).</p>
+<p>The real move: rook to d7 (37.Rd7). A third rook offer, deflecting the rook on d2.</p>
+<p>Black's reply: rook takes d7 (37...Rxd7).</p>
+<p>Move 38, White: bishop takes c4 (38.Bxc4). Black's reply: pawn takes c4 (38...bxc4). If Black had tried to save the h8 rook, queen to c1 would have been mate.</p>
+<p>Move 39, White: queen takes h8 (39.Qxh8).</p>
+<p>The ending of the stretch. White has a queen against a rook and pawns. Black's c-pawn is dangerous, and Black's rook and king are active.</p>
+<p>Teaching pointer on converting after an attack. Kasparov's play from move 39 onwards is technique: keep the queen active, stop the c-pawn, and avoid checks. Notice the pawn to f4 on move 42, which keeps the black king from using e3 and f2 and prepares to create a passed pawn of White's own.</p>
+<p>Move 39, Black: rook to d3 (39...Rd3). Move 40, White: queen to a8 (40.Qa8). Black: the pawn to c3 (40...c3). Move 41, White: queen to a4, check (41.Qa4+). Black: king to e1 (41...Ke1). Move 42, White: the pawn to f4 (42.f4). Black: the pawn to f5 (42...f5). Move 43, White: king to c1 (43.Kc1). Black: rook to d2 (43...Rd2). Move 44, White: queen to a7 (44.Qa7).</p>
+<p>Concepts detected:</p>
+<ul><li>Central knight sacrifice: knight to d5.</li><li>Rook sacrifice to destroy the king's shelter: rook takes d4.</li><li>Deflection: rook to e7, check, and rook to d7.</li><li>King hunt: the black king from a7 to d1.</li><li>Quiet move in an attack: bishop to f1.</li><li>Counter-attack by the defender: Black's queen and rooks threatening White's king.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>In opposite-side castling positions, open lines towards the enemy king even at material cost.</li><li>Look for quiet moves that take away squares, not just checks.</li><li>When defending, look for counter-threats against the attacker's king.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends with White's 44th move. The closing section gives the result.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Topalov resigned after the queen to a7. Kasparov won, 1-0. My sources don't spell out the reason for resignation; I'd infer that White's queen controlled the diagonal towards Black's king and the c-pawn was stopped, so the queen against rook ending was hopeless for Black. Kasparov went on to win the tournament.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Kasparov versus Topalov, five best moves, in order.</p>
+<p>Quick board picture. Pirc Defence, opposite-side castling. White's king is on b1, safe. Black's king is on c8 behind advanced queenside pawns. White's queen sits on h6, Black's pawn has just taken on d4.</p>
+<p>Linking line: White recaptures with the rook (15.Rxd4), Black plays the pawn to c5 (15...c5), and the knights jump around (16.Rd1 Nb6 17.g3 Kb8 18.Na5 Ba8 19.Bh3 d5 20.Qf4+ Ka7 21.Rhe1 d4).</p>
+<p>Best move 1, at move 22, White.<br>
+Overview: central knight sacrifice.<br>
+The real move: knight to d5 (22.Nd5). Black takes (22...Nbxd5 23.exd5 Qd6).</p>
+<p>Best move 2, at move 24, White.<br>
+Overview: rook sacrifice to open the king.<br>
+Candidates: defend d5, take on f7, or a rook capture. Hint: the d4 pawn.<br>
+The real move: rook takes d4 (24.Rxd4). After pawn takes d4 (24...cxd4), the other rook checks on e7 (25.Re7+), and the king walks (25...Kb6 26.Qxd4+ Kxa5 27.b4+ Ka4 28.Qc3 Qxd5 29.Ra7 Bb7 30.Rxb7 Qc4 31.Qxf6 Kxa3 32.Qxa6+ Kxb4 33.c3+ Kxc3 34.Qa1+ Kd2 35.Qb2+ Kd1).</p>
+<p>Best move 3, at move 36, White.<br>
+Overview: the quiet move.<br>
+Candidates: take h8, or check. Hint: a bishop retreat to its home square.<br>
+The real move: bishop to f1 (36.Bf1). Black blocks (36...Rd2).</p>
+<p>Best move 4, at move 37, White.<br>
+Overview: deflection.<br>
+The real move: rook to d7 (37.Rd7). After rook takes d7 (37...Rxd7), bishop takes c4 (38.Bxc4) and pawn takes (38...bxc4).</p>
+<p>Best move 5, at move 39, White.<br>
+Overview: collect the material.<br>
+The real move: queen takes h8 (39.Qxh8). The game continues until White's queen to a7 on move 44 (44.Qa7).</p>
+<p>Result, kept for the end: Kasparov won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="09-karpov-unzicker-1974.html">Previous study</a></li><li><a href="11-anderssen-kieseritzky-1851.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

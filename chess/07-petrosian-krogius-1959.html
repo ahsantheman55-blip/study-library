@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 7: The Minority Attack, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="06-byrne-fischer-1956.html">Previous study</a></li><li><a href="08-fischer-spassky-1972-game6.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 7: The Minority Attack</h1>
+<p>Tigran Petrosian versus Nikolai Krogius, 26th USSR Championship, Tbilisi, 1959<br>
+Theme: the minority attack, the knight outpost on c5, the knight trek to the weak c6 pawn, prophylaxis, and Black's diversionary kingside counter-attack<br>
+Stretch covered: moves 12 to 41 (30 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Petrosian collection (Petrosian.pgn), round 9 of the 26th USSR Championship. The position after White's 12th move matches the diagram in the Wikipedia article "Minority attack", which uses this game as an example. Moves replayed with python-chess. Assessments are based on the notation and the Wikipedia summary, paraphrased; no engine analysis was used.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Tbilisi, Georgia, early 1959, the 26th Championship of the Soviet Union. In those years the Soviet Championship was arguably harder to win than most international tournaments, because almost every top player in the world was Soviet.</p>
+<p>White is Tigran Petrosian, born in Tbilisi to Armenian parents, so this is a home event for him. He is about thirty years old and already one of the elite. He was the great master of prophylaxis: preventing the opponent's ideas before they happen. Four years later he would become world champion. He won this championship.</p>
+<p>Black is Nikolai Krogius, a strong master from Saratov and later a grandmaster. He trained as a psychologist and later wrote a well known book on psychology in chess. In 1972 he was one of Boris Spassky's seconds in the world championship match against Fischer.</p>
+<p>More on Petrosian's style, because it defines this study. He was known as Iron Tigran because he was so hard to beat. Rather than calculating long attacking lines, he looked first for what his opponent wanted to do and prevented it. His critics found his games dry; his admirers saw a deep understanding of danger. He often made moves that seemed to do nothing, a king step or a rook shift, which turned out to have stopped an enemy plan before it began. In this game you'll hear several of those moves: the pawn to g3, the king to g2 and the pawn to h3. Each is a small piece of insurance.</p>
+<p>Psychology on the day. I have no first-hand account of this game. My inference, from the moves: Petrosian, playing at home and in form, was content to take a small, permanent structural edge and squeeze. Krogius, sensing slow danger on the queenside, looked for counter-chances on the kingside, which is the natural emotional response to being squeezed.</p>
+<p>The opening, at medium length. Petrosian opened with the queen's pawn (1.d4), Krogius the knight to f6 (1...Nf6). Knight to f3 (2.Nf3), pawn to g6 (2...g6), pawn to c4 (3.c4), bishop to g7 (3...Bg7), knight to c3 (4.Nc3), and the pawn to d5 (4...d5). That is the Gruenfeld Defence.</p>
+<p>White pinned the knight with the bishop to g5 (5.Bg5), and Black jumped forward with the knight to e4 (5...Ne4). White exchanged pawns on d5 (6.cxd5), and Black took the bishop, knight takes g5 (6...Nxg5). White recaptured with the knight (7.Nxg5), Black played the pawn to e6 (7...e6), attacking d5, and the knight went back to f3 (8.Nf3). Black recaptured on d5 with the e-pawn (8...exd5).</p>
+<p>That created the key pawn structure. White played the pawn to e3 (9.e3), and Black castled (9...O-O). Bishop to d3 (10.Bd3), knight to c6 (10...Nc6), White castled (11.O-O), and Black rerouted the knight to e7 (11...Ne7), heading towards f5 or simply guarding d5.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 11th move, knight to e7. White to play move 12.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1, castled.</li><li>Queen on d1.</li><li>Rooks on a1 and f1.</li><li>One bishop, on d3. The dark-squared bishop was exchanged.</li><li>Knights on c3 and f3.</li><li>Pawns on a2, b2, d4, e3, f2, g2 and h2. Seven pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8, castled.</li><li>Queen on d8.</li><li>Rooks on a8 and f8.</li><li>Bishops on c8 and g7.</li><li>One knight, on e7.</li><li>Pawns on a7, b7, c7, d5, f7, g6 and h7. Seven pawns.</li></ul>
+<p>Material is level: White has a bishop and two knights, Black has two bishops and a knight.</p>
+<p>Pawn structure. This is the key. White has no c-pawn; Black has no e-pawn. On the queenside, White has two pawns, on a2 and b2, against Black's three, on a7, b7 and c7. In the centre, White's pawns on d4 and e3 face Black's pawn on d5. The c-file is half-open for White: White's rooks can use it, and at the end of it stands Black's c-pawn.</p>
+<p>The minority attack. Concept overview. When you have fewer pawns on one wing, you can still advance them, to break up the opponent's majority. Here White's two queenside pawns, a and b, advance against Black's three. The aim: force an exchange that leaves Black with a weak, backward or isolated pawn, usually on c6, sitting on the half-open c-file where White's rooks can attack it. That's the plan Petrosian is about to start.</p>
+<p>King safety. Both kings are safe.</p>
+<p>Plans for White: the minority attack. Push the pawn to b4, then b5, put rooks on the c-file, and aim knights at c5 and c6.</p>
+<p>Plans for Black: Black does not have a natural queenside plan, so the usual counter-plan is on the kingside: push the f-pawn and g-pawn to attack White's king, and use the bishop pair.</p>
+<p>Plan health check. White's plan is very clear and very healthy. Black's plan is still forming.</p>
+<p>Why does the minority attack work at all? It seems odd to attack with fewer pawns. The answer lies in what happens when the pawns meet. When White's b-pawn reaches b5 and Black's pawn stands on c6, White can capture on c6. If Black recaptures with the b-pawn, Black's c6 pawn is left isolated on a half-open file, with no neighbouring pawn to protect it. If Black recaptures with a piece, the d5 pawn loses its support. If Black lets White capture on c6 and then on b7, Black gets other weaknesses. Every option leaves a target. The attacker doesn't need more pawns; it needs the right exchange.</p>
+<p>Black's standard counter-measures are worth knowing. One is to counter-attack on the kingside with pieces and pawns, the f-pawn and g-pawn, which is what Krogius tries. Another is to use the e4 square for a knight, because White's e3 pawn cannot easily challenge it. A third is to meet the pawn to b5 with the pawn to c5, accepting an isolated d-pawn but getting active pieces. Each defence has its supporters; none fully solves the problem.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 12, White. Pivotal.</p>
+<p>Conceptual overview. Starting the minority attack.</p>
+<p>Candidates. White could play the rook to c1, or the queen to b3, or a pawn move on the queenside. Hint: this is the position shown in the Wikipedia diagram on the minority attack.</p>
+<p>The real move: the pawn to b4 (12.b4). The b-pawn heads for b5.</p>
+<p>Black's reply: bishop to f5 (12...Bf5). Black offers to trade White's good bishop.</p>
+<p>Move 13, White: bishop takes f5 (13.Bxf5). Black's reply: knight takes f5 (13...Nxf5). Note that this trade removes Black's light-squared bishop, which might otherwise have defended c6 later.</p>
+<p>Move 14, White: the pawn to b5 (14.b5). The minority attack is on its way. White now threatens to play the pawn to b6 or to exchange on c6 once Black plays c6.</p>
+<p>Black's reply: queen to d6 (14...Qd6). The queen stands well, but it also faces the c5 square, which White's knights want.</p>
+<p>Candidates Black had at move 14: the pawn to c6 at once, to meet the pawn to b5 early; the knight to d6, heading for c4; or the queen move played. Hint: Black wants to keep the structure flexible and avoid committing the c-pawn while White's rooks are not yet on the c-file. That's sensible defensive thinking: delay your commitments until your opponent has committed theirs.</p>
+<p>Move 15, White: queen to b3 (15.Qb3). The queen supports b5 and presses d5.</p>
+<p>Black's reply: knight to e7 (15...Ne7). The knight comes back to defend d5 and the c6 square.</p>
+<p>Move 16, White: rook to c1 (16.Rfc1). Rooks on the half-open file.</p>
+<p>Black's reply: king to h8 (16...Kh8). Black prepares a kingside pawn advance, the f-pawn perhaps, without leaving the king on the g8 diagonal.</p>
+<p>Move 17, White: rook to c2 (17.Rc2). White prepares to double rooks.</p>
+<p>Black's reply: the pawn to h6 (17...h6). A small kingside move, preparing g5 later.</p>
+<p>Move 18, White: rook to c1 (18.Rac1). The rooks are doubled on the c-file. Now the c7 pawn is attacked twice.</p>
+<p>Move 18, Black. Pivotal.</p>
+<p>Conceptual overview. The defender's dilemma in a minority attack. When the b-pawn reaches b5, Black must decide what to do with the c-pawn. If it stays on c7, it is backward and can be attacked. If it goes to c6, White can exchange on c6, leaving Black with an isolated or backward pawn on c6.</p>
+<p>Candidates. Black could play the pawn to c6. Black could play the pawn to c5. Black could defend c7 with a rook. Hint: the real move is the natural, most common one.</p>
+<p>The real move: the pawn to c6 (18...c6).</p>
+<p>Move 19, White.</p>
+<p>Concept detected: knight to the outpost. After the pawn to c6, the square c5 is a hole: no black pawn can attack it. A knight on c5 would be strong.</p>
+<p>Candidates. White could exchange at once on c6. White could bring a knight to c5. Hint: the c3 knight reaches c5 through a4.</p>
+<p>The real move: knight to a4 (19.Na4).</p>
+<p>Black's reply: rook to b8 (19...Rab8). Black prepares to fight on the b-file if it opens.</p>
+<p>Move 20, White: the pawn to g3 (20.g3). A prophylactic move. White takes f4 away from any black knight and gives the king a safe square. This is pure Petrosian: prevent the counter-attack first.</p>
+<p>Conceptual overview. Prophylaxis. The word comes from medicine and means prevention. In chess it means asking, before you make your own plan, what your opponent wants to do, and then stopping it cheaply. Here Black's knight might come to f5 and then e4 or h4, and Black's queen eyes the f4 square. The pawn to g3 takes f4 and h4 away, and it costs White nothing structurally because Black has no way to attack the g3 pawn. Teaching pointer: the best prophylactic moves stop an enemy idea and improve your own position at the same time.</p>
+<p>Black's reply: king to h7 (20...Kh7).</p>
+<p>Move 21, White: knight to c5 (21.Nc5). The knight lands on the outpost and attacks b7, d7 and e6.</p>
+<p>Black's reply: rook to d8 (21...Rfd8).</p>
+<p>Move 22, White. Pivotal.</p>
+<p>Conceptual overview. The minority attack's goal: the exchange that creates the weakness.</p>
+<p>Candidates. White could keep the tension. White could exchange on c6. Hint: the Wikipedia summary describes what happens on this move.</p>
+<p>The real move: pawn takes c6 (22.bxc6). Black's reply: pawn takes c6 (22...bxc6).</p>
+<p>Concept detected: the weakness. Black now has an isolated pawn on c6 and another on a7. The c6 pawn sits on White's half-open c-file. Both are permanent targets. The minority attack has achieved its aim.</p>
+<p>Plan health. White's plan: the first stage is complete. The second stage is to win a weak pawn. Black's plan: the queenside is damaged, so Black must create real kingside counterplay to distract White.</p>
+<p>How was the minority attack organised, enabled and executed? Organised: the pawn to b4 on move 12, the pawn to b5 on move 14, the queen to b3 to support, and the rooks doubled on the c-file by move 18. Enabled: the trade of light-squared bishops on move 13, which removed a black piece that might have defended c6, and the knight trip to c5, which forced Black to commit. Executed: the exchange on c6 on move 22. Ten moves of preparation for one capture. That is the rhythm of positional chess.</p>
+<p>Move 23, White: queen to a4 (23.Qa4). The queen attacks a7 and c6.</p>
+<p>Black's reply: queen to f6 (23...Qf6). Black's queen moves towards the kingside.</p>
+<p>Move 24, White: king to g2 (24.Kg2). Another prophylactic move, protecting the f3 knight and the long diagonal.</p>
+<p>Black's reply: rook to a8 (24...Ra8), defending a7.</p>
+<p>Move 25, White.</p>
+<p>Concept detected: knight rerouting to a weakness. The knight on c5 can go to b7 and then to a5 to attack c6 a third time.</p>
+<p>The real move: knight to b7 (25.Nb7). The knight attacks d8 and heads to a5.</p>
+<p>Black's reply: rook to e8 (25...Re8).</p>
+<p>Move 26, White: knight to a5 (26.Na5). The c6 pawn is attacked by the knight, the queen and the c2 rook.</p>
+<p>Move 26, Black. Pivotal.</p>
+<p>Conceptual overview. The diversionary counter-attack. When you are about to lose a pawn on one wing, the best practical try is often to create threats on the other wing.</p>
+<p>Candidates. Black could defend c6 passively. Black could push on the kingside. Hint: Black played the pawn to h6 earlier for a reason.</p>
+<p>The real move: the pawn to g5 (26...g5). Black begins the kingside counter-attack.</p>
+<p>How close does Black's counter-attack come? Let's measure it. Black's attackers on the kingside: the queen on f6, the bishop on g7, which looks along the long diagonal at d4 and beyond, and the pawns on g5, h6 and soon f5. White's defenders: the king on g2, the knight on f3, the pawns on f2, g3 and h2, and the e3 pawn. Black's best hope is to open the f-file and the long diagonal at the same time. If the pawn reaches f4 and White's knight on f3 is driven away, the bishop on g7 will see all the way to White's centre. This counter-attack is a genuine threat, and Petrosian's next moves are aimed at defusing it before it starts.</p>
+<p>Move 27, White: the pawn to h3 (27.h3). Prophylaxis again: White prevents the pawn to g4 from kicking the f3 knight.</p>
+<p>Black's reply: queen to f5 (27...Qf5).</p>
+<p>Move 28, White: knight takes c6 (28.Nxc6). The pawn falls. White is a pawn up.</p>
+<p>Black's reply: queen to e4 (28...Qe4). The black queen takes a strong central square. It pins the f3 knight against White's king on g2 along the long diagonal, and it also attacks the e3 pawn.</p>
+<p>Move 29, White: rook to c5 (29.Rc5). The rook attacks d5 and g5.</p>
+<p>Black's reply: the pawn to f5 (29...f5). Black throws more pawns at White's king.</p>
+<p>Plan health. White is a pawn up with a sound position. Black's counter-attack: the pawns on f5 and g5, the queen on e4, the bishop on g7. Black's threats are growing: the pawn to f4 would open lines.</p>
+<p>Opposition response: notice how Black's diversion works even though it does not lead to mate. It forces White to spend moves on defence, the pawn to h3, the queen to c2, and it gives Black the chance to win back material in the centre, as we'll see with the capture on d4. A good counter-attack doesn't always mate. Sometimes it simply buys back what you lost on the other wing.</p>
+<p>Move 30, White: queen to c2 (30.Qc2). White offers to trade queens, which would kill Black's counter-attack.</p>
+<p>Black's reply: knight takes c6 (30...Nxc6). Black avoids the queen trade and removes the c6 knight.</p>
+<p>Move 31, White: rook takes c6 (31.Rxc6). Black's reply: the pawn to f4 (31...f4).</p>
+<p>Move 32, White: pawn takes f4 (32.exf4). Black's reply: pawn takes f4 (32...gxf4).</p>
+<p>Move 33, White: the pawn to g4 (33.g4). White keeps the kingside closed.</p>
+<p>Black's reply: bishop takes d4 (33...Bxd4). Black wins a pawn back.</p>
+<p>Material check. Material is roughly level again. White's advantages: the safer king, and the black d5 pawn is isolated and weak. Black's assets: the active queen and bishop.</p>
+<p>Move 34, White: queen to d2 (34.Qd2). The queen hits d4 and f4.</p>
+<p>Black's reply: bishop to g7 (34...Bg7).</p>
+<p>Move 35, White: rook to e1 (35.Re1). The rook challenges the e-file.</p>
+<p>Black's reply: queen to a4 (35...Qa4).</p>
+<p>Move 36, White: queen takes d5 (36.Qxd5). White wins the d5 pawn.</p>
+<p>Black's reply: rook takes e1 (36...Rxe1). White recaptures with the knight (37.Nxe1).</p>
+<p>Black's reply: rook to f8 (37...Rf8).</p>
+<p>Move 38, White: knight to f3 (38.Nf3). Black's reply: king to h8 (38...Kh8).</p>
+<p>Move 39, White: rook to c7 (39.Rc7). The rook reaches the seventh rank, attacking a7 and g7.</p>
+<p>Black's reply: the pawn to a6 (39...a6).</p>
+<p>Move 40, White: queen to b7 (40.Qb7). The queen joins the rook on the seventh rank, doubling against g7.</p>
+<p>Black's reply: rook to g8 (40...Rg8).</p>
+<p>Move 41, White: knight to h4 (41.Nh4). The knight heads for f5 or g6.</p>
+<p>Concepts detected:</p>
+<ul><li>Minority attack: b4, b5, and the exchange on c6 that created isolated pawns on c6 and a7.</li><li>Outpost: the knight on c5.</li><li>Knight rerouting: c3 to a4 to c5 to b7 to a5 to c6.</li><li>Prophylaxis: g3, Kg2 and h3, each stopping a black idea before it started.</li><li>Diversionary counter-attack: Black's g5, f5 and f4.</li><li>Seventh rank: rook and queen doubled against g7.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>In the Carlsbad-type structure, the minority attack aims at c6, not at the king.</li><li>Before winning a pawn, check what counter-attack your opponent will get, and stop it first.</li><li>A knight that is far from the action can be rerouted over several moves to the exact weakness.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends with White's 41st move. The closing section gives the result.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Krogius resigned after the knight to h4. Petrosian won, 1-0. The reason for resignation is not given in my sources; from the position, I'd infer that the doubled heavy pieces on g7 and the knight coming to f5 or g6 left Black with no good defence.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Petrosian versus Krogius, five best moves, in order.</p>
+<p>Quick board picture. Gruenfeld Defence that turned into a Queen's Gambit-type structure. White has two queenside pawns, a2 and b2, against Black's three: a7, b7 and c7. White has the half-open c-file. Both kings castled short.</p>
+<p>Best move 1, at move 12, White.<br>
+Overview: start the minority attack.<br>
+Candidates: rook to c1, queen to b3, or a pawn move. Hint: the b-pawn.<br>
+The real move: the pawn to b4 (12.b4).</p>
+<p>Linking line: the bishops are exchanged (12...Bf5 13.Bxf5 Nxf5).</p>
+<p>Best move 2, at move 14, White.<br>
+Overview: continue the minority attack.<br>
+The real move: the pawn to b5 (14.b5). White then puts the queen on b3 and doubles rooks on the c-file (14...Qd6 15.Qb3 Ne7 16.Rfc1 Kh8 17.Rc2 h6 18.Rac1), and Black plays the pawn to c6 (18...c6).</p>
+<p>Best move 3, at move 19, White.<br>
+Overview: knight to the outpost.<br>
+Candidates: exchange on c6 at once, or a knight move. Hint: the route through a4.<br>
+The real move: knight to a4 (19.Na4), heading to c5 (19...Rab8 20.g3 Kh7 21.Nc5 Rfd8).</p>
+<p>Best move 4, at move 22, White.<br>
+Overview: create the weakness.<br>
+The real move: pawn takes c6 (22.bxc6). After pawn takes c6 (22...bxc6), Black has isolated pawns on a7 and c6.</p>
+<p>Linking line: White's queen goes to a4 and the king to g2 (23.Qa4 Qf6 24.Kg2 Ra8).</p>
+<p>Best move 5, at move 25, White.<br>
+Overview: knight rerouting to the weakness.<br>
+The real move: knight to b7 (25.Nb7). It goes on to a5 (25...Re8 26.Na5), and despite Black's kingside counter-attack with g5, f5 and f4, White wins the c6 pawn with the knight, knight takes c6 (28.Nxc6) and eventually doubles on the seventh rank with the queen to b7 (40.Qb7).</p>
+<p>Result, kept for the end: Petrosian won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="06-byrne-fischer-1956.html">Previous study</a></li><li><a href="08-fischer-spassky-1972-game6.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

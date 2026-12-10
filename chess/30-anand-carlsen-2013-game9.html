@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 30: The Race of the Wings, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="29-karpov-spassky-1974-game9.html">Previous study</a></li><li><a href="31-rubinstein-schlechter-1912.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 30: The Race of the Wings</h1>
+<p>Viswanathan Anand versus Magnus Carlsen, World Championship, Chennai, 2013, game 9<br>
+Theme: opposite-wing races, the kingside pawn storm, the queenside passed pawn, the rook lift as a defender, promotion with check, the back rank, and the choice of how to block a check<br>
+Stretch covered: moves 13 to 28 (16 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Anand collection (Anand.pgn), World Championship 2013, game 9, replayed move by move with python-chess and listed as verified in our research catalogue. The same moves are printed in the Wikipedia article "World Chess Championship 2013", a second, independent record. Background facts come from that article and the Wikipedia article on Magnus Carlsen. Modern commentary is paraphrased and attributed, never quoted at length. Assessments are mine from the notation, with no engine analysis. Anything about the players' minds that is not documented is marked as inference.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Chennai, India, November 2013. The world championship match, held at the Hyatt Regency hotel, in the defending champion's home country.</p>
+<p>The players. Viswanathan Anand, the champion, was born on 11 December 1969, and was 43 at the time of the match, according to the championship article. He had been world champion since 2007 and was famous for the speed and sharpness of his play. You met him in Study 19, against Aronian. His rating was 2775, ranked eighth in the world.</p>
+<p>Magnus Carlsen, the challenger, was born on 30 November 1990 in Tonsberg, Norway, according to his Wikipedia article, so he was 22. He was rated 2870 and ranked number one in the world, and had won the 2013 Candidates Tournament in London to earn the match. His article notes that he is especially praised for his endgame play and for his ability to outplay opponents in equal positions.</p>
+<p>The match. Twelve games were scheduled. The first four were drawn. Carlsen won games 5 and 6, and games 7 and 8 were drawn. So before this game, played on 21 November, Carlsen led five points to three. Anand, with White, needed to win. The article records that Carlsen won the match six and a half to three and a half, after only ten of the twelve games, and that Garry Kasparov and others hailed it as the start of a new era.</p>
+<p>Psychology. Documented: the score and the need. Inference: Anand, needing a win, chose the sharpest possible set-up, and Carlsen, needing only draws, could accept a complex position as long as he had counter-play.</p>
+<p>Why this game. It is a pure race. White attacks on the kingside with pawns and pieces. Black pushes a queenside pawn towards promotion. Every move counts, and the game turns on a single choice at move 28.</p>
+<p>Here is the opening, at medium length.</p>
+<p>Anand opened with the pawn to d4 (1.d4), and Carlsen replied with the knight to f6 (1...Nf6). White played the pawn to c4 (2.c4), Black the pawn to e6 (2...e6), and White's knight came to c3 (3.Nc3). Black pinned it with the bishop to b4 (3...Bb4): the Nimzo-Indian Defence. White played the pawn to f3 (4.f3), planning e4, a line related to the Saemisch Variation. Black played the pawn to d5 (4...d5), and White asked the bishop's intention with the pawn to a3 (5.a3). Black took the knight (5...Bxc3+), and White recaptured with the b-pawn (6.bxc3), getting the bishop pair but doubled c-pawns.</p>
+<p>Black struck with the pawn to c5 (6...c5), White exchanged in the centre (7.cxd5), and Black recaptured with the e-pawn (7...exd5). White played the pawn to e3 (8.e3), and Black advanced the pawn to c4 (8...c4), fixing White's queenside and gaining space. White's knight came to e2 (9.Ne2), Black's knight to c6 (9...Nc6), and White pushed the g-pawn to g4 (10.g4), signalling a kingside attack. Black castled (10...O-O). White's bishop went to g2 (11.Bg2), Black's knight to a5 (11...Na5), heading for b3, and White castled (12.O-O). Black's knight jumped into b3 (12...Nb3).</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 12th move, knight to b3. White to play move 13.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1.</li><li>Queen on d1.</li><li>Rooks on a1 and f1.</li><li>Bishops on c1, dark-squared, and g2, light-squared.</li><li>One knight, on e2.</li><li>Pawns on a3, c3, d4, e3, f3, g4 and h2. Seven pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8.</li><li>Queen on d8.</li><li>Rooks on a8 and f8.</li><li>One bishop, on c8, light-squared.</li><li>Knights on b3 and f6.</li><li>Pawns on a7, b7, c4, d5, f7, g7 and h7. Seven pawns.</li></ul>
+<p>Material: White has the bishop pair; Black has two knights and one bishop. Seven pawns each. Level.</p>
+<p>Pawn structure. Black's pawns on c4 and d5 lock the centre and the queenside. White's pawns on c3, d4 and e3 face them. On the queenside, Black has three pawns, a7, b7 and c4, against White's two, a3 and c3, so Black has a queenside majority. On the kingside, White has pawns on e3, f3, g4 and h2, ready to advance, against Black's f7, g7 and h7.</p>
+<p>Key squares. For Black: b3, where the knight sits, attacking White's rook on a1 and bishop on c1; and b4, the square where a pawn break would hit c3. For White: e4, the central break, and f5 and g5, the squares for a kingside pawn storm.</p>
+<p>Plans for White: advance the kingside pawns with e4, g5 and f4 to f5, opening lines against Black's king.</p>
+<p>Plans for Black: advance the queenside pawns, with b5, a5 and b4, to create a passed pawn.</p>
+<p>The pieces' roles. White's light-squared bishop on g2 is blocked by White's own pawn on f3 for now; it will come alive if the f-pawn advances. White's dark-squared bishop on c1 is shut in by the e3 pawn; it needs the e-pawn to move. Black's light-squared bishop on c8 is undeveloped, and, remarkably, it will stay on c8 for the whole stretch. Black's queen on d8 will not move either. Carlsen will run his plan with pawns, a rook and the knights. Teaching pointer: in a race, development is less important than speed on the decisive wing. Pieces that are not needed for the race can wait.</p>
+<p>Plan health check. Both plans are healthy, and they point at opposite wings. This is a race. The side that is faster, or that defends just enough while racing, will win.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 13, White: rook to a2 (13.Ra2). The rook escapes the knight's attack, staying on the a-file and second rank.</p>
+<p>Move 13, Black. Pivotal.</p>
+<p>Conceptual overview. Supporting the spearhead. Black's pawn on c4 is the spearhead of the queenside. It is protected by the d5 pawn. Black wants to advance the b-pawn and a-pawn alongside it.</p>
+<p>Candidates. Black could play the bishop to d7 or e6, developing. Black could play the pawn to b5. Black could play the pawn to h6, slowing White's g5. Hint: the pawn to b5 adds a second defender to c4, and it is the first step to b4. Which plan is faster, developing or advancing?</p>
+<p>The real move: the pawn to b5 (13...b5).</p>
+<p>Move 14, White: knight to g3 (14.Ng3). The knight goes to the kingside, eyeing f5 and h5.</p>
+<p>Candidates White had at move 14. White could play the pawn to e4 at once. White could play the knight to g3. White could play the pawn to g5. Hint: the pawn to e4 immediately would let Black exchange on e4 and open lines while White's pieces are still on the queenside. The knight to g3 adds a piece to the kingside first, and supports a later e4 by covering it.</p>
+<p>Black's reply: the pawn to a5 (14...a5). The a-pawn prepares to support b4.</p>
+<p>Opposition counter-attack check. On the flank: Black's pawns on a5, b5 and c4 are ready for b4. In the centre: Black's d5 pawn holds e4, so White's central break will cost something. White's own kingside attack has not yet started with pawns.</p>
+<p>Move 15, White: the pawn to g5 (15.g5). The pawn attacks Black's knight on f6.</p>
+<p>Black's reply: knight to e8 (15...Ne8). The knight retreats to e8, where it guards g7, d6, c7 and f6.</p>
+<p>Inference about Black's choice: the knight could also have gone to d7 or h5. On e8 it is passive, but it is a defender of g7, the square that matters most in the coming attack. Notice how this one knight will travel e8, c7, a6, c7 and back to e8 during the stretch, always returning to the defence of g7. Black's king safety depends on it.</p>
+<p>Move 16, White: the pawn to e4 (16.e4). The central break, attacking d5 and opening the diagonal for the bishop on c1.</p>
+<p>Black's reply: knight takes c1 (16...Nxc1). Black takes White's dark-squared bishop, which was about to become active.</p>
+<p>Concept detected: trading an attacker. The knight on b3 had been sitting there since move 12, waiting. As soon as White's e-pawn moved and the bishop on c1 was about to see the kingside along the diagonal towards h6, Black exchanged it. How was it organised? The knight trek from c6 to a5 to b3 placed it on a square White could not attack with pawns. How was it enabled? By the pawn to c4, which supports b3. How was it executed? By capturing at the moment the bishop was about to matter. White's kingside attack loses one of its best potential pieces.</p>
+<p>Move 17, White: queen takes c1 (17.Qxc1).</p>
+<p>Material. White: queen, two rooks, the light-squared bishop, a knight and seven pawns. Black: queen, two rooks, the light-squared bishop, a knight and seven pawns. Level.</p>
+<p>Move 17, Black. Pivotal.</p>
+<p>Conceptual overview. The rook lift as a defender. Black's rook on a8 can move to a6, on the sixth rank. From there it can defend the kingside along the sixth rank, and still support the a-file.</p>
+<p>Candidates. Black could take on e4. Black could play the knight to c7. Black could play the rook to a6. Hint: on a6, the rook watches f6, g6 and h6, the squares White's pawns and queen will aim at. It also keeps an eye on the a-file.</p>
+<p>The real move: rook to a6 (17...Ra6).</p>
+<p>Move 18, White: the pawn to e5 (18.e5). White closes the centre with a pawn chain, d4 and e5, and prepares f4 and f5.</p>
+<p>Black's reply: knight to c7 (18...Nc7). The knight heads for b5 or e6.</p>
+<p>Opposition counter-attack check, from Black's side. In the centre: White's pawn chain d4 and e5 is solid, but it also blocks White's own bishop on g2 along the diagonal and gives Black's knight the d6 or e6 squares later. On the flank: White's f-pawn and g-pawn will advance, and Black's king has only the knight on c7, which can return to e8 or e6, and the rook on a6 for defence. Black's counter-attack is on the queenside, where White has only the rook on a2 and the pawns on a3 and c3.</p>
+<p>Move 19, White: the pawn to f4 (19.f4). The pawn storm continues.</p>
+<p>Move 19, Black. Pivotal.</p>
+<p>Conceptual overview. The race begins. Black's b-pawn can advance to b4, attacking c3. White's pawns on f4 and g5 are ready to advance to f5 and f6.</p>
+<p>Candidates. Black could defend the kingside with the pawn to g6 or the bishop to f5. Black could play the pawn to b4. Hint: the pawn to b4 creates an immediate threat on c3. If White exchanges, Black recaptures and has a passed pawn on b4 or creates one soon.</p>
+<p>The real move: the pawn to b4 (19...b4).</p>
+<p>Move 20, White: pawn takes b4 (20.axb4).</p>
+<p>Commentary, paraphrased and attributed: the Wikipedia championship article reports that the American grandmaster Hikaru Nakamura felt this capture was not in the spirit of the position, and that pushing the a-pawn to a4 or the f-pawn to f5 were suggested as more promising.</p>
+<p>Black's reply: pawn takes b4 (20...axb4).</p>
+<p>Inference about the choice, flagged as such: by exchanging on b4, White opened the a-file for the rooks and could trade Black's defensive rook on a6. The cost is that Black's b-pawn becomes passed sooner. Anand may have hoped the rook trade would weaken Black's kingside defence enough to make the attack faster.</p>
+<p>Move 21, White: rook takes a6 (21.Rxa6). White exchanges Black's defending rook. Black's reply: knight takes a6 (21...Nxa6).</p>
+<p>Material. White: queen, rook, bishop, knight and six pawns, on c3, d4, e5, f4, g5 and h2. Black: queen, rook, bishop, knight and six pawns, on b4, c4, d5, f7, g7 and h7. Level.</p>
+<p>Plan health after the rook trade. White: one rook, on f1, behind the f-pawn, ready to support f5 and f6, and a queen on c1 that can swing to f4 and h6. The knight on g3 eyes f5 and h5. Black: the defensive rook on a6 is gone, so Black's kingside now relies on the knight and the king itself. But Black's b-pawn is already passed, with nothing but the c3 pawn and White's queen to stop it. Both plans have accelerated.</p>
+<p>Move 22, White: the pawn to f5 (22.f5). The pawn storm continues.</p>
+<p>Move 22, Black. Pivotal.</p>
+<p>Conceptual overview. The passed pawn. Black's b4 pawn can advance to b3. White's c3 pawn cannot capture it, because pawns capture forwards and b3 is behind it. The b3 pawn would be protected by the c4 pawn.</p>
+<p>Candidates. Black could take on c3. Black could defend with the knight. Black could play the pawn to b3. Hint: the pawn to b3 creates a protected passed pawn two squares from queening.</p>
+<p>Counting the race, Daniel speaking. This is the most useful skill in an opposite-wing race, so let us count, roughly and without an engine. After the pawn to b3, Black would need two more moves to queen: the pawn to b2, and the pawn to b1. White's attack needs at least: the queen towards h6, the pawn to f6, and a rook or queen route to h7. That is four or five moves. Black is faster, if Black can survive White's threats in the meantime. But every Black defensive move is a move not spent on the b-pawn, and every White attacking move that comes with a threat forces Black to defend.</p>
+<p>The real move: the pawn to b3 (22...b3).</p>
+<p>Move 23, White: queen to f4 (23.Qf4). The queen joins the kingside attack.</p>
+<p>Black's reply: knight to c7 (23...Nc7). The knight returns towards the centre and the kingside.</p>
+<p>Candidates Black had at move 23. Black could push the b-pawn to b2 at once. Black could defend the kingside. Hint: White's queen on f4 and pawn on f5 threaten to advance to f6. If Black pushed to b2, could White create an immediate threat? The pawn to f6, followed by the queen to h6, would aim at g7. Black chose to bring the knight back towards the defence first, keeping the b-pawn ready.</p>
+<p>Move 24, White: the pawn to f6 (24.f6). The pawn reaches f6, attacking g7.</p>
+<p>Black's reply: the pawn to g6 (24...g6). Black closes the position in front of the king.</p>
+<p>Inference about the choice: if Black had allowed White's pawn to take on g7, Black's king would have been opened completely. The pawn to g6 keeps the kingside closed, but it leaves the dark squares, f6, g7 and h6, weak, and White's pawn on f6 now sits inside Black's position.</p>
+<p>Concept detected: the pawn wedge. White's pawn on f6, supported by g5 and e5, is a wedge in Black's position. It controls g7 and e7. If White's queen reaches h6, mate on g7 is threatened.</p>
+<p>Move 25, White: queen to h4 (25.Qh4). The queen heads for h6.</p>
+<p>Black's reply: knight to e8 (25...Ne8). The knight returns to e8, guarding g7.</p>
+<p>Candidates Black had at move 25. Black could push the pawn to b2. Black could play the pawn to h5, blocking the h-file. Black could play the knight to e8. Hint: White's queen on h4 is heading for h6, where it would threaten mate on g7 together with the pawn on f6. Which Black piece can cover g7? Only the knight, from e8 or e6. The knight to e8 is the most direct defence, keeping the b-pawn's next step for the following move.</p>
+<p>Move 26, White: queen to h6 (26.Qh6). Now White threatens the queen to g7, but the knight on e8 covers g7. White's next idea is the rook to f4 and h4, then the queen takes h7, mate.</p>
+<p>Black's reply: the pawn to b2 (26...b2). Black's passed pawn is one step from queening.</p>
+<p>Plan health, both sides. White: the queen is on h6, the pawn on f6, and the next step is a rook on h4 to attack h7. Black's knight on e8 holds g7, and the king guards h7. White needs two more moves for the rook to reach h4 and then the queen to take h7. Black: one more move queens the pawn. How close did White's attack come? Very close: one more tempo and the mate on h7 would have been unstoppable. That is the nature of races: the winner is often one move ahead.</p>
+<p>Move 27, White: rook to f4 (27.Rf4). The rook heads for h4.</p>
+<p>Inference about White's choice, flagged as such: Once the rook leaves f1, White's first rank holds only the king, with nothing to block a check along it, so Black's pawn can queen with check. Anand needed the rook on the h-file quickly, and accepted that the queening would come with check. In a race, both sides often have to accept such risks.</p>
+<p>Move 27, Black. Pivotal.</p>
+<p>Conceptual overview. Promotion with check. White's rook has left f1, so White's back rank is open. Black's pawn on b2 can queen on b1, and from b1 the new queen checks White's king on g1 along the first rank.</p>
+<p>Candidates. Black could defend h7. Black could queen. Hint: queening with check gains time, because White must answer the check.</p>
+<p>The real move: the pawn queens with check (27...b1=Q+).</p>
+<p>Move 28, White. Pivotal.</p>
+<p>Conceptual overview. Blocking the check. White's king is checked along the first rank. White can block with the knight on f1 or the bishop on f1.</p>
+<p>Candidates. White could block with the bishop. White could block with the knight. Hint: if the knight leaves g3, the diagonal e1, f2, g3, h4 opens. What does that diagonal control?</p>
+<p>The real move: knight to f1 (28.Nf1).</p>
+<p>Black's reply: queen to e1 (28...Qe1). Black's new queen moves to e1, controlling h4 along the diagonal that opened when the knight left g3.</p>
+<p>Concept detected: the opened line. While White's knight stood on g3, it blocked the diagonal e1, f2, g3, h4. When the knight went to f1 to block the check, that diagonal opened. Black's new queen used it at once: from e1 it guards h4, so White's planned rook to h4 can be captured. And the queen on e1 also attacks the knight on f1. Teaching pointer: every move uncovers something. When a piece leaves a square, ask what lines that square used to block.</p>
+<p>Notice what the other block, the bishop to f1, would have done: it would have kept the knight on g3 and the diagonal closed. We return to that alternative after the study.</p>
+<p>Concepts detected over the stretch:</p>
+<ul><li>Opposite-wing races.</li><li>The protected passed pawn.</li><li>The rook lift as a defender.</li><li>The pawn wedge.</li><li>Promotion with check.</li><li>The back rank and the opened diagonal.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>Count your opponent's attacking moves as carefully as your own; the race is decided by the difference.</li><li>In a race, a check gains a whole tempo.</li><li>In races, count tempi.</li><li>When blocking a check, ask which lines you open.</li><li>A defender that keeps returning to the key square, like Black's knight to e8, can be worth more than any attacker.</li><li>Undeveloped pieces are not always a weakness. Black's bishop and queen never moved in the stretch, because the race was decided by pawns, a rook and a knight.</li><li>A rook lift can defend as well as attack: the rook on a6 guarded the sixth rank until White paid a tempo to exchange it.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after Black's 28th move, the queen to e1. Black has an extra queen; White's planned rook to h4 is covered.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Anand resigned, and Carlsen won, 0-1. The championship article explains that after the rook to h4, Black would take it with the queen, and after White's queen recaptured, Black would be a rook up. The article adds that the bishop block on move 28 was the right choice, and cites a ChessBase line which it describes as probably a draw.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Anand versus Carlsen, World Championship 2013, game 9, five best moves, in order.</p>
+<p>Quick board picture. Nimzo-Indian, Saemisch-type. Black's knight on b3; Black has a queenside majority, White a kingside storm.</p>
+<p>Best move 1, at move 13, Black.<br>
+Overview: support the spearhead.<br>
+The real move: the pawn to b5 (13...b5). The race begins (14.Ng3 a5 15.g5 Ne8 16.e4 Nxc1 17.Qxc1).</p>
+<p>Best move 2, at move 17, Black.<br>
+Overview: the rook lift as a defender.<br>
+The real move: rook to a6 (17...Ra6). The storm continues (18.e5 Nc7 19.f4).</p>
+<p>Best move 3, at move 19, Black.<br>
+Overview: the race begins.<br>
+The real move: the pawn to b4 (19...b4). The rooks come off (20.axb4 axb4 21.Rxa6 Nxa6 22.f5).</p>
+<p>Best move 4, at move 22, Black.<br>
+Overview: the passed pawn.<br>
+The real move: the pawn to b3 (22...b3). The race intensifies (23.Qf4 Nc7 24.f6 g6 25.Qh4 Ne8 26.Qh6 b2 27.Rf4).</p>
+<p>Best move 5, at move 27, Black.<br>
+Overview: promotion with check.<br>
+The real move: the pawn queens with check (27...b1=Q+). The decisive block (28.Nf1 Qe1).</p>
+<p>Result, kept for the end: Carlsen won, 0-1.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="29-karpov-spassky-1974-game9.html">Previous study</a></li><li><a href="31-rubinstein-schlechter-1912.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

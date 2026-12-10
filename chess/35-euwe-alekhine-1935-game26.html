@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 35: Three Pawns for a Piece, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="34-menchik-euwe-1931.html">Previous study</a></li><li><a href="36-capablanca-lilienthal-1936.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 35: Three Pawns for a Piece</h1>
+<p>Max Euwe versus Alexander Alekhine, World Championship match, 1935, game 26<br>
+Theme: the Dutch Defence, the long diagonal, a knight sacrifice for pawns, a rolling central pawn duo, the exchange given back, the pin on the long diagonal, and connected passed pawns against two rooks<br>
+Stretch covered: moves 20 to 47 (28 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Alekhine collection (Alekhine.pgn), World Championship 1935, game 26, replayed move by move with python-chess and listed as verified in our research catalogue. Background facts come from the Wikipedia articles on Max Euwe and Alexander Alekhine and the "List of chess games". The one quotation, from Capablanca, who died in 1942, is recorded in both articles. Modern comments are paraphrased and attributed. All other assessments are mine from the notation, with no engine analysis. Anything about the players' minds that is not documented is marked as inference.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. The Netherlands, late in 1935. A world championship match between the champion, Alexander Alekhine, and the Dutch challenger, Max Euwe, is moving around the country from town to town. This is game 26, played at Zandvoort, on the coast west of Haarlem.</p>
+<p>The players. Max Euwe you met in Studies 15 and 34. His Wikipedia article says he was born on 20 May 1901 in Watergraafsmeer, near Amsterdam, studied mathematics at the University of Amsterdam, and earned his doctorate in 1926. He taught mathematics for most of his career, and was an amateur in a world of professionals. Much later, from 1970 to 1978, he was president of FIDE.</p>
+<p>Alexander Alekhine you met in Studies 13 and 33. His Wikipedia article says he was born on 31 October 1892 in Moscow and became world champion in 1927 by beating Capablanca. In the early 1930s, it records, he won almost every tournament he played, sometimes by huge margins.</p>
+<p>The match. The Euwe article says Euwe challenged Alekhine in 1933, and Alekhine accepted the challenge for October 1935. Before the match, the Dutch radio journalist Han Hollander asked Capablanca for his view, and in rare film footage Capablanca replied: "Dr. Alekhine's game is 20% bluff. Dr. Euwe's game is clear and straightforward." The article adds that Salo Flohr, whom you met in Studies 15 and 26, helped Euwe during the match, and that Flohr thought Alekhine's over-confidence was a problem; Alekhine himself, the article says, had predicted an easy win.</p>
+<p>The match was played over thirty games, and it was close. We will keep the score before this game, and the final result, for the end of the study, so that you can judge the position on its own merits.</p>
+<p>Why this game. The "List of chess games" says that Savielly Tartakower called this game "The Pearl of Zandvoort", and describes it, in paraphrase, as one of the decisive games of the match. Tartakower died in 1956, so his phrase is a title we can repeat. The game is famous for one knight move, at move 21, which gives a piece for pawns, and then for the way the pawns are used.</p>
+<p>How to listen to this study. Keep a running count of material, because it changes several times: first a piece for three pawns, then the exchange, then a knight back. Each time the count changes, ask: which side's pieces are more active now? And watch the pawns in the centre. By the end, they decide everything.</p>
+<p>Psychology. Documented: Capablanca's remark about bluff, and Alekhine's confidence. Inference: Alekhine's choice of the sharp Dutch Defence fits his wish to unbalance the game; Euwe's sacrifice on move 21 shows that he was not willing to wait either.</p>
+<p>Here is the opening, at medium length.</p>
+<p>Euwe opened with the pawn to d4 (1.d4), and Alekhine replied with the pawn to e6 (1...e6). White played the pawn to c4 (2.c4), and Black the pawn to f5 (2...f5): the Dutch Defence, in which Black controls e4 with the f-pawn. White played the pawn to g3 (3.g3), preparing the bishop on the long diagonal, and Black's bishop gave check from b4 (3...Bb4+). White blocked with the bishop to d2 (4.Bd2), and Black's bishop retreated to e7 (4...Be7). White's bishop came to g2 (5.Bg2), Black's knight to f6 (5...Nf6), White's knight to c3 (6.Nc3), and Black castled (6...O-O). White's other knight came to f3 (7.Nf3), and Black's knight jumped to e4 (7...Ne4), the Dutch outpost.</p>
+<p>White castled (8.O-O), and Black played the pawn to b6 (8...b6), preparing the bishop to b7. White's queen came to c2 (9.Qc2), attacking the knight on e4, and Black's bishop came to b7 (9...Bb7), defending it. White's knight jumped to e5 (10.Ne5), opening the diagonal of the bishop on g2, and Black exchanged knights (10...Nxc3). White recaptured with the bishop (11.Bxc3), and Black exchanged light-squared bishops (11...Bxg2). White's king recaptured (12.Kxg2), and Black's queen came to c8 (12...Qc8), eyeing the light squares around White's king.</p>
+<p>White advanced the pawn to d5 (13.d5), and Black played the pawn to d6 (13...d6), attacking the knight. The knight retreated to d3 (14.Nd3), and Black played the pawn to e5 (14...e5), gaining central space. White's king stepped into the corner (15.Kh1), and Black played the pawn to c6 (15...c6). White's queen moved to b3 (16.Qb3), and Black's king went to h8 (16...Kh8). White played the pawn to f4 (17.f4), and Black advanced the pawn to e4 (17...e4), attacking the knight on d3. The knight jumped to b4 (18.Nb4), attacking c6, and Black played the pawn to c5 (18...c5), driving it away. The knight retreated to c2 (19.Nc2), and Black's knight developed to d7 (19...Nd7).</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 19th move, the knight to d7. White to play move 20.</p>
+<p>White's pieces:</p>
+<ul><li>King on h1, in the corner.</li><li>Queen on b3.</li><li>Rooks on a1 and f1.</li><li>One bishop, on c3, a dark-squared bishop.</li><li>One knight, on c2.</li><li>Pawns on a2, b2, c4, d5, e2, f4, g3 and h2. Eight pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on h8, in the corner.</li><li>Queen on c8.</li><li>Rooks on a8 and f8.</li><li>One bishop, on e7, a dark-squared bishop.</li><li>One knight, on d7.</li><li>Pawns on a7, b6, c5, d6, e4, f5, g7 and h7. Eight pawns.</li></ul>
+<p>Material is level: queen, two rooks, a bishop, a knight and eight pawns each.</p>
+<p>The pawns. The centre is locked in a chain. White's pawns on c4 and d5 face Black's pawns on c5 and d6. Black's pawn on e4 is advanced and supported by the pawn on f5; it takes the d3 and f3 squares from White's pieces. White's pawn on f4 controls e5 and g5.</p>
+<p>The bishops. White's bishop on c3 stands on the long dark diagonal, from a1 to h8. The squares d4, e5 and f6 are empty, so it looks all the way to g7 and, beyond it, Black's king on h8. Black's bishop on e7 is hemmed in by the pawn on d6 on one side, but it can come out to f6, g5 or h4 on the other.</p>
+<p>The weak points. Black's pawn on f5 is the base of the e4 pawn's support. It is defended by the rook on f8, along the f-file. If a White piece could take on f5, the e4 pawn would lose its support. Black's pawn on d6 is defended by nothing at all. It is safe only because no White piece attacks it yet.</p>
+<p>Plans for White: bring the knight from c2 to e3, where it attacks f5, and use the bishop on the long diagonal against Black's king.</p>
+<p>Plans for Black: challenge White's bishop with the bishop to f6, keep the e4 pawn, and later use the g-pawn to open the g-file.</p>
+<p>Plan health check. White's plan is healthy: the knight's route is short. Black's plan is healthy too, but Black's king and pieces on the long diagonal give White targets.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 20, White.</p>
+<p>Conceptual overview. The knight on c2 is doing little. It has a route to e3, where it would defend d5 and attack f5 and g4.</p>
+<p>Candidates. White could play the knight to e3. White could play the rook to the d-file. White could play the queen to c2, protecting the knight's old post and the second rank. Hint: count the attackers and defenders of the f5 pawn after the knight lands on e3.</p>
+<p>The real move: knight to e3 (20.Ne3). The knight attacks f5 and supports d5.</p>
+<p>Black's reply: bishop to f6 (20...Bf6). The bishop comes out to face White's bishop on the long diagonal. Black's bishop now attacks White's bishop on c3, through e5 and d4.</p>
+<p>Move 21, White. Pivotal.</p>
+<p>Conceptual overview. Black has offered to exchange bishops, which would remove White's best piece on the long diagonal. But White's knight on e3 attacks f5, and the f5 pawn holds up e4. White must choose between defending the bishop and starting something forcing.</p>
+<p>Candidates. White could exchange bishops on f6. White could defend the bishop with the queen to c2. White could take the pawn on f5 with the knight, leaving the bishop on c3 to be captured. Hint: if Black's bishop takes on c3, where does the knight on f5 go next? Which Black pieces and pawns would it attack from d6?</p>
+<p>The real move: knight takes f5 (21.Nxf5). Euwe leaves his bishop to be captured.</p>
+<p>Black's reply: bishop takes c3 (21...Bxc3). Black accepts. Black is now a piece up for one pawn.</p>
+<p>Move 22, White: knight takes d6 (22.Nxd6). The knight takes the second pawn, and from d6 it attacks Black's queen on c8, the pawn on e4 and the f7 square.</p>
+<p>Concept detected: the knight raid on the pawn chain. How was it organised? The knight came from c2 to e3, aiming at f5. How was it enabled? By the fact that both f5 and d6 were defended only by distant pieces: the rook on f8 for f5, and nothing at all for d6. How was it executed? Two captures in a row, each with a threat.</p>
+<p>Black's reply: queen to b8 (22...Qb8). The queen escapes, and from b8 it attacks the knight on d6 along the diagonal.</p>
+<p>Move 23, White: knight takes e4 (23.Nxe4). The knight takes a third pawn, escapes the queen's attack, and now attacks Black's bishop on c3.</p>
+<p>Material now. White: queen, two rooks, one knight and eight pawns, on a2, b2, c4, d5, e2, f4, g3 and h2. Black: queen, two rooks, a bishop, a knight and five pawns, on a7, b6, c5, g7 and h7. White has given a piece for three pawns.</p>
+<p>Black's reply: bishop to f6 (23...Bf6). The bishop retreats to the long diagonal, still aiming at b2 through e5, d4 and c3.</p>
+<p>Opposition counter-attack check. Black's queen on b8 looks along the diagonal b8, c7, d6, e5 to f4. The f4 pawn is defended by the g3 pawn. Black's bishop on f6 eyes b2. Black's rooks are not yet active. Black's main counter-chance is to open lines towards White's king with the g-pawn.</p>
+<p>Move 24, White: knight to d2 (24.Nd2). The knight steps back from the centre, leaving e4 free for the pawn and preparing to go to f3.</p>
+<p>Plan health after move 24. White: three extra pawns, two of them, d5 and e2, ready to become a central pawn mass with the pawn to e4. The knight can return to f3 and e4 later. Black: an extra piece and the bishop on the long diagonal; but Black's knight on d7 is passive and the kingside is short of defenders. White's plan, to push the centre pawns, is clear. Black's plan needs open lines, and quickly.</p>
+<p>Black's reply: the pawn to g5 (24...g5). Black strikes at the f4 pawn and aims to open the g-file towards White's king on h1.</p>
+<p>Move 25, White: the pawn to e4 (25.e4). The centre pawns advance. White ignores the attack on f4.</p>
+<p>Black's reply: pawn takes f4 (25...gxf4).</p>
+<p>Move 26, White: pawn takes f4 (26.gxf4). White recaptures. The g-file is now open, with White's king on h1 and Black's king on h8 both at the end of it.</p>
+<p>Black's reply: bishop to d4 (26...Bd4). The bishop comes to a central square. From there it attacks b2, and along the other diagonal it looks at e3, f2 and g1.</p>
+<p>Move 27, White. Pivotal.</p>
+<p>Conceptual overview. White has a pawn duo on d5 and e4, with f4 behind them. Black's knight on d7 blocks nothing; the e5 square is empty.</p>
+<p>Candidates. White could defend the b2 pawn. White could bring the knight to f3, attacking the bishop. White could push the pawn to e5. Hint: on e5, the pawn takes the f6 and d6 squares from Black's pieces, and on the next move it can go to e6 and hit the knight on d7.</p>
+<p>The real move: the pawn to e5 (27.e5). The pawn advances. It also closes Black's queen's diagonal from b8 to f4.</p>
+<p>Black's reply: queen to e8 (27...Qe8). The queen goes to the e-file, in front of the advancing pawn, and from e8 it looks along the e-file and towards g6 and h5.</p>
+<p>Move 28, White: the pawn to e6 (28.e6). The pawn attacks Black's knight on d7.</p>
+<p>Black's reply: rook to g8 (28...Rg8). Black ignores the threat to the knight and puts a rook on the open g-file, facing White's king.</p>
+<p>Opposition counter-attack check. Black's rook on g8 and queen on e8 can both reach the g-file. Black's threat is to bring the queen to g6 and then to g2, where it would give mate supported by the rook. White must answer this before taking the knight.</p>
+<p>Move 29, White: knight to f3 (29.Nf3). The knight attacks the bishop on d4 and guards g1 and h2.</p>
+<p>Black's reply: queen to g6 (29...Qg6). The queen arrives on the g-file. Now Black threatens the queen to g2, check, and mate, because the rook on g8 would support it.</p>
+<p>Move 30, White. Pivotal.</p>
+<p>Conceptual overview. White must cover g2 or the g-file. White's rook on f1 can go to g1.</p>
+<p>Candidates. White could play the queen to c2, covering g2 along the second rank, which is now empty because the e-pawn has advanced. White could play the rook to g1, blocking the g-file. Hint: on g1 the rook is attacked by Black's bishop on d4. What happens if Black takes it?</p>
+<p>The real move: rook to g1 (30.Rg1). The rook blocks the g-file, offering itself to the bishop.</p>
+<p>Black's reply: bishop takes g1 (30...Bxg1). Black takes the rook.</p>
+<p>Move 31, White: rook takes g1 (31.Rxg1). The other rook recaptures and now attacks Black's queen on g6 along the g-file.</p>
+<p>Material now. White: queen, one rook, one knight and seven pawns, on a2, b2, c4, d5, e6, f4 and h2. Black: queen, two rooks, one knight and four pawns, on a7, b6, c5 and h7. Black has a rook more; White has a knight and three pawns for it.</p>
+<p>Black's reply: queen to f6 (31...Qf6). The queen steps off the g-file, and from f6 it attacks the f4 pawn and, along the long diagonal, the b2 pawn.</p>
+<p>Move 32, White: knight to g5 (32.Ng5). The knight jumps towards Black's king. From g5 it attacks f7 and h7, and it protects White's own pawn on e6.</p>
+<p>Black's reply: rook to g7 (32...Rg7). The rook covers f7 and h7 along the seventh rank and stands in front of Black's king as a shield.</p>
+<p>Move 33, White: pawn takes d7 (33.exd7). White finally takes the knight.</p>
+<p>Black's reply: rook takes d7 (33...Rxd7). Black recaptures with the rook from g7.</p>
+<p>Material now. White: queen, rook, knight and six pawns, on a2, b2, c4, d5, f4 and h2. Black: queen, two rooks and four pawns, on a7, b6, c5 and h7. White has a knight and two pawns for a rook. The material is roughly balanced, but White's d-pawn is passed and Black's king is short of defenders.</p>
+<p>Concept detected: giving back material to keep the initiative. Euwe gave the exchange on g1 to stop the mate, then won the knight on d7. How was it organised? The pawn's advance to e6 attacked the knight before Black's attack arrived. How was it enabled? By the knight to f3 and g5, which defended the kingside and then supported the pawn. How was it executed? By meeting each threat with a threat.</p>
+<p>Move 34, White: queen to e3 (34.Qe3). The queen takes the open e-file and centralises.</p>
+<p>Black's reply: rook to e7 (34...Re7). The rook challenges the queen on the e-file.</p>
+<p>Move 35, White: knight to e6 (35.Ne6). The knight blocks the e-file. On e6 it is protected by the d5 pawn and by the queen, and it attacks the c5 pawn and the squares f8, g7 and d8.</p>
+<p>Black's reply: rook to f8 (35...Rf8). Black's other rook comes to the f-file, attacking the f4 pawn.</p>
+<p>Move 36, White. Pivotal.</p>
+<p>Conceptual overview. Black's queen on f6 stands on the long diagonal, and Black's king is at the end of it, on h8. The g7 square between them is empty.</p>
+<p>Candidates. White could defend the f4 pawn with the rook to f1. White could play the queen to e4. White could play the queen to e5. Hint: on e5, the queen is protected by the f4 pawn. It faces Black's queen on f6, and behind Black's queen, on the same diagonal, stands Black's king.</p>
+<p>The real move: queen to e5 (36.Qe5). The queen offers an exchange, and Black's queen is pinned against the king.</p>
+<p>Concept detected: the pin on the long diagonal. Black's queen cannot leave the diagonal, because that would expose the king to check. Black can take White's queen, but after the recapture, White's pawns become a powerful pair.</p>
+<p>Black's reply: queen takes e5 (36...Qxe5).</p>
+<p>Move 37, White: pawn takes e5 (37.fxe5). The f-pawn recaptures and becomes an e-pawn.</p>
+<p>Material now. White: one rook, on g1, one knight, on e6, and six pawns, on a2, b2, c4, d5, e5 and h2. Black: two rooks, on e7 and f8, and four pawns, on a7, b6, c5 and h7. Black has an extra rook against a knight and two pawns.</p>
+<p>Plan health after move 37. White: two connected passed pawns, on d5 and e5, supported by the knight on e6. Black: two rooks, which need open files and targets. White's plan is to push the e-pawn and d-pawn. Black's plan is to use the rooks actively, from the side and from behind, before the pawns arrive. Inference: this is the kind of ending where activity matters more than the material count.</p>
+<p>Black's reply: rook to f5 (37...Rf5). The rook attacks the e5 pawn and the d5 pawn along the fifth rank.</p>
+<p>Move 38, White: rook to e1 (38.Re1). The rook defends e5 from behind.</p>
+<p>Black's reply: the pawn to h6 (38...h6). Black takes the g5 square from White's knight.</p>
+<p>Move 39, White: knight to d8 (39.Nd8). The knight leaves e6, opening the way for the e-pawn, and heads for c6 and b7.</p>
+<p>Black's reply: rook to f2 (39...Rf2). The rook goes to White's second rank, attacking b2 and h2.</p>
+<p>Move 40, White: the pawn to e6 (40.e6). The e-pawn advances.</p>
+<p>Black's reply: rook to d2 (40...Rd2). The rook attacks the d5 pawn from behind.</p>
+<p>Move 41, White: knight to c6 (41.Nc6). The knight attacks Black's rook on e7. On c6 it is protected by the d5 pawn.</p>
+<p>Black's reply: rook to e8 (41...Re8). The rook retreats in front of the e-pawn.</p>
+<p>Move 42, White: the pawn to e7 (42.e7). The pawn is one square from promotion, protected by White's rook on e1.</p>
+<p>Black's reply: the pawn to b5 (42...b5). Black tries for counterplay on the queenside.</p>
+<p>Opposition counter-attack check. Black's rook on d2 attacks d5. Black's b-pawn attacks c4. Black's king is far away on h8. Black's counter-chances are real but slow.</p>
+<p>Move 43, White: knight to d8 (43.Nd8). The knight returns to d8, from where it guards e6 and f7.</p>
+<p>Black's reply: king to g7 (43...Kg7). Black's king finally comes towards the pawn.</p>
+<p>Move 44, White: knight to b7 (44.Nb7). The knight heads for d6 or c5.</p>
+<p>Black's reply: king to f6 (44...Kf6). The king attacks the e7 pawn.</p>
+<p>Move 45, White: rook to e6, check (45.Re6+). The rook gives check, protected by the d5 pawn.</p>
+<p>Black's reply: king to g5 (45...Kg5).</p>
+<p>Move 46, White: knight to d6 (46.Nd6). The knight attacks the rook on e8.</p>
+<p>Black's reply: rook takes e7 (46...Rxe7). Black's rook takes the e7 pawn.</p>
+<p>Move 47, White. Pivotal.</p>
+<p>Conceptual overview. Black's king is on g5, Black's rooks are on e7 and d2. White's knight is on d6. White's rook on e6 is attacked by the rook on e7 but protected by the d5 pawn.</p>
+<p>Candidates. White could take on e7 with the rook. White could move the knight to f7, with check. White could move the knight to e4, with check. Hint: from e4, which squares does the knight reach? Look at d2 and g5.</p>
+<p>The real move: knight to e4, check (47.Ne4+). The knight checks Black's king on g5 and attacks the rook on d2 at the same time.</p>
+<p>Concept detected: the knight fork. How was it organised? The knight travelled d8, c6, d8, b7, d6, always attacking something. How was it enabled? By the rook check on e6, which drove Black's king to g5, a square the knight could reach. How was it executed? With one move.</p>
+<p>Concepts detected over the stretch:</p>
+<ul><li>The knight sacrifice for three pawns.</li><li>The rolling central pawns.</li><li>Giving back material to stop an attack.</li><li>The pin on the long diagonal.</li><li>Connected passed pawns against rooks.</li><li>The knight fork.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>Pawns defended only by distant pieces are targets for a knight raid.</li><li>When your opponent threatens mate, look for a defence that also gains time.</li><li>Check the diagonals and files that lead to the king, even when a piece stands in the way.</li><li>Connected passed pawns, supported by a knight, can be stronger than a rook.</li><li>A knight's checks can set up a fork; look for the king's possible squares.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after White's 47th move, the knight to e4, with check. Black's king must move, and the knight attacks the rook on d2. White's rook on e6 is protected by the d5 pawn. White has a rook, a knight and five pawns; Black has two rooks and four pawns.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>The record ends after White's 47th move with a win for Euwe, 1-0: Alekhine resigned. Inference: after the king moves, White's knight takes the rook on d2, leaving White a knight and pawns ahead.</p>
+<p>The match. The Euwe article says Euwe won the match, and with it the world title, by 15 and a half to 14 and a half. The article says the win was regarded as a major upset. Four former world champions, Smyslov, Spassky, Karpov and Kasparov, later analysed the match and concluded, in paraphrase, that Euwe deserved to win. Alekhine won the title back in a rematch in 1937.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Euwe versus Alekhine, World Championship 1935, game 26, five best moves, in order.</p>
+<p>Quick board picture. Dutch Defence. Black's pawn on e4, supported by f5. White's bishop on c3 on the long diagonal.</p>
+<p>Best move 1, at move 21, White.<br>
+Overview: the knight raid.<br>
+The real move: knight takes f5 (21.Nxf5). Three pawns for the piece (21...Bxc3 22.Nxd6 Qb8 23.Nxe4 Bf6).</p>
+<p>Best move 2, at move 25, White.<br>
+Overview: the centre rolls.<br>
+The real move: the pawn to e4 (25.e4). The pawns advance (25...gxf4 26.gxf4 Bd4 27.e5 Qe8 28.e6 Rg8 29.Nf3 Qg6).</p>
+<p>Best move 3, at move 30, White.<br>
+Overview: block the g-file.<br>
+The real move: rook to g1 (30.Rg1). The exchange given back (30...Bxg1 31.Rxg1 Qf6 32.Ng5 Rg7 33.exd7 Rxd7 34.Qe3 Re7 35.Ne6 Rf8).</p>
+<p>Best move 4, at move 36, White.<br>
+Overview: the pin on the long diagonal.<br>
+The real move: queen to e5 (36.Qe5). Into the ending (36...Qxe5 37.fxe5 Rf5 38.Re1 h6 39.Nd8 Rf2 40.e6 Rd2 41.Nc6 Re8 42.e7 b5 43.Nd8 Kg7 44.Nb7 Kf6 45.Re6+ Kg5 46.Nd6 Rxe7).</p>
+<p>Best move 5, at move 47, White.<br>
+Overview: the knight fork.<br>
+The real move: knight to e4, check (47.Ne4+). The knight attacks the king and the rook on d2.</p>
+<p>Result, kept for the end: Euwe won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="34-menchik-euwe-1931.html">Previous study</a></li><li><a href="36-capablanca-lilienthal-1936.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

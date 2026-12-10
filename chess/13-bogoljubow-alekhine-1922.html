@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 13: Alekhine's Queenside Switch, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="12-anderssen-dufresne-1852.html">Previous study</a></li><li><a href="14-nimzowitsch-rubinstein-1926.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 13: Alekhine's Queenside Switch</h1>
+<p>Efim Bogoljubow versus Alexander Alekhine, Hastings, 1922<br>
+Theme: a blocked kingside, rerouting to the other wing, the outpost on b4 and d3, the pawn that runs through, and the queen sacrifice for a new queen<br>
+Stretch covered: moves 17 to 38 (22 moves), with the rest of the game summarised<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Alekhine collection (Alekhine.pgn), replayed move by move with python-chess, and listed as verified in our research catalogue. There is no Wikipedia article for this game in my sources, so all assessments here are my own, based on the notation, with no engine analysis. Alekhine annotated the game himself, but I have not used his notes, so nothing here is quoted from him.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Hastings, on the English south coast, 1922. Hastings has hosted chess events since the nineteenth century and is still famous for its tournaments today.</p>
+<p>Black is Alexander Alekhine, about thirty. Born in Moscow in 1892 into a wealthy family, he had left Soviet Russia in 1921 and was now living in the West, playing tournament after tournament to build the case for a world title match against Capablanca. He won that match in 1927. His style was the opposite of Capablanca's apparent simplicity: complex, dynamic, full of deep combinations, prepared with enormous energy.</p>
+<p>White is Efim Bogoljubow, a few years older, born near Kiev, who had settled in Germany after being interned there during the First World War. He was one of the strongest players in the world in the 1920s; he later won the great Moscow tournament of 1925 and twice challenged Alekhine for the world title, in 1929 and 1934, losing both times. He was famously optimistic, a player who believed in his own position.</p>
+<p>Psychology on the day. There is no documented account of their moods for this game. My inference: two ambitious players in their prime, each wanting to establish themselves as the main challenger to Capablanca; a fighting game was guaranteed.</p>
+<p>The opening, at medium length. Bogoljubow opened with the queen's pawn (1.d4), and Alekhine chose the Dutch Defence, the pawn to f5 (1...f5). The Dutch is an ambitious, slightly risky defence that fights for the e4 square and often leads to kingside attacks for Black.</p>
+<p>A word on the Dutch Defence as a concept. By playing the pawn to f5 on move one, Black takes control of e4 and announces kingside ambitions. The price is a slightly weakened king, because the pawn that normally shields the king has moved, and the e6 and e5 squares can become holes. In the Dutch, Black often tries to bring the queen to h5 or g6 and the knights towards g4 and e4, and then push the g-pawn or f-pawn further. White's standard answer is to fianchetto the bishop on g2, so the king has a solid guard, and to play in the centre and on the queenside, where Black has committed fewer pawns. That is precisely the contest in this game.</p>
+<p>Pawn to c4 (2.c4), knight to f6 (2...Nf6), pawn to g3 (3.g3), pawn to e6 (3...e6), bishop to g2 (4.Bg2). Black checked with the bishop (4...Bb4+), White blocked with the bishop (5.Bd2), and Black exchanged (5...Bxd2+). White recaptured with the knight (6.Nxd2), Black developed the knight to c6 (6...Nc6), White the other knight (7.Ngf3), and both sides castled (7...O-O 8.O-O). Black played the pawn to d6 (8...d6), preparing the pawn to e5.</p>
+<p>White's queen went to b3 (9.Qb3) and then c3 (10.Qc3), pressing on the long diagonal and e5. Black put the king on h8 (9...Kh8) and pushed the pawn to e5 (10...e5). White played the pawn to e3 (11.e3), Black the pawn to a5 (11...a5), restraining White's queenside, and White the pawn to b3 (12.b3). Black's queen went to e8 (12...Qe8), then h5 (13...Qh5) after White's pawn to a3 (13.a3): the classic Dutch queen manoeuvre towards the kingside.</p>
+<p>White played the pawn to h4 (14.h4) to stop the knight from using g4, but Black jumped there anyway (14...Ng4), and White's knight went to g5 (15.Ng5) to block. Black's bishop came to d7 (15...Bd7), White chased the knight with the pawn to f3 (16.f3), and the knight returned to f6 (16...Nf6).</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 16th move, knight to f6. White to play move 17.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1, castled.</li><li>Queen on c3.</li><li>Rooks on a1 and f1.</li><li>One bishop, on g2. The dark-squared bishops were exchanged on d2.</li><li>Knights on d2 and g5.</li><li>Pawns on a3, b3, c4, d4, e3, f3, g3 and h4. Eight pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on h8.</li><li>Queen on h5.</li><li>Rooks on a8 and f8.</li><li>One bishop, on d7.</li><li>Knights on c6 and f6.</li><li>Pawns on a5, b7, c7, d6, e5, f5, g7 and h7. Eight pawns.</li></ul>
+<p>Material is level.</p>
+<p>Pawn structure. White's pawns form a broad mass in the centre: c4, d4, e3, f3, with g3 and h4 on the kingside. Black's pawns on d6, e5 and f5 face them. The a5 pawn restrains White's b-pawn.</p>
+<p>King safety. Both kings are safe for now. White has weakened the kingside with the pawns to g3, h4 and f3; the light squares around White's king, especially e3, g3 and h3, are a little loose. Black's queen on h5 is eyeing them.</p>
+<p>Plans for White: keep the kingside closed, then expand in the centre or on the queenside, where White has more space with the pawns on c4 and b3.</p>
+<p>Plans for Black: the natural Dutch plan is a kingside attack. But White has blocked much of it. Black needs a second idea.</p>
+<p>Plan health check. Both plans are flexible. The structure is about to lock, and when it does, the side that switches wings faster will win.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 17, White. Pivotal.</p>
+<p>Conceptual overview. Closing the position. If White plays the pawn to f4, Black's e5 pawn must decide: take, which opens lines, or advance, which closes the centre.</p>
+<p>Candidates. White could play the pawn to e4, the pawn to f4, or the pawn to d5. Hint: White wants to stop Black's kingside play by locking the position.</p>
+<p>The real move: the pawn to f4 (17.f4).</p>
+<p>Black's reply: the pawn to e4 (17...e4). Black advances and closes the centre. The e4 pawn takes the f3 and d3 squares from White's pieces and cramps the g2 bishop.</p>
+<p>Candidates Black had here, so you can weigh the choice. Black could take on d4, opening the long diagonal for White's bishop and the c-file and e-file. Black could take on f4, opening the g-file and the e-file. Or Black could advance. Hint: think about which pieces each choice helps. Taking opens lines for White's bishop and queen; advancing shuts White's bishop on g2 out of the game and takes away the e4 square from White for ever. Teaching pointer: when you push a pawn past an enemy pawn, you gain space but give up control of the squares you no longer guard. Here Black gives up d4 and f4 control in exchange for a permanently cramped white bishop.</p>
+<p>Plan health. The kingside and centre are now locked. Black's queen and knight are on the kingside, but there are no open lines there. White's pieces have more room on the queenside. If nothing changes, White will advance with the pawns to b4 and c5. Black needs a new plan.</p>
+<p>Move 18, White: rook to d1 (18.Rfd1). Black's reply: the pawn to h6 (18...h6), driving the knight away from g5.</p>
+<p>Move 19, White: knight to h3 (19.Nh3). The knight goes to the rim.</p>
+<p>Move 19, Black. Pivotal.</p>
+<p>Conceptual overview. The central lever to change the game. A pawn break in the centre can open lines on the wing where you have more pieces.</p>
+<p>Candidates. Black could continue on the kingside with the pawn to g5. Black could play the pawn to d5. Hint: Alekhine wants to open the queenside and d-file for his pieces, while White's knights are far away on h3 and d2.</p>
+<p>The real move: the pawn to d5 (19...d5). Black strikes at c4.</p>
+<p>Move 20, White: knight to f1 (20.Nf1). The knight heads for e3 or h2, towards the kingside. Black's reply: knight to e7 (20...Ne7).</p>
+<p>Concept detected: rerouting. Black's knight on c6 has gone to e7, and it is on its way to the queenside. Alekhine is switching wings.</p>
+<p>Move 21, White: the pawn to a4 (21.a4). White fixes Black's a5 pawn and stops the pawn to b5. Black's reply: knight to c6 (21...Nc6). The knight returns, heading to b4.</p>
+<p>Move 22, White: rook to d2 (22.Rd2). Black's reply: knight to b4 (22...Nb4).</p>
+<p>Concept detected: the outpost. The square b4 cannot be attacked by any White pawn, because White's a-pawn is on a4 and White's c-pawn is on c4, already past it. A knight on b4 is safe and strong; it eyes d3, c2 and a2.</p>
+<p>How was this outpost organised and enabled? Black's pawn on a5, played on move 11, took b4 away from White's b-pawn long before the knight arrived. White's pawn to a4 on move 21 fixed the a-pawns, so no white pawn can ever challenge b4. And the knight route was c6 to e7, then back to c6, then b4: two moves that looked like hesitation but were really a reroute through the only open path. Alekhine planned the square ten moves before using it.</p>
+<p>Plan health. White: solid but passive, with the knights on h3 and f1 far from the queenside where the action is moving. Black: the knight on b4 is a strong piece, the queen is coming back, and the d5 pawn is ready to open the c-file. Black's plan has gained momentum.</p>
+<p>Move 23, White: bishop to h1 (23.Bh1). The bishop retreats into the corner to keep guarding the long diagonal. Black's reply: queen to e8 (23...Qe8).</p>
+<p>Concept detected: queen rerouting. Black's queen leaves the kingside, where it has no targets, and comes back towards the queenside.</p>
+<p>Move 24, White: rook to g2 (24.Rg2). White prepares the pawn to g4, the kingside break.</p>
+<p>Opposition response. This is White's counter-attack on the kingside: with the pawn to g4, White hopes to open the g-file towards Black's king while Black's pieces are on the queenside. It is a genuine race.</p>
+<p>How close does White's kingside counter-attack come? Count the moves. White needs the pawn to g4, then an exchange on f5, then rooks and queen on the g-file. That is three or four moves at least, and Black's king is defended by the knight on f6, the pawns on g7 and h6, and the rook on f8. Black's queenside break needs only one move, the capture on c4, and then the a-pawn and b-pawn start rolling. On a straight count, Black is about two moves ahead. That's the measure of plan health in a race: tempo, not ideas.</p>
+<p>Move 24, Black. Candidates. Black could defend the kingside. Black could open the queenside. Hint: the pawn on d5 can capture.</p>
+<p>The real move: pawn takes c4 (24...dxc4).</p>
+<p>Move 25, White: pawn takes c4 (25.bxc4). Now White's queenside pawns are a4 and c4, isolated from each other.</p>
+<p>Black's reply: bishop takes a4 (25...Bxa4). Black wins a pawn. The queenside is opening.</p>
+<p>Move 26, White: knight to f2 (26.Nf2). Black's reply: bishop to d7 (26...Bd7).</p>
+<p>Move 27, White: knight to d2 (27.Nd2). White's knights are guarding d3 and e4 from both sides. Black's reply: the pawn to b5 (27...b5).</p>
+<p>Plan health. Black: a pawn up, a passed a-pawn, the b-pawn advancing, the knight on b4. White: the kingside break with g4 is still one or two moves away, and White's knights are being drawn to defend.</p>
+<p>Move 28, White: knight to d1 (28.Nd1). White prepares to meet the b-pawn's advance.</p>
+<p>Move 28, Black. Pivotal.</p>
+<p>Conceptual overview. A knight on the outpost deep in the enemy camp.</p>
+<p>Candidates. Black could push the b-pawn. Black could take on c4. Hint: the knight on b4 can jump to a square where it is protected by the e4 pawn.</p>
+<p>The real move: knight to d3 (28...Nd3). The knight is protected by the pawn on e4 and attacks b2, c1, e1 and f2.</p>
+<p>Move 29, White. Candidates. White could take the a5 pawn with the rook. Hint: White wins a pawn and attacks the b5 pawn. But look at the black b-pawn.</p>
+<p>The real move: rook takes a5 (29.Rxa5). White threatens to take on a8 and on b5.</p>
+<p>Move 29, Black. The great moment.</p>
+<p>Conceptual overview. The passed pawn race. Black's b-pawn is two squares from attacking White's queen and four from queening.</p>
+<p>Candidates. Black could save the rook on a8. Black could push the b-pawn. Hint: White's queen on c3 is the only piece that can stop the b-pawn. What happens if the pawn attacks the queen?</p>
+<p>The real move: the pawn to b4 (29...b4). Black leaves the rook on a8 hanging.</p>
+<p>Let me lay out the calculation Alekhine had to make, because it is the heart of the game. The pawn attacks White's queen. If White takes the rook on a8, the rook also attacks Black's queen on e8. Black then takes White's queen with the pawn. White takes Black's queen with the rook. Now Black's pawn on c3 is two steps from queening, and it is protected by nothing, but no white piece can stop it in time: the knight on d1 covers c3 but not c2 or c1, the knight on d2 covers b1 but not c1, and White's rooks are far away on e8 and g2. Black will get a new queen. The whole sequence depended on those exact squares. One knight on b1 or b3 and the combination would have failed. That is how close it was.</p>
+<p>Move 30, White: rook takes a8 (30.Rxa8). White takes the rook, and now attacks the queen on e8.</p>
+<p>Black's reply: pawn takes c3 (30...bxc3). Black takes the queen.</p>
+<p>Move 31, White: rook takes e8 (31.Rxe8). White takes Black's queen.</p>
+<p>Move 31, Black. Candidates. Hint: the c3 pawn is two squares from queening.</p>
+<p>The real move: the pawn to c2 (31...c2). Black threatens to queen on c1.</p>
+<p>Material at this point. White has two rooks, bishop and two knights. Black has a rook on f8, the bishop, two knights and a pawn on c2. But the c2 pawn is unstoppable, because White's pieces cannot cover c1 in time.</p>
+<p>Move 32, White: rook takes f8, check (32.Rxf8+). Black's reply: king to h7 (32...Kh7).</p>
+<p>Move 33, White: knight to f2 (33.Nf2). Black's reply: the pawn becomes a queen on c1, with check (33...c1=Q+).</p>
+<p>Move 34, White: knight to f1 (34.Nf1). Black's reply: knight to e1 (34...Ne1).</p>
+<p>Concept detected: domination. Black's knight on e1 attacks g2 and f3, and the queen covers the first rank. White's pieces are tangled around the king.</p>
+<p>Move 35, White: rook to h2 (35.Rh2). Black's reply: queen takes c4 (35...Qxc4).</p>
+<p>Move 36, White: rook to b8 (36.Rb8). White's counter-attack: the rook attacks the bishop and threatens to harass the black king. Black's reply: bishop to b5 (36...Bb5).</p>
+<p>Plan health after the new queen. Material: Black has a queen, two knights and a bishop; White has two rooks, a bishop and two knights. On a points count this is not overwhelming. But Black's queen and knights are on active squares around White's king, while White's pieces are defensive. White's last chance is counter-play against Black's king with the rooks, which is exactly what the rook to b8 tries.</p>
+<p>Move 37, White: rook takes b5 (37.Rxb5). Black's reply: queen takes b5 (37...Qxb5).</p>
+<p>Move 38, White: the pawn to g4 (38.g4). Finally, White's kingside break. Black's reply: knight to f3, check (38...Nf3+).</p>
+<p>Concepts detected:</p>
+<ul><li>Locked structure: the pawns on f4 and e4 closed the kingside and centre.</li><li>Switching wings: Black's queen and knights moved from the kingside to the queenside.</li><li>Outposts: b4 and d3.</li><li>Passed pawn: the b-pawn that ran through.</li><li>Desperado and counter-sacrifice: Black gave the queen for White's queen and a new one.</li><li>White's kingside counter-attack: the pawn to g4, too slow.</li></ul>
+<p>A final observation on the rerouting theme, the reason this game is in the catalogue. Alekhine's queen went from d8 to e8 to h5, then back to e8, and finally, through the exchange on a8, it was given up for a new queen on the other wing. His knight went from b8 to c6, e7, c6, b4 and d3. Both pieces travelled from the kingside to the queenside because the kingside was blocked. White's pieces, by contrast, stayed where the game had been, not where it was going.</p>
+<p>Teaching pointers:</p>
+<ul><li>When one wing is locked, look at the other.</li><li>A protected knight deep in enemy territory paralyses defenders.</li><li>In pawn races, count moves to the queening square, not points of material.</li></ul>
+<p>A closing thought on plan health across the whole stretch. White's plan, a kingside pawn advance, was sound in principle, but it needed the queenside to stay quiet. Black kept the queenside alive with the outpost on b4 and the pawn break on c4, so White's pieces were always split between two wings. Black's plan never had that problem: every regrouping move served the queenside.</p>
+<p>One more pointer, about patience. Alekhine spent moves 19 to 28 on what looked like slow knight and queen moves. They were the preparation that made the brilliant pawn race on moves 29 to 33 work. Brilliance usually rests on quiet groundwork.</p>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>Summary of what follows, in words, without the result. White gives up the bishop on f3, and Black recaptures with the e-pawn, so Black now has a pawn on f3, deep in White's position. White takes on f5 with the g-pawn, and Black's queen goes to e2. White pushes the d-pawn and the h-pawn and later the e-pawn to e4; Black's knight takes that pawn, the knights are exchanged, and Black's queen recaptures on e4. White's d-pawn and f-pawn advance further and are exchanged off. Then White's rook takes Black's queen on e2, Black's f-pawn recaptures, and that pawn promotes on f1 with check, only to be taken by White's king. What remains is a pure king and pawn ending: White with pawns on f4 and h5, Black with pawns on d6, f6 and h6, an extra pawn for Black. The kings walk to the centre, White's to e4 and Black's to e6.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Alekhine won, 0-1. The score ends at move 53, with Black's pawn advancing to d5 with check against White's king on e4. The record marks it as a win for Black at that point, in a king and pawn ending where White is a pawn down.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Bogoljubow versus Alekhine, five best moves, in order.</p>
+<p>Quick board picture. Dutch Defence. Black's queen is on h5, aiming at White's kingside, which is blocked with pawns on f3, g3 and h4. White's pawns on c4 and d4 give White space on the queenside.</p>
+<p>Linking line: White pushes the pawn to f4, Black closes the centre with the pawn to e4, and the pawn to h6 drives the knight to h3 (17.f4 e4 18.Rfd1 h6 19.Nh3).</p>
+<p>Best move 1, at move 19, Black.<br>
+Overview: the central lever.<br>
+The real move: the pawn to d5 (19...d5). Black's knight starts its journey (20.Nf1 Ne7 21.a4 Nc6 22.Rd2).</p>
+<p>Best move 2, at move 22, Black.<br>
+Overview: the outpost.<br>
+The real move: knight to b4 (22...Nb4). The queen follows (23.Bh1 Qe8 24.Rg2), and Black opens the queenside (24...dxc4 25.bxc4 Bxa4 26.Nf2 Bd7 27.Nd2 b5 28.Nd1).</p>
+<p>Best move 3, at move 28, Black.<br>
+Overview: the knight deep in the camp.<br>
+The real move: knight to d3 (28...Nd3). White takes on a5 (29.Rxa5).</p>
+<p>Best move 4, at move 29, Black.<br>
+Overview: the pawn race.<br>
+Candidates: save the rook, or push. Hint: attack the queen.<br>
+The real move: the pawn to b4 (29...b4). White takes the rook (30.Rxa8), Black takes the queen (30...bxc3), White takes Black's queen (31.Rxe8).</p>
+<p>Best move 5, at move 31, Black.<br>
+Overview: the unstoppable pawn.<br>
+The real move: the pawn to c2 (31...c2). After the rook check (32.Rxf8+ Kh7 33.Nf2), the pawn queens with check (33...c1=Q+).</p>
+<p>Result, kept for the end: Alekhine won, 0-1.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="12-anderssen-dufresne-1852.html">Previous study</a></li><li><a href="14-nimzowitsch-rubinstein-1926.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

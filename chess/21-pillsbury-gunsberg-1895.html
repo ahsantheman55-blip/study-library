@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 21: A Last-Round Must-Win, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="20-karpov-lautier-1995.html">Previous study</a></li><li><a href="22-rubinstein-lasker-1909.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 21: A Last-Round Must-Win</h1>
+<p>Harry Nelson Pillsbury versus Isidor Gunsberg, Hastings, 1895, final round<br>
+Theme: playing for a win in a level ending, exchanging into the right ending, the protected passed pawn, the lever, the pawn sacrifice that makes connected passed pawns, and the outside passed pawn<br>
+Stretch covered: moves 14 to 40 (27 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Pillsbury collection (Pillsbury.pgn), Hastings 1895, replayed move by move with python-chess and listed as verified in our research catalogue. Tournament facts come from the Wikipedia articles on the Hastings 1895 tournament, Harry Nelson Pillsbury and Isidor Gunsberg, and from the Wikipedia "List of chess games". No annotations are quoted; assessments are mine from the notation, with no engine analysis. Anything about the players' minds that is not documented is marked as inference.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Hastings, on the south coast of England, in the summer of 1895. This was one of the strongest tournaments of the nineteenth century. The Wikipedia article lists the field, and almost every great name of the age is there: the world champion Emanuel Lasker, the former champion Wilhelm Steinitz, Mikhail Chigorin, Siegbert Tarrasch, Carl Schlechter, Joseph Blackburne, and more, twenty-two players in all.</p>
+<p>The surprise of the event was a young American. Harry Nelson Pillsbury was born in 1872 in Somerville, Massachusetts. The Brooklyn Chess Club paid for his journey to Europe, and he arrived, in the article's words, a young American unknown in Europe. He was 22 years old. He finished first with 16 and a half points out of 21, ahead of Chigorin on 16 and Lasker on 15 and a half.</p>
+<p>Pillsbury was also famous for his memory. The Wikipedia article on him reports that he could play chess and checkers simultaneously while playing a hand of whist and reciting a list of long words, and that he once gave a display of 22 blindfold games at once, in Moscow in 1902. Sadly, illness ended his career early; he died in 1906, still in his early thirties, and never played for the world championship.</p>
+<p>His opponent, Isidor Gunsberg, was born in 1854 in Pest, in Hungary, and settled in London. His Wikipedia article says that he began his career as the hidden player operating a chess automaton called Mephisto, a machine that appeared to play by itself. He then became a professional, drew a match with Chigorin in 1890, and narrowly lost a world championship match to Steinitz in 1891. In the late 1880s and early 1890s he was among the best players in the world.</p>
+<p>The situation. This game was played in the last round. According to the Wikipedia article on the tournament, Pillsbury was leading by half a point, and during this game he realised that Chigorin was winning his own game. If Pillsbury only drew, Chigorin would catch him. So Pillsbury had to win to take clear first place.</p>
+<p>That is the frame for everything you are about to hear. The position, as you'll see, was level and simplified, with queens exchanged on move 13. Pillsbury had to create winning chances from almost nothing, against a former world championship challenger. This is a lesson in how to play for a win in a quiet ending without taking reckless risks.</p>
+<p>Psychology, mostly inference. Pillsbury knew he needed a win; that is documented. How he felt is not. Gunsberg, by contrast, had nothing much to play for in the standings; inference again, but a player in that position often aims for safety, and a level ending with symmetrical material looks safe.</p>
+<p>Here is the opening, at medium length.</p>
+<p>Pillsbury opened with the pawn to d4 (1.d4), and Gunsberg replied with the pawn to d5 (1...d5). White played the pawn to c4 (2.c4), and Black supported the centre with the pawn to c6 (2...c6), a Slav Defence. White played the pawn to e3 (3.e3), and Black prepared a fianchetto with the pawn to g6 (3...g6). White's knight came to c3 (4.Nc3), Black's bishop to g7 (4...Bg7), White's other knight to f3 (5.Nf3), and Black's knight to f6 (5...Nf6). White's bishop went to d3 (6.Bd3), and Black castled (6...O-O).</p>
+<p>Then White's knight jumped to e5 (7.Ne5), a central outpost. Black took the c-pawn (7...dxc4), and White recaptured with the bishop (8.Bxc4). Black's knight jumped to d5 (8...Nd5), and White supported the e5 knight with the pawn to f4 (9.f4). Black's bishop came to e6 (9...Be6), pinning nothing but eyeing the bishop on c4, and White's queen went to b3 (10.Qb3), lining up against b7 and the knight on d5. Black pushed the pawn to b5 (10...b5), attacking the bishop.</p>
+<p>Then a series of exchanges. White took the knight on d5 (11.Bxd5), Black recaptured with the bishop (11...Bxd5), White took that bishop with the knight (12.Nxd5), Black recaptured with the queen (12...Qxd5), White traded queens (13.Qxd5), and Black recaptured with the c-pawn (13...cxd5).</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 13th move, pawn takes d5. White to play move 14.</p>
+<p>White's pieces:</p>
+<ul><li>King on e1, not yet castled.</li><li>Rooks on a1 and h1.</li><li>One bishop, on c1. It is a dark-squared bishop.</li><li>One knight, on e5.</li><li>Pawns on a2, b2, d4, e3, f4, g2 and h2. Seven pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8, castled.</li><li>Rooks on a8 and f8.</li><li>One bishop, on g7. It is also a dark-squared bishop.</li><li>One knight, on b8, not yet developed.</li><li>Pawns on a7, b5, d5, e7, f7, g6 and h7. Seven pawns.</li></ul>
+<p>Material is exactly level: two rooks, a bishop, a knight and seven pawns each. The queens are gone.</p>
+<p>Pawn structure. White has a chain on d4 and e3 with the f-pawn on f4. Black has a pawn on d5 facing d4, and a pawn on b5, slightly advanced. The c-file is fully open: neither side has a c-pawn. Each side has four pawns on the kingside, but Black's queenside pawns, on a7, b5 and d5, are a little looser than White's on a2, b2 and d4.</p>
+<p>Square colours. Both bishops are dark-squared. Black's pawns on d5 and b5 stand on light squares, so they cannot be defended by Black's bishop. White's pawns on d4 and f4 stand on dark squares, so they block White's own bishop a little.</p>
+<p>The king question. In an ending with queens off, the king is a fighting piece. White's king, still in the centre on e1, is actually well placed for an ending. Black's king, castled on g8, is further from the centre.</p>
+<p>Plans for White: bring the king to the centre, contest the open c-file, and look for a small, lasting advantage, perhaps a target on Black's light squares or a passed pawn.</p>
+<p>Plans for Black: complete development with the knight from b8, contest the c-file, and keep everything level.</p>
+<p>Plan health check. On paper this is equal. White's advantages are tiny: a better king position and slightly better pawns. To win, White must turn tiny into decisive, and he has to do it without giving Black chances.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 14, White: knight to d3 (14.Nd3). The knight retreats from e5. Why? Hint: on d3 it covers c5, b4 and e5, the squares Black's pieces might want, and it does not block the f-pawn.</p>
+<p>Black's reply: knight to d7 (14...Nd7). The last black minor piece develops.</p>
+<p>Move 15, White: bishop to d2 (15.Bd2). Black's reply: rook to c8 (15...Rfc8). Black takes the open c-file first.</p>
+<p>Move 16, White: king to e2 (16.Ke2). The king walks to the centre instead of castling.</p>
+<p>Teaching pointer. With queens off the board, castling is often a waste of time. The king belongs in the centre, where it can support pawns and reach both wings. Pillsbury's king to e2 connects his rooks and brings the king one step closer to the action.</p>
+<p>Black's reply: the pawn to e6 (16...e6). Black frees the bishop's retreat to f8 and solidifies d5.</p>
+<p>Move 17, White: rook to c1 (17.Rhc1). White challenges the c-file. Black's reply: bishop to f8 (17...Bf8).</p>
+<p>Move 18, White. Pivotal.</p>
+<p>Conceptual overview. Exchanging rooks. Whoever controls an open file in an ending gains a lot. When both sides contest it equally, exchanges usually follow. Should White exchange, and if so, which pieces should remain?</p>
+<p>Candidates. White could keep the tension. White could exchange on c8. Hint: after rook exchanges, the minor pieces and the kings will decide. Do you think White's king, already on e2, benefits?</p>
+<p>The real move: rook takes c8 (18.Rxc8). Black recaptures (18...Rxc8).</p>
+<p>Move 19, White: rook to c1 (19.Rc1). White offers the second rook exchange. Black's reply: rook takes c1 (19...Rxc1). White recaptures with the bishop (20.Bxc1).</p>
+<p>Plan health. White: the king is centralised, the knight on d3 is flexible, the bishop is back on c1. Black: the king is still on g8, two moves behind White's in the race to the centre. That king tempo is White's first concrete trump.</p>
+<p>Move 20, Black: bishop to d6 (20...Bd6). The bishop takes a good diagonal, aimed at f4 and h2.</p>
+<p>Move 21, White: bishop to d2 (21.Bd2). Black's reply: king to f8 (21...Kf8). Black's king starts its own walk to the centre.</p>
+<p>Move 22, White. Pivotal.</p>
+<p>Conceptual overview. Which minor pieces should remain? This is one of the most important decisions in any ending. White has a bishop and knight; so does Black. Both bishops are dark-squared. Black's bishop on d6 is a good piece, aiming at White's kingside pawns. Can White offer an exchange of bishops on a square that helps him?</p>
+<p>Candidates. White could play the pawn to g4, gaining space. White could play the bishop to b4, offering a bishop exchange. Hint: if Black exchanges on b4, White recaptures with the knight, or with the a-pawn? Think about which recapture improves White's pawns.</p>
+<p>The real move: bishop to b4 (22.Bb4).</p>
+<p>Black's reply: king to e7 (22...Ke7). Black protects d6 with the king and declines the exchange for now.</p>
+<p>Move 23, White: bishop to c5 (23.Bc5). White offers the exchange again, on c5 this time. If Black took at once, White would recapture with the d-pawn. Black's reply: the pawn to a6 (23...a6). Black secures b5 against a later attack and waits.</p>
+<p>Move 24, White: the pawn to b4 (24.b4). White supports the bishop on c5 with a pawn. Now if Black's bishop takes on c5, the b-pawn recaptures, giving White a pawn on c5.</p>
+<p>Concept detected: the protected passed pawn, being prepared. Look at what a white pawn on c5 would mean. It would be protected by White's pawn on d4. And it would be passed, because Black has no c-pawn, and Black's b- and d-pawns stand on b5 and d5, level with it, not in front. A protected passed pawn in a minor-piece ending is a huge asset: it cannot be won by the enemy king, and it ties down an enemy piece to stop it.</p>
+<p>Black's reply: the pawn to f6 (24...f6). Black takes e5 away from White's pieces and prepares to bring the king to the centre.</p>
+<p>Move 25, White: the pawn to g4 (25.g4). White gains space on the kingside. Hint: pawns that advance in an ending take away squares from the enemy king and prepare a later lever.</p>
+<p>Move 25, Black. Pivotal.</p>
+<p>Conceptual overview. To exchange or not. White's bishop on c5 is annoying: it covers d6, e7 and the diagonal to f8. White's bishop on c5 attacks Black's bishop on d6, which is protected only by the king. If Black exchanges, White's b-pawn recaptures and gets the protected passed pawn. If Black doesn't, White's bishop dominates.</p>
+<p>Candidates. Black could play the bishop to c7, avoiding the exchange. Black could take on c5. Black could play the knight to b8, heading for c6. Hint: Black judged that the exchange was unavoidable in some form; which version is least bad?</p>
+<p>The real move: bishop takes c5 (25...Bxc5). White recaptures with the b-pawn (26.bxc5).</p>
+<p>Material. White: knight and seven pawns, on a2, c5, d4, e3, f4, g4 and h2. Black: knight and seven pawns, on a6, b5, d5, e6, f6, g6 and h7. Level material, a knight ending.</p>
+<p>Concept detected: the protected passed pawn, executed. White's pawn on c5 is passed and protected by the d4 pawn. Black's king cannot attack it from the front easily, because the d4 pawn guards c5, and attacking d4 means getting past White's king.</p>
+<p>Plan health. White: a protected passed pawn, a centralised king on e2, a knight on d3 that blockades and attacks. Black: a solid pawn mass, but one piece, the knight, will have to watch the c-pawn. Black's queenside pawns on a6 and b5 are on light squares and can become targets for White's knight.</p>
+<p>Move 26, Black: knight to b8 (26...Nb8). The knight heads for c6, the blockade square in front of the c-pawn.</p>
+<p>Teaching pointer. The best blockader of a passed pawn is often a knight, because a knight on the square in front of a pawn still attacks other squares, while a rook or bishop there would be passive. Nimzowitsch made this a central idea of his writing. Gunsberg's knight is heading for exactly that kind of square.</p>
+<p>Move 27, White. Pivotal.</p>
+<p>Conceptual overview. The lever, a second front. White has a trump on the queenside. To win, White needs a second weakness on the other wing, so that Black's pieces cannot defend both. Pawns that touch enemy pawns, levers, are the way to open a second front.</p>
+<p>Candidates. White could bring the king to d2 and c3 at once. White could push the h-pawn. White could play the pawn to f5. Hint: the pawn to f5 attacks Black's pawns on e6 and g6 at the same time.</p>
+<p>The real move: the pawn to f5 (27.f5).</p>
+<p>Opposition response. Black now has a choice of how to meet the lever. Taking on f5 with a pawn would give White's g-pawn or e-pawn a recapture and open lines; letting White take on e6 or g6 gives White a passed pawn or an isolated black pawn. Black's choice:</p>
+<p>Black's reply: the pawn to g5 (27...g5). Black keeps the kingside closed, leaving the pawns on g5 and e6 facing White's f5 pawn.</p>
+<p>Plan health. Black has avoided opening the kingside, but now White's pawn on f5 is aimed at e6, and if White exchanges there, the e6 pawn's recapture is awkward. The important thing is that White's f-pawn has crossed the middle of the board and is pressing on e6, and that Black's kingside pawns can no longer move freely without creating new weaknesses.</p>
+<p>Move 28, White: knight to b4 (28.Nb4). The knight attacks a6 and eyes c6 and d5.</p>
+<p>Black's reply: the pawn to a5 (28...a5). Black attacks the knight.</p>
+<p>Move 29, White. Pivotal.</p>
+<p>Conceptual overview. The pawn sacrifice that creates a new passed pawn. White's knight is attacked. Rather than retreat it, White can advance the c-pawn, offering it, to create something better.</p>
+<p>Candidates. White could retreat the knight to d3 or c2. White could advance the pawn to c6. Hint: if the pawn reaches c6, it attacks nothing directly, but think about what it does to Black's knight and to the e6 pawn after White takes on e6.</p>
+<p>The real move: the pawn to c6 (29.c6).</p>
+<p>Black's reply: king to d6 (29...Kd6). Black's king moves to attack the c6 pawn.</p>
+<p>Move 30, White: pawn takes e6 (30.fxe6). White exchanges on e6, and the pawn on e6 is now White's, deep in Black's position.</p>
+<p>Black's reply: knight takes c6 (30...Nxc6). Black wins the c-pawn.</p>
+<p>Move 31, White: knight takes c6 (31.Nxc6). Black's reply: king takes c6 (31...Kxc6).</p>
+<p>Material. White: no pieces, pawns on a2, d4, e3, e6, g4 and h2. Six pawns. Black: no pieces, pawns on a5, b5, d5, f6, g5 and h7. Six pawns. Kings on e2 and c6. A pure king and pawn ending, level in material.</p>
+<p>Concept detected: the pawn ending as a counting exercise. In a king and pawn ending, everything comes down to counting moves: how many moves for each passed pawn to queen, and how many for each king to catch it.</p>
+<p>Plan health. White: the pawn on e6 is passed and deep in Black's half. Black's king on c6 is far from it. Black: two connected passed pawns on the queenside, on a5 and b5, against White's single a-pawn. They will run. White's king on e2 is far from them. Both sides have trumps on opposite wings.</p>
+<p>Move 32, White. Pivotal.</p>
+<p>Conceptual overview. The second pawn sacrifice. White's e6 pawn alone can be stopped by Black's king on d6 or e7. But if White can get a second passed pawn next to it, on d5, the two connected pawns may be unstoppable.</p>
+<p>Candidates. White could rush the king to the queenside. White could play the pawn to e4, offering it. Hint: if Black takes on e4 with the d-pawn, the d5 square opens for White's d-pawn, with check.</p>
+<p>The real move: the pawn to e4 (32.e4).</p>
+<p>Black's reply: pawn takes e4 (32...dxe4).</p>
+<p>Move 33, White: the pawn to d5, check (33.d5+). Now White has connected passed pawns on d5 and e6.</p>
+<p>Black's reply: king to d6 (33...Kd6). The king blockades both pawns from d6, where it attacks d5 and stands in front of the d-pawn while watching e7.</p>
+<p>Concept detected: connected passed pawns. Two passed pawns side by side protect each other as they advance. Here Black's king on d6 holds them for now, but it cannot leave: if the king moves away, one pawn will run. So Black's king is tied to the centre. That is the real point of the two pawn sacrifices on c6 and e4: they have bought White a tied-down enemy king.</p>
+<p>Move 34, White: king to e3 (34.Ke3). White's king heads to collect the e4 pawn and to approach Black's queenside pawns.</p>
+<p>Black's reply: the pawn to b4 (34...b4). Black's queenside pawns start to run.</p>
+<p>Move 35, White: king takes e4 (35.Kxe4). Black's reply: the pawn to a4 (35...a4).</p>
+<p>Move 36, White: king to d4 (36.Kd4). White's king moves towards the queenside pawns while still supporting d5.</p>
+<p>Opposition response. Black's queenside pawns, on a4 and b4, are Black's counter-attack on the flank. Can White's king catch them while also guarding the centre? From d4, White's king watches c4, c3 and c5, so it can reach the queenside quickly, and it still protects the d5 pawn.</p>
+<p>Move 36, Black. Pivotal.</p>
+<p>Conceptual overview. The last diversion. Black's king must stay on d6. Black's queenside pawns are being caught. Black's last resource is the kingside, where Black has pawns on f6, g5 and h7 against White's g4 and h2.</p>
+<p>Candidates. Black could push the a-pawn to a3. Black could push the h-pawn to h5. Hint: a black pawn on h5 attacks g4; what happens if White takes it?</p>
+<p>The real move: the pawn to h5 (36...h5). Black offers a pawn exchange on the kingside.</p>
+<p>Move 37, White: pawn takes h5 (37.gxh5).</p>
+<p>Concept detected: the outside passed pawn. White's pawn on h5 is now passed: Black has no pawn on the g-file in front of it, because Black's g-pawn is on g5, level, and no h-pawn. It is far from Black's king on d6. An outside passed pawn, far from the enemy king, is one of the strongest assets in a pawn ending, because the enemy king cannot both stop it and guard the centre.</p>
+<p>Black's reply: the pawn to a3 (37...a3).</p>
+<p>Move 38, White: king to c4 (38.Kc4). White's king catches the queenside pawns: from c4 it attacks b4 and can reach b3 to stop the a-pawn.</p>
+<p>Black's reply: the pawn to f5 (38...f5). Black creates a passed pawn of his own on the kingside.</p>
+<p>Move 39, White: the pawn to h6 (39.h6). Black's reply: the pawn to f4 (39...f4).</p>
+<p>Move 40, White: the pawn to h7 (40.h7).</p>
+<p>Concepts detected over the whole stretch:</p>
+<ul><li>The centralised king in the ending.</li><li>Exchanging into the right ending: rooks off, then bishops off on White's terms.</li><li>The protected passed pawn on c5.</li><li>The lever, the pawn to f5, opening a second front.</li><li>The pawn sacrifice that creates connected passed pawns, on c6 and e4.</li><li>The tied-down king.</li><li>The outside passed pawn on the h-file.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>When you must win a level ending, create small, lasting assets, such as a better king, a protected passed pawn, or a second front, without allowing counter-play.</li><li>Exchange pieces when the exchange improves your pawns.</li><li>Two weaknesses on opposite sides of the board are usually too many for one defender.</li><li>In pawn endings, count every move.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after White's 40th move, the pawn to h7. White's h-pawn stands one step from promotion. Black's king is on d6, guarding the d- and e-pawns, and Black's pawns are on a3, b4, f4 and g5.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Gunsberg resigned, and Pillsbury won, 1-0. With this win, as the Wikipedia "List of chess games" puts it, Pillsbury secured overall victory in the tournament, finishing first ahead of Chigorin and Lasker.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Pillsbury versus Gunsberg, Hastings 1895, five best moves, in order.</p>
+<p>Quick board picture. Queens are off. Each side has two rooks, a dark-squared bishop and a knight, and seven pawns. White's king is still in the centre on e1; Black has castled.</p>
+<p>Linking line: the king centralises and the rooks are exchanged (14.Nd3 Nd7 15.Bd2 Rfc8 16.Ke2 e6 17.Rhc1 Bf8 18.Rxc8 Rxc8 19.Rc1 Rxc1 20.Bxc1 Bd6 21.Bd2 Kf8).</p>
+<p>Best move 1, at move 22, White.<br>
+Overview: offer the bishop exchange on your terms.<br>
+The real move: bishop to b4 (22.Bb4). It continues (22...Ke7 23.Bc5 a6 24.b4 f6 25.g4 Bxc5 26.bxc5), and White has a protected passed pawn.</p>
+<p>Best move 2, at move 27, White.<br>
+Overview: the lever, a second front.<br>
+The real move: the pawn to f5 (27.f5). Black keeps it closed (27...g5 28.Nb4 a5).</p>
+<p>Best move 3, at move 29, White.<br>
+Overview: sacrifice a pawn to create a better one.<br>
+The real move: the pawn to c6 (29.c6). The trades follow (29...Kd6 30.fxe6 Nxc6 31.Nxc6 Kxc6).</p>
+<p>Best move 4, at move 32, White.<br>
+Overview: make connected passed pawns.<br>
+The real move: the pawn to e4 (32.e4). After the capture (32...dxe4 33.d5+ Kd6), Black's king is tied down.</p>
+<p>Linking line: the kings race (34.Ke3 b4 35.Kxe4 a4 36.Kd4 h5).</p>
+<p>Best move 5, at move 37, White.<br>
+Overview: the outside passed pawn.<br>
+The real move: pawn takes h5 (37.gxh5). The pawn runs (37...a3 38.Kc4 f5 39.h6 f4 40.h7).</p>
+<p>Result, kept for the end: Pillsbury won, 1-0, and with it the tournament.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="20-karpov-lautier-1995.html">Previous study</a></li><li><a href="22-rubinstein-lasker-1909.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

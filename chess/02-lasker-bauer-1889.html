@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 2: The Double Bishop Sacrifice, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="01-opera-game-morphy-1858.html">Previous study</a></li><li><a href="03-rotlewi-rubinstein-1907.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 2: The Double Bishop Sacrifice</h1>
+<p>Emanuel Lasker versus Johann Bauer, Amsterdam, 1889<br>
+Theme: king attack, the double bishop sacrifice, the rook lift, then conversion of a material advantage<br>
+Stretch covered: moves 14 to 38 (25 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Lasker collection (Lasker.pgn), cross-checked against the Wikipedia article "Lasker versus Bauer, Amsterdam, 1889", replayed move by move with python-chess. Annotations are paraphrased from documented sources.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Amsterdam, 1889. Emanuel Lasker is twenty years old, a German mathematics student who has only recently begun to make a name in master chess. Five years from now he will be world champion, and he will hold that title for twenty-seven years, longer than anyone in history. But in 1889 he is a promising young man at one of his first international tournaments.</p>
+<p>His opponent is Johann Hermann Bauer, a master from Prague in Bohemia, then part of the Austrian Empire. Bauer was an experienced, respectable player of the period, not a household name.</p>
+<p>Some context on the young Lasker. He was born in 1868 in Berlinchen, in Prussia, now Barlinek in Poland. He studied mathematics and later earned a doctorate, and he was also a philosopher and a friend of Albert Einstein. His approach to chess was practical and psychological: he was famous for choosing moves that posed his particular opponent the most awkward problems, even if they were not objectively the very best. In 1889 that reputation was still in the future, but this game shows the bold, concrete calculation that would carry him to the title in 1894.</p>
+<p>Psychology on the day. I don't have a documented account of either player's mood for this game, so treat this as inference: a young player trying to establish himself has every reason to play for something sharp and memorable, and Lasker's whole career shows a fighter who looked for practical chances. Bauer, as we will see, played a solid, careful opening and then made one small, natural-looking move that turned out to be fatal.</p>
+<p>The opening, quickly. Lasker opened with Bird's Opening, the pawn to f4 (1.f4). Black replied with the pawn to d5 (1...d5). White played the pawn to e3 (2.e3), Black brought the knight to f6 (2...Nf6), and White prepared a long diagonal for the bishop with the pawn to b3 (3.b3). Black played the pawn to e6 (3...e6), White put the bishop on b2 (4.Bb2), and Black developed the bishop to e7 (4...Be7).</p>
+<p>White set up a second bishop pointing at Black's kingside, the bishop to d3 (5.Bd3). Black fianchettoed too: the pawn to b6 (5...b6), then, after White's knight to f3 (6.Nf3), the bishop to b7 (6...Bb7). White's queen's knight came to c3 (7.Nc3), Black's to d7 (7...Nbd7), and both sides castled short (8.O-O O-O).</p>
+<p>Now White started rerouting the knight towards the black king: knight to e2 (9.Ne2), Black played the pawn to c5 (9...c5), knight to g3 (10.Ng3), and Black put the queen on c7 (10...Qc7). White's knight jumped into e5 (11.Ne5), Black exchanged it off, knight takes e5 (11...Nxe5), and White recaptured with the bishop (12.Bxe5), which now points straight down the long diagonal at g7. Black's queen moved to c6 (12...Qc6), lining up on the long diagonal against White's g2. White played the queen to e2 (13.Qe2).</p>
+<p>And Black played the pawn to a6 (13...a6). The documented assessment is blunt: this quiet queenside move is the decisive error, and the pawn to g6 would have kept a solid, level game. We'll see why from White's side.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>The position after Black's 13th move, the pawn to a6. White to play move 14.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1, castled.</li><li>Queen on e2.</li><li>Rooks on a1 and f1.</li><li>Bishops on d3 and e5.</li><li>Knight on g3.</li><li>Pawns on a2, b3, c2, d2, e3, f4, g2 and h2. Eight pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8, castled.</li><li>Queen on c6.</li><li>Rooks on a8 and f8.</li><li>Bishops on b7 and e7.</li><li>Knight on f6.</li><li>Pawns on a6, b6, c5, d5, e6, f7, g7 and h7. Eight pawns.</li></ul>
+<p>Material is exactly level.</p>
+<p>Pawn structure. White has a flexible set-up with pawns on e3 and f4 and the queenside pawns at home except b3. Black has a broad centre: pawns on c5 and d5, supported by e6 and b6. Nothing is open yet.</p>
+<p>King safety. This is where everything lives. Black's king on g8 is protected by the pawns on f7, g7 and h7 and by a single minor piece, the knight on f6. White's two bishops are both aimed at that king: the d3 bishop at h7, the e5 bishop at g7. White's queen and knight are nearby.</p>
+<p>Plans for White: attack the black kingside before Black's central pawns get going.</p>
+<p>Plans for Black: use the central majority and the long diagonal from b7 to g2 for counterplay. Black's queen and bishop on the long diagonal are a real counter-attack, aimed at White's own king.</p>
+<p>Plan health check. On paper, both plans are healthy. In practice, White is one move from striking, and Black has just spent a tempo on a6, a move that does nothing to defend the king.</p>
+<p>Let me sharpen that. White's attacking set-up has a name in Bird's Opening and related systems: the two bishops on b2 and d3 aimed at the castled king, sometimes called the Horwitz bishops, after the nineteenth-century master Bernhard Horwitz who liked them. When both bishops rake the kingside and the defender has only a knight on f6, any move that removes or deflects that knight can unleash both bishops at once.</p>
+<p>Black's counter-plan is real too. The queen on c6 and the bishop on b7 form a battery on the long diagonal, aimed at g2. If White's attack stalls, Black can push the d-pawn to d4 to open that diagonal, and White's own king could come under fire. So both sides are aiming at the enemy king. Whoever strikes first and hardest will decide the game.</p>
+<p>Why was the pawn to a6 a mistake? It is a reasonable idea in general, preparing the pawn to b5 to gain queenside space. But it doesn't help the kingside, and it gives White exactly one free tempo. The documented alternative, the pawn to g6, would have taken the h5 square away from White's knight and blunted the d3 bishop. Teaching pointer: before a slow move, always ask what your opponent would do with a free move.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 14, White. A pivotal moment.</p>
+<p>Conceptual overview. Removing the guard. Black's king has one minor piece defending it: the knight on f6. If that knight could be removed or deflected, both of White's bishops would have open lines to the black king.</p>
+<p>Candidates. White could play the pawn to f5 to open lines. White could bring a rook up the board. Or White could offer the knight. Hint: the knight on g3 has one square from which it attacks the f6 knight.</p>
+<p>The real move: knight to h5 (14.Nh5). It attacks the f6 knight, and if Black ignores it, White will take on f6 with a ruined black kingside.</p>
+<p>Black's reply: knight takes h5 (14...Nxh5). A natural capture: Black gains a piece. But look what has happened to the h7 pawn and the g7 pawn. The knight that guarded h7 has gone to the rim.</p>
+<p>Opposition response. Could Black have ignored the knight? If Black lets White take on f6, the pawn on g7 has to recapture, and the black king is wide open to the bishops and queen. Taking the knight is natural and, objectively, Black's position is already very difficult. Psychologically, taking a free piece is also the most natural human reaction, and Lasker's combination relies on it.</p>
+<p>Move 15, White. The famous moment.</p>
+<p>Conceptual overview. The double bishop sacrifice. The idea is to give up both bishops on h7 and g7 to strip away the pawns around the king, then bring the queen and a rook in faster than the defender can cover. It needs a queen ready to recapture on h5 with check, and a rook that can swing across.</p>
+<p>Candidates. White could retake the knight with the queen, queen takes h5. White could play the bishop to the h7 square with a capture and a check. Hint: if White first retakes on h5, Black has time to defend. What gives Black no time at all?</p>
+<p>The real move: bishop takes h7, check (15.Bxh7+).</p>
+<p>Black's reply: king takes h7 (15...Kxh7). Black could have stepped the king into the corner, but taking a free piece with the king is the natural response.</p>
+<p>Move 16, White.</p>
+<p>Candidates. Hint: one move recaptures and checks at the same time.</p>
+<p>The real move: queen takes h5, check (16.Qxh5+).</p>
+<p>Black's reply: king to g8 (16...Kg8).</p>
+<p>Move 17, White.</p>
+<p>Candidates. White could bring the rook to f3 at once. Or White could give up the second bishop. Hint: the g7 pawn is the last pawn shielding the king's front.</p>
+<p>The real move: bishop takes g7 (17.Bxg7). The second bishop goes.</p>
+<p>Black's reply: king takes g7 (17...Kxg7). The documented alternatives do not help: if Black lets the bishop live with the pawn to f5, White has bishop to e5, and after rook to f6, rook to f3 with rook to g3 coming (17...f5 18.Be5 Rf6 19.Rf3). If the pawn to f6, the bishop simply drops back to h6 with the attack still raging (17...f6 18.Bh6).</p>
+<p>Plan health. White has given away two bishops. White's plan is entirely dependent on the next few moves. If Black finds a way to cover h-file and g-file checks, White has simply lost two pieces.</p>
+<p>Let me narrate the organisation of this combination, because it is the model for every later double bishop sacrifice. Three things had to be in place before the first sacrifice. First, both bishops aimed at the king: the d3 bishop at h7 and the e5 bishop at g7. Second, the queen one move from h5: the queen on e2 reaches h5 along the diagonal. Third, a rook ready to lift: the f1 rook can go to f3 and then h3 or g3. Lasker had assembled all three by move 14. The knight move to h5 was the trigger that removed the only defender. Then each sacrifice came with a check or a direct threat, so Black never had a free move to bring a defender over.</p>
+<p>How close is the plan to success? White now has queen and rook against a king with no pawn shield. Black has an extra two bishops in material, but they are on e7 and b7, a long way from the king. The whole question is whether White can bring the rook into the attack before Black brings a defender, and White's rook is two moves from h3.</p>
+<p>Move 18, White.</p>
+<p>Candidates. White could bring the rook to f3. White could give a check. Hint: a queen check that keeps the king on the edge, before the rook arrives.</p>
+<p>The real move: queen to g4, check (18.Qg4+).</p>
+<p>Black's reply: king to h7 (18...Kh7).</p>
+<p>Move 19, White. Pivotal.</p>
+<p>Conceptual overview. The rook lift. A rook on the first rank is no use for an attack. Lifting it to the third rank lets it swing across to the h-file.</p>
+<p>Candidates. Hint: White's rook on f1 can reach h3 in two moves. What does it threaten when it gets there?</p>
+<p>The real move: rook to f3 (19.Rf3). The threat is rook to h3, checkmate.</p>
+<p>Black's defence. Now watch closely. Black has to find something. The queen on c6 would love to reach h6 to block the h-file, but the pawn on e6 is in the way along the sixth rank.</p>
+<p>Let me give you the candidates for Black, as Black saw them. Black could run with the king. Black could try to bring a piece back. Or Black could find a way to put something in front of the king on the h-file. Hint: which black piece can reach h6, and what is stopping it? Think about the sixth rank.</p>
+<p>This is the defender's best resource in the whole game: a counter-measure that costs the queen but stops the mate. It is worth admiring. Bauer, under pressure, found the only way to stay alive.</p>
+<p>Black's reply: the pawn to e5 (19...e5). It clears the sixth rank, so after rook to h3, check, the queen can interpose on h6.</p>
+<p>Move 20, White.</p>
+<p>The real move: rook to h3, check (20.Rh3+). Black's reply: queen to h6 (20...Qh6).</p>
+<p>Move 21, White.</p>
+<p>Candidates. Hint: Black has just given up the queen to stop mate. Take it.</p>
+<p>The real move: rook takes h6, check (21.Rxh6+). Black's reply: king takes h6 (21...Kxh6).</p>
+<p>Plan health, and a turning point in the story. The mating attack is over. Now count. White has queen and rook. Black has two rooks and two bishops. In pieces, Black is ahead; counting White's two extra pawns, it is roughly level. Is White's attack a failure? Not yet. Look at the black bishops. One is on b7, one on e7. White's queen is on g4.</p>
+<p>Move 22, White. Pivotal.</p>
+<p>Conceptual overview. The fork. A queen can attack two undefended pieces at once.</p>
+<p>Candidates. White could give another check. White could take a pawn. Hint: is there a single square from which the queen attacks both bishops?</p>
+<p>The real move: queen to d7 (22.Qd7). The queen attacks the bishop on e7 and the bishop on b7 at the same time.</p>
+<p>Black's reply: bishop to f6 (22...Bf6). Black saves the e7 bishop; the b7 bishop must fall.</p>
+<p>Move 23, White: queen takes b7 (23.Qxb7). Black's reply: king to g7 (23...Kg7).</p>
+<p>Material check. White: queen, rook, eight pawns. Black: two rooks, one bishop, six pawns. White is ahead, by roughly the value of two pawns. And White's king is the safer one.</p>
+<p>Plan health, as the game changes character. White's mating attack has finished; it did not mate, but it netted material and left Black's king exposed. Black's plan now is to blockade and counter-attack. Black has two rooks, which are strong on open files, and a central pawn mass on c5, d5 and e5. If those pawns roll forward, White's king on g1 could face real danger, and White's extra material might count for little. So the next phase is a race between White's conversion and Black's central counter-attack.</p>
+<p>Concept detected: the transition. The attack has been turned into a material plus. From here the task is conversion: improving pieces, opening lines, and avoiding counterplay.</p>
+<p>Move 24, White.</p>
+<p>Black's counter-threats. Black's rooks want the open lines. Black's central pawns, c5, d5 and e5, are a mass that could start rolling towards White's king. White must watch the long diagonal and the f-file.</p>
+<p>Candidates for White at this moment: grab another pawn with the queen, push the f-pawn to open lines, or bring the last rook into play. Hint: a master converting an advantage asks first, which of my pieces is doing nothing? The rook on a1 has not moved all game.</p>
+<p>Candidates. Hint: White has a rook on a1 doing nothing.</p>
+<p>The real move: rook to f1 (24.Rf1). It joins the attack on the f-file, aiming at f7.</p>
+<p>Black's reply: rook to b8 (24...Rab8), attacking the queen and starting active defence.</p>
+<p>Move 25, White: queen to d7 (25.Qd7). Black's reply: rook to d8 (25...Rfd8), driving the queen again. This is Black's counter-attack in the centre: harassing the queen to gain time.</p>
+<p>Move 26, White: queen to g4, check (26.Qg4+). Black's reply: king to f8 (26...Kf8).</p>
+<p>Move 27, White. Pivotal.</p>
+<p>Conceptual overview. The breakthrough. Open the position near the enemy king, even at the cost of a pawn or more.</p>
+<p>Why now? Black's king has fled to f8, and its shelter is just the f7 pawn and the bishop. White's queen and rook are both active. If the f-file opens, White's rook on f1 lands right in front of the black king. Black's pawn on e5 is the only thing keeping the f-file closed. So the plan is organised around one capture.</p>
+<p>Candidates. Hint: which pawn capture opens the f-file?</p>
+<p>The real move: pawn takes e5 (27.fxe5). Black's reply: bishop to g7 (27...Bg7).</p>
+<p>Move 28, White: the pawn to e6 (28.e6). The pawn pushes deep into Black's camp and attacks f7. Black's reply: rook to b7 (28...Rb7), covering the seventh rank.</p>
+<p>Move 29, White: queen to g6 (29.Qg6). Black's reply: pawn to f6 (29...f6), trying to block the f-file.</p>
+<p>Move 30, White.</p>
+<p>Candidates. Hint: a sacrifice on f6.</p>
+<p>The real move: rook takes f6, check (30.Rxf6+). Black's reply: bishop takes f6 (30...Bxf6).</p>
+<p>Move 31, White: queen takes f6, check (31.Qxf6+). Black's reply: king to e8 (31...Ke8).</p>
+<p>Moves 32 and 33. White checks: queen to h8, check (32.Qh8+), king to e7 (32...Ke7), queen to g7, check (33.Qg7+), and king takes e6 (33...Kxe6).</p>
+<p>Move 34, White. Candidates. Hint: the rook on b7 is now loose.</p>
+<p>The real move: queen takes b7 (34.Qxb7). Black's reply: rook to d6 (34...Rd6).</p>
+<p>Move 35: queen takes a6 (35.Qxa6). Black's reply: pawn to d4 (35...d4). Black's last counter-chance: a passed pawn in the centre.</p>
+<p>Opposition response: this is Black's last central counter-attack. Black hopes to create a passed pawn that will distract White's queen, and perhaps reach d2 or d1 with support from the rook. Plan health for Black: poor. White's queen is behind the pawn, and White can simply exchange it off, which is exactly what happens.</p>
+<p>Move 36: pawn takes d4 (36.exd4). Pawn takes d4 (36...cxd4).</p>
+<p>Move 37: White plays the pawn to h4 (37.h4), starting a passed pawn of its own. Black pushes the pawn to d3 (37...d3).</p>
+<p>Move 38: queen takes d3 (38.Qxd3).</p>
+<p>Teaching pointers from the stretch:</p>
+<ul><li>The double bishop sacrifice needs three things: bishops aimed at h7 and g7, a queen ready to check on h5, and a rook that can lift.</li><li>Even when the attack gives back material, a well-placed queen can often find a fork.</li><li>After the attack, convert calmly. Lasker used the f-file and a pawn breakthrough rather than chasing mate.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends at the final move of the game. White has a queen and six pawns against a rook and a single pawn, and the last black passed pawn has just been eliminated. See the closing section for the formal result.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Black resigned after White's 38th move. Lasker won, 1-0.</p>
+<p>Afterword. The pattern of sacrificing both bishops in front of the castled king is often called Lasker's combination. Other masters later used it too, most famously Tarrasch against Nimzowitsch at St Petersburg in 1914, but this game is the classic example.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Lasker versus Bauer, five best moves, in order.</p>
+<p>Quick board picture. Both sides castled short. White's bishops on d3 and e5 point at h7 and g7. White's knight is on g3, queen on e2. Black's only kingside defender is the knight on f6. Black's queen and bishop are lined up on the long diagonal towards White's king.</p>
+<h3 id="best-move-1-at-move-14">Best move 1, at move 14.</h3>
+<p>Overview: remove the guard.<br>
+Candidates: pawn to f5, a rook lift, or a knight offer. Hint: the knight has one square that attacks f6.<br>
+The real move: knight to h5 (14.Nh5). Black takes it (14...Nxh5).</p>
+<h3 id="best-move-2-at-move-15">Best move 2, at move 15.</h3>
+<p>Overview: the double bishop sacrifice begins.<br>
+Candidates: recapture on h5, or something with check. Hint: give Black no time.<br>
+The real move: bishop takes h7, check (15.Bxh7+). King takes (15...Kxh7), queen takes h5, check (16.Qxh5+), king to g8 (16...Kg8).</p>
+<h3 id="best-move-3-at-move-17">Best move 3, at move 17.</h3>
+<p>Overview: strip the last pawn.<br>
+The real move: bishop takes g7 (17.Bxg7). King takes (17...Kxg7). Then queen to g4, check (18.Qg4+), king to h7 (18...Kh7).</p>
+<h3 id="best-move-4-at-move-19">Best move 4, at move 19.</h3>
+<p>Overview: the rook lift.<br>
+Candidates: Hint: rook to h3 would be mate.<br>
+The real move: rook to f3 (19.Rf3). Black finds the defence, pawn to e5 (19...e5), so the queen can block. Rook to h3, check (20.Rh3+), queen to h6 (20...Qh6), rook takes h6, check (21.Rxh6+), king takes (21...Kxh6).</p>
+<h3 id="best-move-5-at-move-22">Best move 5, at move 22.</h3>
+<p>Overview: the fork.<br>
+Candidates: Hint: one square attacks both bishops.<br>
+The real move: queen to d7 (22.Qd7). Black saves one bishop (22...Bf6), and White takes the other (23.Qxb7).</p>
+<p>Linking line: White converts the extra material, opening the f-file and breaking through with the pawn to e6 and a rook sacrifice on f6, until the game ends on move 38.</p>
+<p>Result, kept for the end: Lasker won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="01-opera-game-morphy-1858.html">Previous study</a></li><li><a href="03-rotlewi-rubinstein-1907.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

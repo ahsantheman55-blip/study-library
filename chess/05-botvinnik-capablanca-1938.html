@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 5: Botvinnik's Central Breakthrough, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="04-saemisch-nimzowitsch-1923.html">Previous study</a></li><li><a href="06-byrne-fischer-1956.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 5: Botvinnik's Central Breakthrough</h1>
+<p>Mikhail Botvinnik versus Jose Raul Capablanca, AVRO tournament, the Netherlands, 1938<br>
+Theme: knight manoeuvres on opposite wings, central pawn breakthrough, the passed pawn, and the deflection sacrifice<br>
+Stretch covered: moves 14 to 41 (28 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Botvinnik collection (Botvinnik.pgn), cross-checked against the Wikipedia article "Botvinnik versus Capablanca, AVRO 1938", replayed move by move with python-chess. Botvinnik's and Graham Burgess's assessments are paraphrased, not quoted.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. November 1938. The Dutch radio company AVRO has gathered eight of the strongest players in the world for a double round-robin tournament, played in several Dutch cities. Everyone understands the subtext: the winner would have the best claim to challenge the world champion, Alexander Alekhine, who was also playing. The field included Keres, Fine, Botvinnik, Alekhine, Euwe, Reshevsky, Capablanca and Flohr.</p>
+<p>White is Mikhail Botvinnik, twenty-seven years old, an electrical engineer and the leading Soviet player. He was methodical, scientific in his preparation and famous for deep home analysis.</p>
+<p>Black is Jose Raul Capablanca of Cuba, world champion from 1921 to 1927, about to turn fifty. Capablanca's play was legendary for its clarity and ease. By 1938, though, he was past his peak, and it was widely reported during the tournament that he was unwell, with high blood pressure. He finished seventh of the eight players, with 6 points out of 14. Botvinnik finished third with seven and a half, behind Keres and Fine, who tied for first with eight and a half each; Keres took first place on tiebreak.</p>
+<p>Psychology on the day. Botvinnik's ambition is documented: he wanted a world title match and this tournament was his stage. Capablanca's health troubles are reported. Anything beyond that, such as Capablanca playing quickly or trusting his intuition too much in a complex position, is my inference, not documented fact.</p>
+<p>Facts checked for this study, from the Wikipedia article on the AVRO tournament and on this game. The tournament ran from 6 to 27 November 1938, and the players travelled between Dutch cities from round to round. This game was played on 22 November, in round 11, in Rotterdam. The eight players were Paul Keres, Reuben Fine, Mikhail Botvinnik, Max Euwe, Samuel Reshevsky, Alexander Alekhine, Jose Raul Capablanca and Salo Flohr. A few days earlier, in the first cycle, Botvinnik and Capablanca had drawn their game with colours reversed.</p>
+<p>On Capablanca's health, the documentation is unusually rich. He scored fifty per cent in the first half but lost three games in the second half. The Oxford Companion to Chess says he suffered a slight stroke. His wife later recalled a doctor asking her how she could have let him play. In an interview in 1939 he blamed his result on very high blood pressure and related circulatory problems. It was the only tournament of his life in which he lost more games than he won. So when I say Capablanca was not himself, that is documented, not inferred. How it affected particular decisions in this game is still my inference.</p>
+<p>The opening, at medium length. Botvinnik opened with the queen's pawn (1.d4), Capablanca the knight to f6 (1...Nf6), pawn to c4 (2.c4), pawn to e6 (2...e6), knight to c3 (3.Nc3), and the bishop to b4 (3...Bb4). That is the Nimzo-Indian Defence. White played the pawn to e3 (4.e3), Black the pawn to d5 (4...d5), and White asked the bishop a question with the pawn to a3 (5.a3). Black gave up the bishop for the knight (5...Bxc3+), and White recaptured with the b-pawn (6.bxc3).</p>
+<p>That gave White doubled c-pawns but the bishop pair and a strong pawn centre. Black struck with the pawn to c5 (6...c5). White exchanged on d5 (7.cxd5), Black recaptured with the e-pawn (7...exd5), the bishop went to d3 (8.Bd3), and Black castled (8...O-O). White's knight went to e2 (9.Ne2), heading for g3 and the kingside, and Black played the pawn to b6 (9...b6), preparing the bishop to a6 to swap off White's good bishop. White castled (10.O-O), Black played the bishop to a6 (10...Ba6), White exchanged (11.Bxa6), and Black recaptured with the knight (11...Nxa6), putting it on the edge.</p>
+<p>White developed the dark-squared bishop on b2 (12.Bb2), Black played the queen to d7 (12...Qd7), White the pawn to a4 (13.a4), aiming to discourage queenside play, and Black brought a rook to e8 (13...Rfe8).</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 13th move, rook to e8. White to play move 14.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1, castled.</li><li>Queen on d1.</li><li>Rooks on a1 and f1.</li><li>One bishop, on b2.</li><li>One knight, on e2.</li><li>Pawns on a4, c3, d4, e3, f2, g2 and h2. Seven pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8, castled.</li><li>Queen on d7.</li><li>Rooks on a8 and e8.</li><li>Knights on a6 and f6. No bishops; both were exchanged.</li><li>Pawns on a7, b6, c5, d5, f7, g7 and h7. Seven pawns.</li></ul>
+<p>Material is level: White has bishop and knight, Black has two knights.</p>
+<p>Pawn structure. White has the pawns on c3, d4 and e3 in the centre, with the pawn on a4 out on the queenside. Black has the pawns on c5 and d5, and a6 is open since the knight went there. The key structural fact: White has a central majority, with pawns ready to advance with f3 and e4. Black has a queenside majority if the c-pawn advances.</p>
+<p>King safety. Both kings are castled and safe at the moment.</p>
+<p>Pieces. White's bishop on b2 is blocked by its own pawn on c3; it looks passive. White's knight on e2 can come to g3. Black's knight on a6 is far from the action.</p>
+<p>Plans for White: play the pawn to f3, then the pawn to e4, opening the centre and attacking on the kingside where Black's minor pieces are absent.</p>
+<p>Plans for Black: fix White's queenside pawns, especially c3 and a4, and win one of them with knights, using the c4 square and the b3 square.</p>
+<p>Plan health check. Both plans are healthy. Which side's play is faster is the whole game.</p>
+<p>Conceptual overview of the structure, because it is one of the most important in chess. It comes from the Saemisch line of the Nimzo-Indian, where White accepts doubled c-pawns in exchange for the two bishops and a mobile centre. The doubled pawns on c3 and, earlier, c4, are a long-term weakness. Black's classic plan is to blockade them, fix them, and win one. White's classic plan is to use the extra central pawns, typically with the pawns to f3 and e4, to open lines before the queenside weaknesses matter. One side plays slowly and strategically; the other plays fast and dynamically. Here the bishops have already been traded, which helps Black, because White's bishop pair was one of White's main compensations. But White still has the mobile e-pawn and f-pawn, and Black's minor pieces are both knights, which need time to reach good squares.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 14, White.</p>
+<p>The real move: queen to d3 (14.Qd3). The queen supports e4 and eyes the a6 knight.</p>
+<p>Move 14, Black. Pivotal.</p>
+<p>Conceptual overview. Releasing central tension. Black can keep the pawn on c5, or push it to c4. Pushing gains space and a queenside majority, and fixes White's c3 pawn, but it also releases pressure on d4, which frees White to play in the centre.</p>
+<p>Candidates. Black could play the pawn to c4. Black could play the queen to b7. Hint: Botvinnik himself suggested after the game that the queen to b7 deserved attention, which tells you he didn't fear the real move.</p>
+<p>The real move: the pawn to c4 (14...c4).</p>
+<p>Plan health after the pawn to c4. Black's plan is now fixed in stone: the queenside majority, a target on a4 and later c3, and the b3 square for a knight. But the d4 pawn is no longer under attack, so White is free to prepare the pawn to e4 without worrying about the centre collapsing. Teaching pointer: releasing central tension often clarifies the plans for both sides, and you must be sure your side of the board will be faster.</p>
+<p>Move 15, White: queen to c2 (15.Qc2).</p>
+<p>Move 15, Black.</p>
+<p>Concept detected: knight rerouting. The black knight on a6 has no future there. It wants to reach b3, where it would attack White's rook and press on the queenside. Route: a6 to b8, to c6, to a5, to b3.</p>
+<p>The real move: knight to b8 (15...Nb8). White's reply: rook to e1 (16.Rae1), preparing e4.</p>
+<p>Black's reply: knight to c6 (16...Nc6). White brings the knight towards the kingside, knight to g3 (17.Ng3).</p>
+<p>Move 17, Black. Pivotal.</p>
+<p>Conceptual overview. Plan against counter-plan. The knight on c6 currently helps defend the centre, the e5 and d4 squares. If it goes to a5 and b3, it attacks on the queenside, but it leaves the kingside and centre.</p>
+<p>Candidates. Black could keep the knight central. Black could challenge the centre with a pawn or a rook. Hint: annotators mark the real move with a question mark.</p>
+<p>The real move: knight to a5 (17...Na5). The knight heads for b3.</p>
+<p>Move 18, White: the pawn to f3 (18.f3). White prepares e4.</p>
+<p>Black's reply: knight to b3 (18...Nb3). The knight reaches its target. White's rook has already left a1, so the knight's job is to control a1, c1 and d2 and keep White's queenside tied down.</p>
+<p>Move 19, White: the pawn to e4 (19.e4). The breakthrough begins.</p>
+<p>Black's reply: queen takes a4 (19...Qxa4). Black wins a pawn on the queenside. Capablanca's plan has worked materially.</p>
+<p>Plan health, both sides. Black: a pawn up on the queenside, a strong knight on b3, the c-pawn passed in the future. White: the centre is moving, and every black minor piece except the f6 knight is far away. White's plan is close to full speed.</p>
+<p>Let me narrate Black's knight manoeuvre as a concept, honestly, including how close it came. It was organised over four moves, from a6 to b8, c6, a5 and b3. It was enabled by the pawn to c4, which gave the knight the b3 square, protected by the c4 pawn. It was executed cleanly, and it won the a4 pawn. In a slower game it would have been strategically decisive: Black would have a queenside majority, a passed pawn soon, and a monster knight. Why did it miss? Because the four knight moves took Black's best defender, the knight that could have stood on f6 or d7, far from the kingside, and White's central break was only three moves away. It came very close to working; it lost the race by a tempo or two.</p>
+<p>Move 20, White.</p>
+<p>Candidates. Hint: one pawn push attacks the f6 knight.</p>
+<p>The real move: the pawn to e5 (20.e5). Black's reply: knight to d7 (20...Nd7).</p>
+<p>Move 21, White: queen to f2 (21.Qf2). The queen supports f4. Black's reply: the pawn to g6 (21...g6), stopping the pawn from reaching f5 easily.</p>
+<p>Move 22, White: the pawn to f4 (22.f4). Black's reply: the pawn to f5 (22...f5), blocking.</p>
+<p>Conceptual overview. The pawn storm in support of a pawn wedge. White's pawn on e5 is a wedge in Black's position; it takes away the f6 and d6 squares from Black's knights. The pawn to f4 supports it and prepares the pawn to f5, which would hit g6 and open lines towards the king. Black's candidate responses: block with the f-pawn, counter-attack on the queenside, or bring the d7 knight to f8 to defend. Hint: Black chooses the most direct block, and White has an unusual capture ready.</p>
+<p>Move 23, White. Candidates. Hint: White's e-pawn can capture a pawn that has just moved two squares past it.</p>
+<p>The real move: pawn takes f6, en passant (23.exf6). Black's reply: knight takes f6 (23...Nxf6).</p>
+<p>Move 24, White: the pawn to f5 (24.f5). The f-pawn arrives.</p>
+<p>Black's reply: rook takes e1 (24...Rxe1). White recaptures (25.Rxe1).</p>
+<p>Move 25, Black. Candidates. Hint: annotators question the real move; Black challenges the e-file at once.</p>
+<p>The real move: rook to e8 (25...Re8). White's reply: rook to e6 (26.Re6). Black exchanges (26...Rxe6), White recaptures with the pawn (27.fxe6).</p>
+<p>Concept detected: the passed pawn. White now has a passed pawn on e6, two squares from queening. No white piece protects it yet, so White's queen will have to come and support it.</p>
+<p>How was the passed pawn created? By a chain of pawn exchanges. The en passant capture on f6 removed Black's f-pawn; the push to f5 attacked g6; and when the rooks were exchanged on e6, the f-pawn recaptured and became an e-pawn on e6, passed because no black pawn on the d-file or the f-file stands in front of it; Black's d5 pawn is already behind it and can never attack it. A passed pawn on the sixth rank, two steps from queening, ties down Black's queen and king for the rest of the game.</p>
+<p>Plan health. White: the attack and the passed pawn are both alive, and White's queen and knight are close. Black: a pawn up on the queenside, with a strong knight on b3, but every black piece except the knight on f6 is far from the kingside. Black's queenside counter-attack, the passed c-pawn, is still three or four moves from being dangerous.</p>
+<p>Black's reply: king to g7 (27...Kg7). The king blockades and guards the f7 square.</p>
+<p>Move 28, White: queen to f4 (28.Qf4). Black: queen to e8 (28...Qe8), blockading.</p>
+<p>Move 29, White: queen to e5 (29.Qe5). The queen presses the pinned knight on f6.</p>
+<p>Move 29, Black. Pivotal.</p>
+<p>Conceptual overview. Defending against a passed pawn and an attack at once. Black's queen must hold e7 and e8; the f6 knight is pinned by the queen against the king.</p>
+<p>Candidates. Black could play the pawn to h6. Black could put the queen on e7. Hint: Burgess's documented suggestion was the pawn to h6, with White still keeping winning chances after the pawn to h4, the knight to a5, the bishop to c1, the queen to e7, and the bishop to g5 (29...h6 30.h4 Na5 31.Bc1 Qe7 32.Bg5). The real move, according to those same annotations, allows an instant tactical solution.</p>
+<p>The real move: queen to e7 (29...Qe7).</p>
+<p>Move 30, White. The famous moment.</p>
+<p>Conceptual overview. Deflection. The black queen on e7 blockades the passed pawn. If the queen can be lured away, the pawn runs.</p>
+<p>Candidates. White could push the h-pawn. White could manoeuvre the knight. Hint: the passive bishop on b2 has one diagonal that hits e7.</p>
+<p>The real move: bishop to a3 (30.Ba3). The bishop offers itself to the queen.</p>
+<p>Black's reply: queen takes a3 (30...Qxa3). Annotators note that Black had no choice; otherwise the pawn advances to e7.</p>
+<p>Move 31, White.</p>
+<p>Candidates. Hint: the f6 knight is the only defender. Can a check remove the g6 pawn's protection?</p>
+<p>The real move: knight to h5, check (31.Nh5+). Black's reply: pawn takes h5 (31...gxh5).</p>
+<p>Move 32, White: queen to g5, check (32.Qg5+). Black's reply: king to f8 (32...Kf8).</p>
+<p>Move 33, White: queen takes f6, check (33.Qxf6+). Black's reply: king to g8 (33...Kg8).</p>
+<p>Move 34, White: the pawn to e7 (34.e7). The pawn is one square from queening.</p>
+<p>Now Black's counter-attack. Black has a queen far away and a strong knight. Black's only chance is perpetual check.</p>
+<p>Conceptual overview of the defender's resource: perpetual check. When you cannot stop the enemy's threats, you look for a sequence of checks that can never end, which forces a draw. The attacker's task is to walk the king to a square where the checks run out. Botvinnik had calculated that his king could escape by marching up the board towards Black's own pieces, using the queen and the pawns on g4 and h-file as shields.</p>
+<p>Black's reply: queen to c1, check (34...Qc1+). King to f2 (35.Kf2). Queen to c2, check (35...Qc2+). King to g3 (36.Kg3). Queen to d3, check (36...Qd3+). King to h4 (37.Kh4). Queen to e4, check (37...Qe4+). King takes h5 (38.Kxh5). Queen to e2, check (38...Qe2+). King to h4 (39.Kh4). Queen to e4, check (39...Qe4+). The pawn to g4 (40.g4), blocking. Queen to e1, check (40...Qe1+). King to h5 (41.Kh5).</p>
+<p>Plan health. White's king has walked through the checks towards Black's side. Black is running out of checks, and the threat is queen to f8, checkmate.</p>
+<p>Teaching pointer on the king walk. It looks risky to march your king towards the enemy's side, but in queen endings and queen-led attacks, the king can often hide best close to the enemy king, where the opponent's own pawns block the checks. Here the black pawn that recaptured on h5 is captured by White's king, and the pawn to g4 blocks the last line of checks.</p>
+<p>Concepts detected:</p>
+<ul><li>Knight manoeuvre: Black's knight from a6 to b8, c6, a5 and b3. It won a pawn but left the kingside.</li><li>Central majority and breakthrough: White's f3, e4, e5, f4 and f5.</li><li>Passed pawn: born on e6.</li><li>Deflection: the bishop to a3.</li><li>King walk to escape checks.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>Count which wing your pieces are on. Material on the queenside can matter less than tempo in the centre.</li><li>A passed pawn plus an attack is a deadly combination.</li><li>Passive pieces can still be used for a decisive sacrifice.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends with White's 41st move. The closing section gives the result.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Capablanca resigned after the king to h5. The documented analysis explains why: Black has no good checks, and if, for instance, the pawn to h6, White has queen to g6, check, king to h8, and the pawn queens with check (41...h6 42.Qg6+ Kh8 43.e8=Q+ Qxe8 44.Qxe8+ Kg7 45.Qe7+), with mate to follow. Botvinnik won, 1-0.</p>
+<p>Afterword. The tournament was won by Keres and Fine. Botvinnik would become world champion in 1948.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Botvinnik versus Capablanca, five best moves, in order.</p>
+<p>Quick board picture. Both sides castled short, no black bishops. White has a central majority: pawns on c3, d4 and e3, a bishop on b2 and a knight on e2. Black has knights on a6 and f6 and a queenside to target.</p>
+<p>Linking line: White's queen goes to d3 (14.Qd3), Black pushes the pawn to c4 (14...c4), and the queen moves again to c2 (15.Qc2).</p>
+<p>Linking line: Black's knight sets off on a long trek, from a6 back to b8 and then to c6 (15...Nb8 16.Rae1 Nc6). White brings the knight to g3 (17.Ng3), and Black's knight heads for the queenside with the knight to a5 (17...Na5).</p>
+<p>Best move 1, at move 18, White.<br>
+Overview: prepare the central breakthrough while Black's knight is away.<br>
+Candidates: defend the queenside, or prepare e4. Hint: a quiet pawn move that supports e4.<br>
+The real move: the pawn to f3 (18.f3). Black's knight arrives on b3 (18...Nb3).</p>
+<p>Best move 2, at move 19, White.<br>
+Overview: the central breakthrough.<br>
+The real move: the pawn to e4 (19.e4). Black grabs a pawn (19...Qxa4), and White's pawns roll: e5, queen to f2, f4 (20.e5 Nd7 21.Qf2 g6 22.f4 f5), and an en passant capture (23.exf6 Nxf6).</p>
+<p>Best move 3, at move 24, White.<br>
+Overview: create a passed pawn.<br>
+The real move: the pawn to f5 (24.f5). After the rooks exchange (24...Rxe1 25.Rxe1 Re8 26.Re6 Rxe6 27.fxe6), White has a passed pawn on e6.</p>
+<p>Linking line: the queens manoeuvre (27...Kg7 28.Qf4 Qe8 29.Qe5 Qe7).</p>
+<p>Best move 4, at move 30, White.<br>
+Overview: deflection.<br>
+Candidates: Hint: the bishop on b2 has one diagonal that reaches e7.<br>
+The real move: bishop to a3 (30.Ba3). Queen takes it (30...Qxa3).</p>
+<p>Best move 5, at move 31, White.<br>
+Overview: break the last guard.<br>
+The real move: knight to h5, check (31.Nh5+). After pawn takes h5 (31...gxh5), queen checks and takes f6 (32.Qg5+ Kf8 33.Qxf6+ Kg8), the pawn reaches e7 (34.e7), and White's king walks out of the checks to h5 (41.Kh5).</p>
+<p>Result, kept for the end: Botvinnik won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="04-saemisch-nimzowitsch-1923.html">Previous study</a></li><li><a href="06-byrne-fischer-1956.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

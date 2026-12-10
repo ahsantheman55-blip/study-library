@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 25: The King Walks, the Pawns Fall Behind, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="24-tarrasch-reti-1922.html">Previous study</a></li><li><a href="26-grob-flohr-1933.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 25: The King Walks, the Pawns Fall Behind</h1>
+<p>Jose Raul Capablanca versus Savielly Tartakower, New York, 1924<br>
+Theme: the rook ending where activity beats material, giving up pawns to activate the king, the rook on the seventh rank, the far-advanced passed pawn, and the mating net in the ending<br>
+Stretch covered: moves 24 to 52 (29 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Capablanca collection (Capablanca.pgn), New York 1924, replayed move by move with python-chess and listed as verified in our research catalogue. Background facts come from the Wikipedia articles on the New York 1924 tournament, Savielly Tartakower and the "List of chess games". No annotations are quoted; assessments are mine from the notation, with no engine analysis. Anything about the players' minds that is not documented is marked as inference.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. New York, spring 1924. A double round-robin tournament between many of the world's leading players, among them Emanuel Lasker, the world champion Jose Raul Capablanca, Alexander Alekhine, Richard Reti, Frank Marshall and Savielly Tartakower. The Wikipedia article on the event records that Emanuel Lasker, then in his mid-fifties, won first prize, with Capablanca second. So this game was played in a tournament the world champion did not win, and every point mattered to him.</p>
+<p>The players. Capablanca you met in Studies 5 and 23. By 1924 he was world champion, having taken the title from Lasker in 1921. His endgame technique was regarded as almost flawless, and this game is one of the reasons.</p>
+<p>Savielly Tartakower was born in 1887 in Rostov-on-Don, in Russia, to parents who were Austrian citizens. His Wikipedia article says he studied law at the universities of Geneva and Vienna and later became a professional player. He was a leading figure of the hypermodern school, alongside Nimzowitsch and Reti, and was not afraid of irregular openings, such as the Dutch Defence he chose here. He was also famous for his witty sayings, and for his book The Hypermodern Chess Game, published in 1924. The article adds that the opening 1.b4 got its nickname, the Orangutan, after Tartakower admired a great ape at the zoo during this very New York tournament.</p>
+<p>Why the game is famous. The catalogue entry, following the Wikipedia "List of chess games", calls it one of the most famous and instructive endgames ever played. In it, Capablanca gives away pawns, one after another, to activate his king and rook. It is the classic example of a principle you will hear many times: in a rook ending, activity matters more than pawns.</p>
+<p>Psychology. Nothing is documented for this game. Inference: Tartakower, playing Black against the world champion, chose a sharp opening to avoid Capablanca's preferred quiet positions; and Capablanca, with his famous sense of simplicity, steered the game into an ending where his technique would count.</p>
+<p>Here is the opening, at medium length.</p>
+<p>Capablanca opened with the pawn to d4 (1.d4), and Tartakower replied with the pawn to e6 (1...e6). White's knight came to f3 (2.Nf3), and Black played the pawn to f5 (2...f5): a Dutch Defence. White played the pawn to c4 (3.c4), Black's knight came to f6 (3...Nf6), and White pinned it with the bishop to g5 (4.Bg5). Black's bishop came to e7 (4...Be7), White's knight to c3 (5.Nc3), and Black castled (5...O-O). White played the pawn to e3 (6.e3), and Black the pawn to b6 (6...b6). White's bishop went to d3 (7.Bd3), and Black's bishop to b7 (7...Bb7), on the long diagonal. White castled (8.O-O), Black's queen went to e8 (8...Qe8), a typical Dutch manoeuvre heading for h5, and White's queen came to e2 (9.Qe2).</p>
+<p>Black's knight jumped to e4 (9...Ne4). White exchanged bishops (10.Bxe7), Black's knight took the knight on c3 (10...Nxc3), and White recaptured with the b-pawn (11.bxc3), accepting doubled c-pawns. Black's queen recaptured on e7 (11...Qxe7). White played the pawn to a4 (12.a4), and Black took the knight on f3 with the bishop (12...Bxf3). White recaptured with the queen (13.Qxf3), and Black's knight came to c6 (13...Nc6).</p>
+<p>Pause on that recapture. Capablanca accepted doubled c-pawns, on c3 and c4, in return for the open b-file and a solid centre. Doubled pawns are a long-term weakness; the open file is an immediate asset. This trade-off runs through the whole game: Black spends many moves aiming at the c-pawns, and White spends them preparing to open the kingside.</p>
+<p>White's rook went to b1 (14.Rfb1), Black's rook to e8 (14...Rae8), White's queen to h3 (15.Qh3), and Black's rook to f6 (15...Rf6). White played the pawn to f4 (16.f4), and Black's knight went to a5 (16...Na5), eyeing c4. White's queen returned to f3 (17.Qf3), Black played the pawn to d6 (17...d6), White's rook went to e1 (18.Re1), and Black's queen to d7 (18...Qd7). White struck with the pawn to e4 (19.e4), and Black exchanged (19...fxe4). White's queen recaptured (20.Qxe4), and Black played the pawn to g6 (20...g6). White played the pawn to g3 (21.g3), and Black's king went to f8 (21...Kf8). White's king went to g2 (22.Kg2), Black's rook to f7 (22...Rf7), White pushed the h-pawn to h4 (23.h4), and Black struck with the pawn to d5 (23...d5).</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 23rd move, the pawn to d5. White to play move 24.</p>
+<p>White's pieces:</p>
+<ul><li>King on g2.</li><li>Queen on e4.</li><li>Rooks on a1 and e1.</li><li>One bishop, on d3, a light-squared bishop.</li><li>Pawns on a4, c3, c4, d4, f4, g3 and h4. Seven pawns, including doubled pawns on c3 and c4.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on f8.</li><li>Queen on d7.</li><li>Rooks on e8 and f7.</li><li>One knight, on a5.</li><li>Pawns on a7, b6, c7, d5, e6, g6 and h7. Seven pawns.</li></ul>
+<p>Material is level.</p>
+<p>Pawn structure. Black's pawn on d5 attacks White's queen on e4 and the c4 pawn. White's doubled c-pawns look weak, especially c3, which is backward. Black's knight on a5 eyes c4 and b3. On the kingside, Black's pawn on g6 and White's pawns on f4, g3 and h4 face each other. White's h-pawn is advanced.</p>
+<p>Key squares. Black's pawn moves, the pawn to g6 and the pawn to e6, have left the light squares f5, h6 and e6 weak. White's light-squared bishop and queen are aimed at them. Black's king on f8 sits on the f-file, which is half-open.</p>
+<p>Plans for White: open lines on the kingside, use the h-pawn as a battering ram, and activate the rook. White does not mind exchanges if they lead to an active ending.</p>
+<p>Plans for Black: win White's weak c-pawns with the knight and rooks, and use the centre.</p>
+<p>Opposition counter-attacks, checked in advance. On the flank: Black's knight on a5 and a rook on the c-file could win the c3 pawn in a few moves. In the centre: Black's pawn on d5 attacks the queen and the c4 pawn, and if the c4 pawn is exchanged, Black gets a protected-looking pawn on d5 and the e-file opens. White must decide which of these to allow.</p>
+<p>Plan health check. White has a dynamic kingside plan; Black has a static target on the queenside. The question is which matters more once queens come off.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 24, White. Pivotal.</p>
+<p>Conceptual overview. Exchanging into an ending on your terms. Black's pawn on d5 attacks the queen. White can retreat the queen, or exchange in the centre and trade queens and rooks.</p>
+<p>Candidates. White could retreat the queen to e2 or f3. White could take on d5. Hint: if White takes on d5, Black recaptures with the e-pawn, and the e-file opens. With White's rook and queen on the e-file, what can White exchange there?</p>
+<p>The real move: pawn takes d5 (24.cxd5). Black's reply: pawn takes d5 (24...exd5).</p>
+<p>Move 25, White: queen takes e8, check (25.Qxe8+). The e-file is open, and White's queen and rook both bear on Black's rook on e8, which is defended by Black's queen on d7. White begins a sequence that removes both queens and one pair of rooks.</p>
+<p>Black's reply: queen takes e8 (25...Qxe8).</p>
+<p>Candidates for Black at move 25 were few. The rook on e8 was attacked twice, by White's queen and rook, and defended twice, by Black's queen and the king on f8. Black could recapture with the king or the queen. Recapturing with the queen keeps the king on f8, near the kingside; but either way White's rook joins in, and the queens come off.</p>
+<p>Move 26, White: rook takes e8, check (26.Rxe8+). Black's reply: king takes e8 (26...Kxe8).</p>
+<p>Material. White: rook, light-squared bishop and six pawns, on a4, c3, d4, f4, g3 and h4. Black: rook, knight and six pawns, on a7, b6, c7, d5, g6 and h7. Level.</p>
+<p>Teaching pointer: the bishop against the knight. With pawns on both wings, a bishop is usually happier than a knight, because it can switch sides in one move. Here, though, Black's pawn on d5 is on a light square, so White's light-squared bishop has a target, and Black's knight on a5 needs three moves to reach the kingside. Inference: Capablanca judged that the bishop and his more active rook outweighed the doubled c-pawn.</p>
+<p>Concept detected: the rook ending with minor pieces. Queens and two pairs of rooks are gone. Each side has one rook and one minor piece. White's bishop is light-squared, and Black's pawns on d5 and the kingside light squares are its targets. Black's knight on a5 is far from the kingside. White's weak c3 pawn is the main black target.</p>
+<p>Plan health. White: an active king on g2, a rook on a1 that can switch to the h-file, an h-pawn ready to open lines. Black: a king on e8, far from the kingside; a knight on a5, far from everything except c4; a rook on f7. White's pieces are better coordinated for the kingside; Black's for the queenside.</p>
+<p>Move 27, White: the pawn to h5 (27.h5). The h-pawn attacks g6, preparing to open the h-file.</p>
+<p>Black's reply: rook to f6 (27...Rf6). The rook defends along the sixth rank.</p>
+<p>Move 28, White: pawn takes g6 (28.hxg6). Black's reply: pawn takes g6 (28...hxg6).</p>
+<p>Move 29, White: rook to h1 (29.Rh1). The rook takes the open h-file.</p>
+<p>Black's reply: king to f8 (29...Kf8). The king returns to protect the back rank and the seventh.</p>
+<p>Move 30, White. Pivotal.</p>
+<p>Conceptual overview. The rook on the seventh rank. In rook endings, a rook on the seventh rank attacks pawns from the side and confines the enemy king to the back rank. Is the seventh available?</p>
+<p>Candidates. White could defend c3 with the rook. White could play the rook to h7 or h8, check. Hint: the rook to h7 attacks c7 and a7 along the seventh rank, and it cuts Black's king off.</p>
+<p>The real move: rook to h7 (30.Rh7). The rook attacks the c7 pawn.</p>
+<p>Black's reply: rook to c6 (30...Rc6). The rook defends c7 and attacks the c3 pawn.</p>
+<p>Opposition response check. Black's counter-attack has begun on the flank: the rook hits c3, and the knight can come to c4 to add pressure or jump to e3. In the centre, Black's d5 pawn is safe for now, and White's d4 pawn is protected by the c3 pawn, which is about to vanish. So White's choice at move 31 is the heart of the game: defend, or race.</p>
+<p>Move 31, White. Pivotal.</p>
+<p>Conceptual overview. Pawns or activity? Black's rook attacks c3. White can defend it, passively, or ignore it and push forward with the kingside pawns.</p>
+<p>Candidates. White could play the rook back to h3, defending c3 along the third rank. White could play the pawn to g4. Hint: what does White gain if the g-pawn advances to g5 and later g6? Think about Black's king on f8 and White's rook on h7.</p>
+<p>The real move: the pawn to g4 (31.g4). White lets the c3 pawn go.</p>
+<p>Black's reply: knight to c4 (31...Nc4). The knight centralises at last, heading for e3.</p>
+<p>Plan health. White's plan is accelerating: the g-pawn and rook on h7 build towards a passed pawn and a king attack. Black's plan is still about material: the c3 pawn will fall. Black's king on f8, however, has only the squares e8, g8 and the e7 and f7 points, and White's rook on h7 already watches the seventh. The plans are now racing in different currencies: Black counts pawns, White counts moves and squares.</p>
+<p>Move 32, White: the pawn to g5 (32.g5). White's pawn on g5 takes the f6 and h6 squares away from Black's pieces, so Black's rook can no longer return to f6 to defend along the sixth rank. It also fixes Black's pawn on g6, a target for White's bishop.</p>
+<p>Black's reply: knight to e3, check (32...Ne3+).</p>
+<p>Move 33, White: king to f3 (33.Kf3). Black's reply: knight to f5 (33...Nf5). The knight settles on f5. From there it covers g7, h6, e7 and d6, attacks the d4 pawn, and blocks the bishop's diagonal towards g6. It is an excellent defensive post.</p>
+<p>Move 34, White. Pivotal.</p>
+<p>Conceptual overview. Giving up the bishop to break the blockade. Black's knight on f5 blocks White's kingside advance and protects g7 and h6. White's bishop can take it.</p>
+<p>Candidates. White could manoeuvre the king. White could take on f5. Hint: if the bishop takes on f5, Black recaptures with the g-pawn, and the g6 square becomes free for White's g-pawn, which then becomes a passed pawn.</p>
+<p>The real move: bishop takes f5 (34.Bxf5). Black's reply: pawn takes f5 (34...gxf5).</p>
+<p>Material. White: rook and five pawns, on a4, c3, d4, f4 and g5. Black: rook and five pawns, on a7, b6, c7, d5 and f5. A pure rook ending, level in material.</p>
+<p>Concept detected: the passed pawn created by exchange. White's g-pawn on g5 is now passed: Black has no pawns on the f-, g- or h-files in front of it, since the f5 pawn is level with it. It is supported by White's king and rook.</p>
+<p>Move 35, White: king to g3 (35.Kg3). The king heads for h4 and the kingside, abandoning the c3 pawn.</p>
+<p>Black's reply: rook takes c3, check (35...Rxc3+).</p>
+<p>Pause, Daniel speaking. Look at the material: White is a pawn down. Look at the activity: White's rook on h7 controls the seventh rank, White's king is about to walk to h4 and g5, and White's g-pawn is passed. Black's rook has gone pawn-hunting on c3, and Black's king sits on f8 with no active role. Capablanca's choice at move 35 is the key teaching moment of the whole game.</p>
+<p>Candidates White had at move 35. White could play the king to e3 to defend c3 and d4. White could play the king to g3, heading for the kingside. Hint: White's king on e3 would be passive and Black's rook would still find targets. White's king on the kingside joins the passed pawn and the rook in an attack on Black's king. The real move was the king to g3 (35.Kg3), giving up the c-pawn.</p>
+<p>Move 36, White: king to h4 (36.Kh4). Black's reply: rook to f3 (36...Rf3). The rook attacks the f4 pawn from behind.</p>
+<p>Move 37, White: the pawn to g6 (37.g6). The g-pawn advances, supported by the rook on h7, which also guards g7.</p>
+<p>Black's reply: rook takes f4, check (37...Rxf4+).</p>
+<p>Concept detected: the second pawn sacrifice. White gives up the f4 pawn as well, so the king can walk in via g5. How was it organised? The rook on h7 holds the seventh rank; the g-pawn on g6 takes f7 and h7 from Black's king. How was it enabled? By the bishop exchange on f5, which removed Black's only piece that could guard the kingside light squares. How was it executed? By the king march, which you hear next.</p>
+<p>Material. White: rook and three pawns, on a4, d4 and g6. Black: rook and five pawns, on a7, b6, c7, d5 and f5. Black is two pawns up.</p>
+<p>Opposition response. Black's counter-play is material. Black has two extra pawns and a passed f-pawn. But Black's king is cut off on the back rank by White's rook on h7, and White's g-pawn is two steps from queening.</p>
+<p>Move 38, White: king to g5 (38.Kg5). The king walks forward, towards f6.</p>
+<p>Black's reply: rook to e4 (38...Re4). Black's rook cuts off the king along the e-file and the fourth rank.</p>
+<p>Move 39, White: king to f6 (39.Kf6). The king reaches f6, two squares from Black's king on f8. Now White threatens the pawn to g7, check. If Black's king then went to g8, the rook to h8 would be mate: the pawn on g7 covers f8 and h8, White's king covers f7 and protects the pawn, and the rook covers the h-file. Black's other escape after the check, the king to e8, would let the g-pawn run.</p>
+<p>Black's reply: king to g8 (39...Kg8).</p>
+<p>Concept detected: the mating net in the ending. White's king on f6, pawn on g6 and rook on h7 work together. Black's king on g8 is boxed in: f7 and g7 are covered by White's king, h7 by the rook, and every step to f8 or h8 invites a check. Black's rook must keep guarding the back rank, so it cannot both defend the king and protect Black's pawns. That is how White collects the pawns back.</p>
+<p>Move 40, White: rook to g7, check (40.Rg7+). Black's reply: king to h8 (40...Kh8).</p>
+<p>Move 41, White: rook takes c7 (41.Rxc7). White wins a pawn and threatens the rook to c8, which would be mate: White's king covers g7, and the pawn on g6 covers h7.</p>
+<p>Black's reply: rook to e8 (41...Re8). Black defends the back rank. Black's rook is now completely passive.</p>
+<p>Move 42, White: king takes f5 (42.Kxf5). White wins another pawn. Black's reply: rook to e4 (42...Re4).</p>
+<p>Plan health check at move 42. White: the g-pawn on g6, a dominant rook on the seventh, a king on f5 next to it. Black: three pawns, on a7, b6 and d5, which are slow and far from the queening squares, and a rook trying to cut off White's king. White's remaining job is to promote the g-pawn or win Black's queenside pawns without letting Black's rook give endless checks.</p>
+<p>Material. White: rook and three pawns, on a4, d4 and g6. Black: rook and three pawns, on a7, b6 and d5. Level again, but White's pieces are far more active and White's g-pawn is far advanced.</p>
+<p>Move 43, White: king to f6 (43.Kf6). Black's reply: rook to f4, check (43...Rf4+).</p>
+<p>Move 44, White: king to e5 (44.Ke5). The king heads for the d5 pawn. Black's reply: rook to g4 (44...Rg4). The rook gets behind the g-pawn.</p>
+<p>Move 45, White: the pawn to g7, check (45.g7+). Black's reply: king to g8 (45...Kg8).</p>
+<p>Move 46, White: rook takes a7 (46.Rxa7). White wins the a-pawn. Black's reply: rook to g1 (46...Rg1).</p>
+<p>Move 47, White: king takes d5 (47.Kxd5). Black's reply: rook to c1 (47...Rc1).</p>
+<p>Concept detected: the king shelters from checks. Black's last hope is perpetual check or a passed b-pawn. White's king walks towards the queenside, and White's rook later comes to c7 to block checks on the c-file. Meanwhile White's own d-pawn becomes a second passed pawn. Two passed pawns, on d and g, far apart, are too much for one rook. Teaching pointer: when you are winning a rook ending, use your king to escape checks by walking towards your passed pawns and your rook.</p>
+<p>Move 48, White: king to d6 (48.Kd6). Black's reply: rook to c2 (48...Rc2).</p>
+<p>Move 49, White: the pawn to d5 (49.d5). Black's reply: rook to c1 (49...Rc1).</p>
+<p>Move 50, White: rook to c7 (50.Rc7). White's rook takes the c-file, shielding the king and preparing the king walk. Black's reply: rook to a1 (50...Ra1).</p>
+<p>Move 51, White: king to c6 (51.Kc6). Black's reply: rook takes a4 (51...Rxa4).</p>
+<p>Inference about the end, flagged as inference since the record gives no reason: after the d-pawn advances again, White threatens to queen the d-pawn, while Black's rook must also watch the pawn on g7. One rook cannot stop two passed pawns this far advanced, and Black's single b-pawn is too slow to matter.</p>
+<p>Move 52, White: the pawn to d6 (52.d6).</p>
+<p>Concepts detected over the stretch:</p>
+<ul><li>Exchanging into an ending where your pieces are more active.</li><li>The rook on the seventh rank.</li><li>Giving up pawns for activity.</li><li>Breaking a blockade by exchanging the blockader.</li><li>The passed pawn supported by the king and rook.</li><li>The mating net in a rook ending.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>In rook endings, activity matters more than material.</li><li>A rook on the seventh rank and an advanced passed pawn can paralyse the enemy king.</li><li>Use the king as an attacking piece in the ending.</li><li>Count active pieces, not just pawns.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after White's 52nd move, the pawn to d6. White's king is on c6, the rook on c7, the pawns on d6 and g7. Black's king is on g8, the rook on a4, and Black has one pawn left, on b6.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>The record ends after White's 52nd move with a win for Capablanca, 1-0: Tartakower resigned.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Capablanca versus Tartakower, New York 1924, five best moves, in order.</p>
+<p>Quick board picture. Dutch Defence. White has doubled pawns on c3 and c4; Black has just struck with the pawn to d5. Queens and rooks are still on.</p>
+<p>Best move 1, at move 24, White.<br>
+Overview: exchange into the right ending.<br>
+The real move: pawn takes d5 (24.cxd5). The trades follow (24...exd5 25.Qxe8+ Qxe8 26.Rxe8+ Kxe8 27.h5 Rf6 28.hxg6 hxg6 29.Rh1 Kf8).</p>
+<p>Best move 2, at move 30, White.<br>
+Overview: the rook on the seventh.<br>
+The real move: rook to h7 (30.Rh7). Black counter-attacks (30...Rc6).</p>
+<p>Best move 3, at move 31, White.<br>
+Overview: activity over pawns.<br>
+The real move: the pawn to g4 (31.g4). The pawns advance (31...Nc4 32.g5 Ne3+ 33.Kf3 Nf5).</p>
+<p>Best move 4, at move 34, White.<br>
+Overview: remove the blockader.<br>
+The real move: bishop takes f5 (34.Bxf5). White's king walks in (34...gxf5 35.Kg3 Rxc3+ 36.Kh4 Rf3).</p>
+<p>Best move 5, at move 37, White.<br>
+Overview: push the passed pawn.<br>
+The real move: the pawn to g6 (37.g6). White's king and rook take over (37...Rxf4+ 38.Kg5 Re4 39.Kf6 Kg8 40.Rg7+ Kh8 41.Rxc7 Re8 42.Kxf5 Re4 43.Kf6 Rf4+ 44.Ke5 Rg4 45.g7+ Kg8 46.Rxa7 Rg1 47.Kxd5 Rc1 48.Kd6 Rc2 49.d5 Rc1 50.Rc7 Ra1 51.Kc6 Rxa4 52.d6).</p>
+<p>Result, kept for the end: Capablanca won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="24-tarrasch-reti-1922.html">Previous study</a></li><li><a href="26-grob-flohr-1933.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

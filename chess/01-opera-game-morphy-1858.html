@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 1: The Opera Game, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="02-lasker-bauer-1889.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 1: The Opera Game</h1>
+<p>Paul Morphy versus the Duke of Brunswick and Count Isouard, Paris, 1858<br>
+Theme: rapid development, the pin, the open file, and the sacrifice that keeps the initiative<br>
+Stretch covered: moves 6 to 17 (12 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the game score as given in the Wikipedia article "Opera Game", replayed and checked move by move with the python-chess library. Annotators quoted: Wilhelm Steinitz and Emanuel Lasker, both long out of copyright. Later commentary is paraphrased.</p>
+<p>How to use this file: the full study comes first, then the fun mode version. Moves are spoken first, with standard notation in brackets. When I offer candidate moves, pause and choose before you read on; the real move always comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Hello, it's Daniel. We begin in Paris in the autumn of 1858, in a private box at the Salle Ventadour, the home of the Italian opera. On stage the company is performing Bellini's Norma. In the box, with his back to the singers, sits Paul Morphy, a 21-year-old from New Orleans who had crossed the Atlantic that summer and was beating every master Europe could put in front of him.</p>
+<p>His hosts are two noblemen. Karl the Second, the deposed Duke of Brunswick, kept a box at the opera and, according to a contemporary account by Morphy's secretary Frederick Edge, played chess there through whole performances. With him is the French aristocrat Count Isouard de Vauvenargues. They play Black together, as a consultation team, talking over each move. Morphy plays White alone.</p>
+<p>A little more about Morphy, because his background explains the style of this game. He learned the game as a boy in New Orleans, watching his father and uncle play, and by his early teens he was beating the strongest players in the city. In 1857 he won the First American Chess Congress in New York. In 1858 he came to Europe looking for the best opposition. In Paris he played at the Cafe de la Regence, the famous chess cafe, and gave blindfold displays against several opponents at once. That winter he went on to defeat Adolf Anderssen, the leading German master, in a match. His trademark was simple and, at the time, revolutionary: develop every piece quickly, open lines when you are ahead in development, and only then attack. Players of his era often launched attacks with half their pieces at home. Morphy's games show why that fails.</p>
+<p>Psychology on the day. Edge's account, which the Wikipedia article quotes, says Morphy loved music and would much rather have been watching Norma. He sat facing away from the stage, and his opponents argued with each other over their moves. So we have a player who, it is fair to infer, wanted the game over quickly, against two amateurs who were enjoying themselves and were in no hurry. Please treat Morphy's wish for a quick finish as my inference from Edge's description, not as something Morphy said himself.</p>
+<p>The stakes were nothing more than pride and entertainment. This was a casual game. Yet it has become perhaps the most taught game in the history of chess, because it shows, in a few minutes of play, what happens when one side develops and the other does not.</p>
+<p>The opening, quickly. White opened with the king's pawn to e4 (1.e4), and Black answered symmetrically with the king's pawn to e5 (1...e5). White developed the king's knight to f3 (2.Nf3), and Black chose the pawn to d6 (2...d6). That is Philidor's Defence, named after the eighteenth-century master who, a nice coincidence for tonight, was also a composer of operas. It is solid but a little passive.</p>
+<p>White struck in the centre with the pawn to d4 (3.d4). Black pinned the knight with the bishop to g4 (3...Bg4). Fischer, many years later, called this a weak move, and today players prefer to take on d4 or develop the knight to f6. White took on e5 with the pawn (4.dxe5), and Black gave up the bishop for the knight, bishop takes f3 (4...Bxf3), because taking back on e5 straight away would have allowed White to trade queens and win a pawn. White recaptured with the queen, queen takes f3 (5.Qxf3), and Black finally regained the pawn, d-pawn takes e5 (5...dxe5).</p>
+<p>Notice what Black has done in five moves. It has moved its bishop twice and then traded it away. It has moved the d-pawn twice. Its only developed piece is gone. White, meanwhile, has a queen in play on f3 and a clear road for the light-squared bishop.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>Here is the whole board after Black's fifth move, the pawn recapturing on e5. It is White to play move 6. I'll go side by side.</p>
+<p>White's pieces:</p>
+<ul><li>King on e1, not yet castled.</li><li>Queen on f3.</li><li>Rooks on a1 and h1.</li><li>Bishops on c1 and f1, both still at home.</li><li>One knight, on b1. The other knight was exchanged on f3.</li><li>Pawns on a2, b2, c2, e4, f2, g2 and h2. That is seven pawns; the d-pawn is gone.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on e8, not yet castled.</li><li>Queen on d8.</li><li>Rooks on a8 and h8.</li><li>One bishop, the dark-squared one on f8. The light-squared bishop was traded on f3.</li><li>Knights on b8 and g8, both at home.</li><li>Pawns on a7, b7, c7, e5, f7, g7 and h7. Also seven pawns; the d-pawn is gone.</li></ul>
+<p>So the material is level. Each side has a queen, two rooks, two minor pieces and seven pawns. The only difference is the type of minor piece: White has two bishops and one knight; Black has one bishop and two knights.</p>
+<p>Now the explanation.</p>
+<p>Pawn structure. The d-file is completely open, with no pawns on it at all. Each side has a pawn on its fourth or fifth rank in the centre: White's on e4, Black's on e5. They block each other. Everything else is on its home square.</p>
+<p>King safety. Both kings are still in the centre. That matters a great deal with an open d-file running right past them. Whoever controls that file first will be looking straight at the enemy king.</p>
+<p>Development. Count the pieces off their starting squares. White: the queen. Black: nothing at all. White is to move as well, so White is effectively two or three moves ahead in the race to get pieces out.</p>
+<p>The weak points. In the opening, the pawn on f7 is the classic weak spot, guarded only by the king. Black's pawn on b7 is the second weak spot here, because Black's light-squared bishop has gone and nothing defends b7 except the bishop that used to sit on c8.</p>
+<p>Plans for White: develop with tempo, which means bringing out pieces with threats so Black has no time to catch up; aim at f7 and b7; open lines towards the black king.</p>
+<p>Plans for Black: get the pieces out, castle if possible, and above all cover f7.</p>
+<p>Plan health check. White's plan is in excellent shape. Black's plan is in danger already. Black needs about three quiet moves in a row, and White intends to give it none.</p>
+<p>Let me make the plan health more concrete, because this is the measuring stick for the whole study. Imagine a tally of useful tempi. White's queen is out and every one of White's next moves can bring a new piece into play: the bishop from f1, the knight from b1, the bishop from c1, then castling. Black's next useful moves are the knight to f6, the bishop from f8, the queen's knight and castling. Four moves each. But White moves first, and if even one of White's developing moves comes with a threat, Black has to spend a move answering it. Two such threats and Black falls two full moves behind with the kings still in the centre. That is exactly the race we are about to watch.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 6, White.</p>
+<p>Conceptual overview. Development with a purpose. A developing move is twice as good when it also creates a threat, because the opponent must answer the threat instead of developing.</p>
+<p>Candidates. White could develop the queen's knight to c3, which is natural. White could bring the dark-squared bishop out to g5. Or White could develop the light-squared bishop to the diagonal that points at f7. Hint: which black pawn is defended only by the king?</p>
+<p>The real move: bishop to c4 (6.Bc4). The bishop and queen now both aim at f7. White threatens queen takes f7, checkmate.</p>
+<p>Black's reply. Black must stop the mate. The documented annotations suggest the queen to f6 or the queen to d7 would cover f7 directly. Black chose knight to f6 (6...Nf6), which blocks the queen's line to f7 and develops at the same time. Steinitz said that if the bishop move on move 3 was not good, "this is worse." Why? Look at what the queen on f3 can do next.</p>
+<p>Teaching pointer. When a natural developing move blocks a threat, ask whether the attacker has a second line of attack ready. Here White does.</p>
+<p>Opposition response, from Black's side. What were the defenders thinking? Annotators suggest Black could have guarded f7 directly with the queen, to f6 or to d7, which would have made White's next move far less effective. The defenders chose the more natural developing move instead. Inference: two amateurs consulting each other tend to choose the move that looks most normal, and the knight to f6 is the move every beginner is taught. The trap here is that "normal" development does not work when you are already behind and the opponent has a queen in play.</p>
+<p>Move 7, White.</p>
+<p>Conceptual overview. The double attack. A single queen move that hits two targets at once is often impossible to answer completely.</p>
+<p>Candidates. White could develop the knight to c3. White could pin the knight with the bishop to g5. Or the queen could move again. Hint: the queen on f3 is blocked from f7 by the knight. Is there another square where the queen looks at f7 and also at b7?</p>
+<p>The real move: queen to b3 (7.Qb3). Now the queen and the bishop on c4 together attack f7 along the diagonal, and the queen also attacks b7.</p>
+<p>Black's reply. Look at Black's options. If Black develops the knight to c6, White plays bishop takes f7, check, and after the king moves, queen to e6 is mate. That line is (7...Nc6 8.Bxf7+ Ke7 9.Qe6#). If the queen goes to d7, White takes on b7 and then on a8. So Black played the only reasonable move, queen to e7 (7...Qe7). It guards f7, but notice the cost. The queen now stands in front of the bishop on f8, so Black cannot develop that bishop or castle short any time soon.</p>
+<p>Plan health. White: thriving. Black has survived the threats but is tangling its own pieces.</p>
+<p>Move 8, White.</p>
+<p>Conceptual overview. Material against initiative. The initiative means having the threats, so that your opponent spends moves reacting. Sometimes the strongest player turns down material to keep it.</p>
+<p>Candidates. White can grab a pawn. Queen takes b7 is possible. So is bishop takes f7 check, followed by queen takes b7. Or White can simply keep developing. Hint: think about what Lasker said. He said grabbing here would have been "a butcher's method, not an artist's."</p>
+<p>For the record, the documented line: queen takes b7 allows Black to offer a queen trade with a check, queen to b4, check, and after queen takes b4, bishop takes b4, check, White has won a pawn but the attack is over (8.Qxb7 Qb4+ 9.Qxb4 Bxb4+).</p>
+<p>The real move: knight to c3 (8.Nc3). White develops, covers d5 and b5, and keeps every threat alive.</p>
+<p>Black's reply: the pawn to c6 (8...c6). Black guards the b5 and d5 squares and gives the queen a path to defend b7 from the side. It is a pawn move, though, not a developing move. Black's kingside is still frozen.</p>
+<p>Move 9, White.</p>
+<p>Conceptual overview. The pin. A pin is when a piece cannot move, or should not move, because something more valuable stands behind it. Here the black knight on f6 has the queen on e7 directly behind it on the same diagonal.</p>
+<p>Candidates. White could castle. White could play the bishop to e3. Hint: which white piece has not moved yet, and which black knight is standing in front of its own queen?</p>
+<p>The real move: bishop to g5 (9.Bg5). The knight on f6 is pinned to the queen. Every white piece except the king's rook is now active.</p>
+<p>Black's reply. Black wants to throw the c4 bishop back and gain time. It chose the pawn to b5 (9...b5). Annotators give this move a question mark, but they also note that it is hard to find anything better; one documented alternative, the knight to a6, also leaves Black in a very weak position after White exchanges on f6. So frame it this way: Black's position was already difficult, and b5 was an attempt to buy time.</p>
+<p>Plan health. Black has made a counter-threat in the centre-left, aiming to chase the bishop away. If it works, Black gains a tempo and perhaps time to castle long. White must decide: retreat, or something sharper?</p>
+<p>This is Black's first real counter-attack, so let's weigh it properly. Black is trying a classic defensive technique: gain a tempo by attacking an active enemy piece. If the bishop retreats to b3, say, then Black might follow with the knight from b8 to d7 and perhaps castle long, and the defence would be breathing. A retreat would also keep material level. So White's choice is real. Retreat, and the initiative slips. Sacrifice, and White must be sure the attack is worth more than a piece. Morphy's judgement rests on one observation: Black's pieces are still at home, so any line that opens now will open towards an unprepared king.</p>
+<p>Move 10, White. A pivotal moment.</p>
+<p>Conceptual overview. The clearance sacrifice. Sometimes you give up a piece not to win something straight away, but to open lines and keep the opponent's pieces tied up. Ask yourself: if the b5 pawn disappears, what does White's light-squared bishop see?</p>
+<p>Candidates. The bishop could retreat to d3, or to b3. The bishop could take on b5 directly. Or the knight could take on b5. Hint: White wants to recapture on b5 with a check, with the bishop, while keeping the bishop that is already on c4 alive. Which capture achieves that?</p>
+<p>The real move: knight takes b5 (10.Nxb5). A knight sacrifice.</p>
+<p>Black's reply: c-pawn takes b5 (10...cxb5). The documented alternative was to force queens off with the queen to b4, check, which would have prolonged the game, but White would still have been comfortably better.</p>
+<p>Move 11, White.</p>
+<p>Candidates. The bishop could take on b5 with check, or go to d5. Hint: one of these allows Black to unpin with a check of its own.</p>
+<p>The real move: bishop takes b5, check (11.Bxb5+). Annotators note that the bishop to d5 would have been a mistake, because Black's queen would check on b4, unpinning the knight.</p>
+<p>Black's reply: knight from b8 to d7 (11...Nbd7). It blocks the check. Now look at the d7 knight: it is pinned to the king by the bishop on b5.</p>
+<p>Concept detected: the double pin. Both black knights are now pinned. The f6 knight is pinned to the queen by the g5 bishop. The d7 knight is pinned to the king by the b5 bishop. Neither can move freely.</p>
+<p>How was the double pin organised? Look back. The bishop to g5 on move 9 created the first pin, against the queen. The knight sacrifice on b5 on move 10 cleared the a4 to e8 diagonal, so the light-squared bishop could arrive on b5 with check on move 11. And the open d-file, created on move 5 by the exchange of d-pawns, is about to supply the third ingredient, a rook. Three separate decisions, made over six moves, now line up into a single picture. That is what masters mean when they say a combination was prepared: the tactics on moves 13 to 17 were made possible by development on moves 6 to 12.</p>
+<p>Plan health for Black at this moment is grim. Both knights are pinned, the queen is tied to defending the f6 knight, the king cannot castle short because the bishop on f8 is still blocked by the queen, and castling long would walk into a mate, as we'll see. Black's only hope is to break a pin before White adds another attacker.</p>
+<p>Move 12, White.</p>
+<p>Conceptual overview. Opening a file towards the king. The d-file has been open since move 5. Whoever puts a rook on it first will be looking straight at the pinned knight on d7.</p>
+<p>Candidates. White could castle short. White could castle long. White could take the knight on f6. Hint: which castling puts a rook on the d-file in a single move?</p>
+<p>The real move: White castles queenside (12.O-O-O). The king steps to c1 and the rook arrives on d1, hitting d7.</p>
+<p>Black's reply: rook to d8 (12...Rd8). Black reinforces d7. Documented alternative: if Black castles long, bishop to a6 check and queen to b7 is mate (12...O-O-O 13.Ba6+ Kc7 14.Qb7#).</p>
+<p>Plan health. White's plan is close to completion. Black is defending d7 with rook, knight-shield and king, but every defender is itself tied down. Ask yourself: how many black pieces are guarding d7, and how many white pieces are attacking it?</p>
+<p>Move 13, White. A pivotal moment.</p>
+<p>Conceptual overview. Removing the defender. When a piece is defended exactly enough, you can sometimes break the chain by giving material to eliminate one defender.</p>
+<p>Candidates. White could double rooks on the d-file with the king's rook to d1. White could take the f6 knight. Or White could take on d7 with the rook. Hint: Steinitz called the real move "all powerful and exact."</p>
+<p>The real move: rook takes d7 (13.Rxd7). An exchange sacrifice: a rook for a knight.</p>
+<p>Black's reply: rook takes d7 (13...Rxd7). Now that rook on d7 is pinned to the king by the b5 bishop.</p>
+<p>Move 14, White.</p>
+<p>Candidates. Hint: White has one rook left, still on h1. Where does it belong?</p>
+<p>The real move: rook to d1 (14.Rd1). The pinned rook on d7 is now attacked twice. The f6 knight would like to defend it, but the f6 knight is itself pinned to the queen.</p>
+<p>Black's reply: queen to e6 (14...Qe6). Black unpins the f6 knight, so it can protect d7, and offers a queen trade on b3 to drain the attack. It is a sensible defensive idea; whether it is enough is the question.</p>
+<p>Plan health, as the stretch reaches its climax. White has given up a knight and a rook for a knight and two pawns. White is behind in material. What White has in return is every active piece on the board. Black's position is held together by pins and single defences.</p>
+<p>Let me count the forces in the area that matters, around d7 and the black king. White's attackers: the rook on d1, the bishop on b5, the queen on b3 which watches b8 and the a7 to g1 diagonal, and the bishop on g5 which holds the f6 knight in place. Black's defenders of d7: the knight on f6, which is pinned, and the queen, which has just gone to e6 to try to unpin it. On paper Black has two defenders against two attackers. In practice one of Black's defenders cannot move without losing the queen. This is the teaching point about counting: a pinned piece only counts as half a defender, sometimes none at all.</p>
+<p>Opposition response. Black's queen move to e6 is also a counter-attack in miniature. It offers a queen trade on b3, and a queen trade would end almost every attacking chance White has. If White hesitates for one move, Black will exchange queens and might even emerge with extra material. So White has to act with force at once.</p>
+<p>Move 15, White.</p>
+<p>Candidates. White could trade queens on e6. White could take on f6. Or White could take the rook on d7 with the bishop. Hint: White wants to force a recapture that pulls a defender away from the back rank.</p>
+<p>The real move: bishop takes d7, check (15.Bxd7+).</p>
+<p>Black's reply: knight takes d7 (15...Nxd7). The documented alternatives were all losing faster. For instance, if the queen takes back on d7, White has queen to b8, check, with a long but winning attack. If the king moves, mate follows quickly.</p>
+<p>Move 16, White. The last pivotal moment.</p>
+<p>Conceptual overview. The decoy and the back rank. The black king on e8 has squares around it blocked by its own pieces: the queen on e6, the bishop on f8, the knight on d7. The square d8 is the gap. If White's rook could reach d8 with check, could Black block or capture?</p>
+<p>Candidates. White could take the e6 queen. White could retreat the g5 bishop. Or White could give a queen check. Hint: the black knight on d7 is the only piece that covers d8. What if that knight had to go somewhere else?</p>
+<p>The real move: queen to b8, check (16.Qb8+). A queen sacrifice.</p>
+<p>Black's reply: knight takes b8 (16...Nxb8). It is forced; nothing else deals with the check.</p>
+<p>Move 17, White.</p>
+<p>Candidates. Hint: the d-file. Who covers d8 now?</p>
+<p>The real move: rook to d8 (17.Rd8#). Checkmate. The rook on d8 checks the king; the bishop on g5 guards the rook; the king's escape squares are blocked by its own queen, bishop and pawn.</p>
+<p>Concept detected: the final position is the famous mate with only two remaining pieces. White mates with a rook and a bishop, having given away almost everything else. Pure illustration of activity beating material.</p>
+<p>Teaching pointers from the whole stretch:</p>
+<ul><li>Develop with threats; each tempo you gain is a move your opponent cannot use.</li><li>Pins win time. A pinned piece is a piece that is not really playing.</li><li>Open files belong to whoever gets a rook there first, especially near an uncastled king.</li><li>Count active pieces, not just material.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch has played right to the end of the game, so there is nothing further to summarise. The closing section below gives the formal result.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>White, Paul Morphy, won by checkmate on move 17. Result: 1-0.</p>
+<p>Afterword. Morphy left chess not long after his European tour and never played serious competitive chess again. This game remains a textbook example of development and initiative.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>The Opera Game, five best moves. Same rules: overview, then candidates with hints, then the real move. The moves stay in the order they were played.</p>
+<p>Quick board picture. After five moves, the d-file is empty. White has the queen out on f3 and nothing else; Black has developed nothing at all, and its light-squared bishop is gone. Both kings are still in the middle.</p>
+<h3 id="best-move-1-at-move-7">Best move 1, at move 7.</h3>
+<p>Linking line: White has just put the bishop on c4 (6.Bc4), and Black covered f7 with the knight to f6 (6...Nf6).<br>
+Overview: the double attack.<br>
+Candidates: knight to c3, bishop to g5, or a queen move. Hint: find the queen square that sees f7 and b7 together.<br>
+The real move: queen to b3 (7.Qb3). Black had to block with the queen to e7 (7...Qe7), locking in its own bishop.</p>
+<p>Linking line: White develops the knight to c3 (8.Nc3), Black plays the pawn to c6 (8...c6), White pins the knight with the bishop to g5 (9.Bg5), and Black kicks at the c4 bishop with the pawn to b5 (9...b5).</p>
+<h3 id="best-move-2-at-move-10">Best move 2, at move 10.</h3>
+<p>Overview: the clearance sacrifice.<br>
+Candidates: retreat the bishop, take on b5 with the bishop, or take with the knight. Hint: keep the bishop, keep the check.<br>
+The real move: knight takes b5 (10.Nxb5). After pawn takes b5 (10...cxb5), bishop takes b5, check (11.Bxb5+) pins the knight that blocks on d7 (11...Nbd7).</p>
+<h3 id="best-move-3-at-move-12">Best move 3, at move 12.</h3>
+<p>Overview: open file, uncastled king.<br>
+Candidates: castle short, castle long, or take on f6. Hint: one move that puts a rook on the d-file.<br>
+The real move: castling queenside (12.O-O-O). Black guarded d7 with the rook to d8 (12...Rd8).</p>
+<h3 id="best-move-4-at-move-13">Best move 4, at move 13.</h3>
+<p>Overview: remove the defender.<br>
+Candidates: double rooks, take on f6, or take on d7. Hint: Steinitz called it "all powerful and exact."<br>
+The real move: rook takes d7 (13.Rxd7). After rook takes back (13...Rxd7), the other rook arrives, rook to d1 (14.Rd1). Black tries the queen to e6 (14...Qe6), and White takes the rook, bishop takes d7, check (15.Bxd7+), with the knight recapturing (15...Nxd7).</p>
+<h3 id="best-move-5-at-move-16">Best move 5, at move 16.</h3>
+<p>Overview: decoy the last defender of d8.<br>
+Candidates: take the queen on e6, move the bishop, or a queen check. Hint: the knight on d7 is the only guard of d8.<br>
+The real move: queen to b8, check (16.Qb8+). After knight takes b8 (16...Nxb8), rook to d8 is checkmate (17.Rd8#).</p>
+<p>Result, kept for the end: Morphy won, 1-0.</p>
+<p>For the full commentary, with every candidate, the players' background and the plan-health narration, go back to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="02-lasker-bauer-1889.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

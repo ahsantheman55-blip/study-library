@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 31: The Queenless Middlegame, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="30-anand-carlsen-2013-game9.html">Previous study</a></li><li><a href="32-capablanca-marshall-1918.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 31: The Queenless Middlegame</h1>
+<p>Akiba Rubinstein versus Carl Schlechter, San Sebastian, 1912<br>
+Theme: the queenless middlegame, the central king, the rook on the seventh rank, the knight outpost on e5, the kingside pawn advance, and small advantages<br>
+Stretch covered: moves 13 to 39 (27 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Rubinstein collection (Rubinstein.pgn), San Sebastian 1912, round 13, replayed move by move with python-chess and listed as verified in our research catalogue. Background facts come from the Wikipedia articles on Akiba Rubinstein and Carl Schlechter. The one quotation, from Capablanca, who died in 1942, is the short phrase the Rubinstein article records. All other assessments are mine from the notation, with no engine analysis. Anything about the players' minds that is not documented is marked as inference.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. San Sebastian, on the Basque coast of Spain, 1912. A strong international tournament, and the first stop in the greatest year of Akiba Rubinstein's career.</p>
+<p>The players. Akiba Rubinstein you met in Studies 3, 14 and 22. His Wikipedia article says he was born in Stawiski, in what is now Poland, the youngest of twelve children, and that his family intended him to become a rabbi. He learned chess late, at fourteen. Between 1907 and 1912 he became one of the strongest players in the world. The article records that in 1912 he finished first in five consecutive major tournaments: San Sebastian, Piestany, Breslau, Warsaw and Vilna, though none of them included Lasker or Capablanca. A world championship match with Lasker was arranged for 1914, but the First World War cancelled it.</p>
+<p>Carl Schlechter was born in Vienna, according to his Wikipedia article, and learned chess at thirteen from a problem composer, Samuel Gold. From 1893 he played in more than fifty international tournaments, winning or sharing first at events including Munich 1900, Ostend 1906 and Hamburg 1910. He is best known for drawing a world championship match with Emanuel Lasker in 1910. The article lists many other drawn matches in his career, against Marco, Janowski, Alapin, Teichmann and Tarrasch, which gives you a sense of his style: extremely solid and hard to beat. He died at the end of 1918, in Budapest, of pneumonia and starvation, in the hungry months after the war.</p>
+<p>Why this game. The Rubinstein article singles it out with a short remark by Capablanca, which we will keep for the end. The queens come off on move 11. There are no sacrifices and no tricks. The question is whether either side can make anything of a level, queenless position against a very solid opponent.</p>
+<p>How to listen to this study. Because there are no sacrifices, the drama is in the squares. Each time a White piece arrives somewhere, ask what it takes away from Black. By move 39 you will find Black's pieces have almost no squares left at all.</p>
+<p>Psychology. Nothing is documented about this game. Inference: Schlechter, a famously solid player, may have welcomed an early queen exchange, expecting a quiet draw. Rubinstein, in the form of his life, saw the same ending as a chance to press.</p>
+<p>Here is the opening, at medium length.</p>
+<p>Rubinstein opened with the pawn to d4 (1.d4), and Schlechter replied with the pawn to d5 (1...d5). White's knight came to f3 (2.Nf3), and Black's knight to f6 (2...Nf6). White played the pawn to c4 (3.c4), Black the pawn to e6 (3...e6), White's other knight came to c3 (4.Nc3), and Black struck with the pawn to c5 (4...c5): the Semi-Tarrasch Defence.</p>
+<p>White exchanged in the centre (5.cxd5), and Black recaptured with the knight (5...Nxd5). White played the pawn to e4 (6.e4), gaining a big centre, and Black exchanged knights (6...Nxc3). White recaptured with the b-pawn (7.bxc3). Black exchanged pawns on d4 (7...cxd4), and White recaptured with the c-pawn (8.cxd4). Now White has two central pawns, on d4 and e4.</p>
+<p>Black's bishop checked from b4 (8...Bb4+), and White blocked with the bishop to d2 (9.Bd2). Black's queen came to a5 (9...Qa5), pinning the bishop. White's rook went to b1 (10.Rb1), and Black exchanged bishops with check (10...Bxd2+). White's queen recaptured (11.Qxd2), and Black exchanged queens (11...Qxd2+). White's king recaptured (12.Kxd2), and Black castled (12...O-O).</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 12th move, castling. White to play move 13.</p>
+<p>White's pieces:</p>
+<ul><li>King on d2, in the centre.</li><li>Rooks on b1 and h1.</li><li>One bishop, on f1, a light-squared bishop.</li><li>One knight, on f3.</li><li>Pawns on a2, d4, e4, f2, g2 and h2. Six pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8, castled.</li><li>Rooks on a8 and f8.</li><li>One bishop, on c8, a light-squared bishop.</li><li>One knight, on b8, not yet developed.</li><li>Pawns on a7, b7, e6, f7, g7 and h7. Six pawns.</li></ul>
+<p>Material is exactly level: two rooks, a bishop, a knight and six pawns each.</p>
+<p>The pawns. White has a big centre, pawns on d4 and e4, side by side. Black has no centre pawns except e6. On the queenside, Black has two pawns, a7 and b7, against White's one, on a2: a queenside majority. In the centre and on the kingside, White has five pawns against Black's four. So each side has a majority on a different part of the board.</p>
+<p>The kings. With queens gone, the kings are safe from mating attacks and can become active pieces. White's king on d2 is already in the centre. Black's king on g8 is two or three moves further away.</p>
+<p>Development. White's rook on b1 is on the half-open b-file, looking at b7. White's bishop and other rook need moves. Black's knight on b8 and bishop on c8 are both still at home.</p>
+<p>Key squares. The c-file is fully open: whoever controls it can reach c7, Black's second rank. The square e5 is a possible outpost for White's knight. The square c6 is a possible square for Black's knight.</p>
+<p>Plans for White: develop the bishop and rook with gain of time, take the c-file, and use the king and central pawns.</p>
+<p>Plans for Black: develop the knight and bishop quickly, contest the c-file, and eventually mobilise the queenside majority.</p>
+<p>Plan health check. White's plan is healthy and fast. Black's is healthy but slow, because Black is behind in development.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 13, White. Pivotal.</p>
+<p>Conceptual overview. Development with a question. White's bishop on f1 needs a square. It can develop and also make Black respond.</p>
+<p>Candidates. White could play the bishop to d3, a natural square. White could play the bishop to c4. White could play the bishop to b5. Hint: on b5, the bishop controls c6 and d7, the two squares Black's knight wants, and it invites the pawn to a6. Is that pawn move good for Black, or does it weaken something?</p>
+<p>The real move: bishop to b5 (13.Bb5).</p>
+<p>Black's reply: the pawn to a6 (13...a6). Black asks the bishop to leave.</p>
+<p>Move 14, White: bishop to d3 (14.Bd3). The bishop retreats to its natural square, having provoked a6. Inference: on a6, the pawn is one step closer to being a target for a rook on the seventh rank, and the b6 square is a little weaker.</p>
+<p>Black's reply: rook to d8 (14...Rd8). The rook comes to the d-file, opposite White's king.</p>
+<p>Teaching pointer: provoking a pawn move. White spent two moves, bishop to b5 and back to d3, to make Black play the pawn to a6. In the middlegame that would look like a waste of time. In an ending, a pawn that has moved can never move back, and the pawn on a6 will later be the target that White's rook wins on move 31. Small structural concessions matter more when there are fewer pieces left.</p>
+<p>Move 15, White: rook to c1 (15.Rhc1). The rook from h1 takes the open c-file.</p>
+<p>Concept detected: the open file in the queenless middlegame. The c-file runs all the way to c7 and c8. Black's bishop on c8 is still at home, so for the moment the c-file leads to Black's second rank.</p>
+<p>Black's reply: the pawn to b5 (15...b5). Black gains space and prepares the bishop to b7.</p>
+<p>Move 16, White. Pivotal.</p>
+<p>Conceptual overview. The rook on the seventh rank. White's rook on c1 can go to c7, on Black's second rank. From there it attacks along the rank: f7, and anything that stands on d7 or e7.</p>
+<p>Candidates. White could play the rook to c6, attacking a6 and e6. White could play the king to e3. White could play the rook to c7. Hint: on c7, the rook ties Black's pieces down. What can Black put on d7 to block it, and what does that cost?</p>
+<p>The real move: rook to c7 (16.Rc7).</p>
+<p>Black's reply: knight to d7 (16...Nd7). The knight develops and blocks the rook's path along the seventh rank.</p>
+<p>Opposition counter-attack check. On the flank: Black's b-pawn on b5 and a-pawn on a6 can advance, and Black's rook on d8 could aim at d4. In the centre: Black's knight can come to f6 to attack e4. Black's counter-play is real, but slow.</p>
+<p>Move 17, White: king to e3 (17.Ke3). The king steps forward, defending d4 and e4, and frees d2.</p>
+<p>Concept detected: the king as a fighting piece. With queens gone, the king is safe in the centre. On e3 it guards d4, e4, f4 and d3, and supports any pawn advance.</p>
+<p>Black's reply: knight to f6 (17...Nf6). The knight attacks the e4 pawn, which is protected by the king and the bishop.</p>
+<p>Candidates Black had at move 17. Black could play the bishop to b7, developing and attacking e4 at once. Black could play the knight to b6, heading for c4. Black could play the knight to f6. Hint: the bishop to b7 develops the last piece, but leaves the knight on d7 as the only thing blocking the rook's path along the seventh rank. The knight to f6 attacks e4 and opens the d-file for Black's rook. Schlechter chose the knight.</p>
+<p>Move 18, White. Pivotal.</p>
+<p>Conceptual overview. The outpost. The square e5 cannot be attacked by any Black pawn: Black's d-pawn is gone, and Black's f-pawn is on f7, which could only attack e6 and g6 after advancing. A knight on e5 attacks f7, d7 and c6.</p>
+<p>Candidates. White could play the pawn to e5, attacking the knight. White could play the knight to e5. White could play the pawn to h3. Hint: the pawn to e5 would give Black's knight the d5 square. The knight to e5 is permanent; no pawn can chase it.</p>
+<p>The real move: knight to e5 (18.Ne5).</p>
+<p>Black's reply: bishop to d7 (18...Bd7). The bishop develops at last, blocking the seventh rank and the d-file. It is attacked by the rook on c7 and defended by the rook on d8 and the knight on f6.</p>
+<p>Plan health. White: rook on the seventh, knight on an outpost, king in the centre, bishop ready. Black: fully developed now, but the bishop on d7 is pinned to its defenders and attacked twice, by the rook and knight. Black's pieces are tied up defending each other.</p>
+<p>Move 19, White. Pivotal.</p>
+<p>Conceptual overview. Gaining space on the kingside. White's kingside pawns, on f2, g2 and h2, are a majority, four against three when you count e4. Advancing them can drive Black's knight from f6, its only good square.</p>
+<p>Candidates. White could play the pawn to f3, solidifying e4. White could play the knight takes d7. White could play the pawn to g4. Hint: the pawn to g4, followed by g5, attacks the knight on f6. If the knight leaves f6, what happens to the bishop on d7 and the pawn on f7?</p>
+<p>The real move: the pawn to g4 (19.g4).</p>
+<p>Black's reply: the pawn to h6 (19...h6). Black prepares to meet g5 with a capture.</p>
+<p>Opposition counter-attack check. In the centre: Black's knight on f6 attacks e4, and the rook on d8 eyes d4, both well protected by White's king and bishop. On the flank: Black's queenside pawns could advance with the pawn to b4, but they would only become targets further up the board. Black's best play is defensive, so White's kingside advance can proceed without hurry.</p>
+<p>Move 20, White: the pawn to f4 (20.f4). The f-pawn supports the g5 advance and the knight on e5.</p>
+<p>Black's reply: bishop to e8 (20...Be8). The bishop retreats to e8, out of the rook's attack, and defends f7.</p>
+<p>Concept detected: Black is pushed back. In four moves Black's bishop went from c8 to d7 to e8, and Black's knight is about to be attacked. The pieces have little space, because White's rook on c7 and knight on e5 control so many squares in Black's half.</p>
+<p>Move 21, White: the pawn to g5 (21.g5). The pawn attacks the knight.</p>
+<p>Black's reply: pawn takes g5 (21...hxg5).</p>
+<p>Move 22, White: pawn takes g5 (22.fxg5). The pawn again attacks the knight.</p>
+<p>Black's reply: knight to h7 (22...Nh7). The knight goes to the edge, attacking g5.</p>
+<p>Material. Level: rooks, a bishop, a knight and five pawns each. White's pawns: a2, d4, e4, g5 and h2. Black's: a6, b5, e6, f7 and g7.</p>
+<p>Move 23, White: the pawn to h4 (23.h4). The pawn defends g5.</p>
+<p>Black's reply: rook to c8 (23...Rdc8). Black challenges the rook on c7 at last.</p>
+<p>Pause, Daniel speaking. Notice what Black has been doing for ten moves: answering. The knight went to d7, then f6, then h7. The bishop went to d7, then e8. Only now does Black make a move with a threat of its own, offering to exchange the rook that has dominated the seventh rank. The rook on c7 is attacked by Black's rook on c8 and is protected by nothing, so White must decide at once.</p>
+<p>Candidates for White at move 24. White could retreat the rook along the c-file. White could take on c8. White could support the rook with the other one. Hint: if White exchanges, Black's remaining rook takes the c-file. If White supports the rook from c1, and Black exchanges, White recaptures and a White rook stays on the seventh. Which keeps the bind?</p>
+<p>Move 24, White: rook to c1 (24.Rbc1). The second rook supports the c-file.</p>
+<p>Black's reply: rook takes c7 (24...Rxc7).</p>
+<p>Move 25, White: rook takes c7 (25.Rxc7). White's remaining rook is back on the seventh rank.</p>
+<p>Black's reply: rook to d8 (25...Rd8).</p>
+<p>Plan health after the exchange. White: one rook, still on the seventh rank; the knight on e5; the king on e3; pawns on d4, e4, g5 and h4 controlling the centre and the kingside. Black: one rook, on d8, aiming at d4; the bishop on e8 defending f7; the knight on h7, passive on the rim; queenside pawns on a6 and b5 that are now targets for the rook on the seventh. White's advantage has not grown in material, but it has grown in space and activity.</p>
+<p>Move 26, White: rook to a7 (26.Ra7). The rook attacks the a6 pawn along the seventh rank.</p>
+<p>Black's reply: the pawn to f6 (26...f6). Black strikes at White's knight and pawn, trying to free the position.</p>
+<p>Inference about Black's choice: Schlechter's pieces were running out of useful moves. The pawn to f6 attacks the knight on e5 and the pawn on g5, and offers the knight on h7 a way back into play. The cost is that Black's king position opens, and the e6 pawn loses a defender.</p>
+<p>Move 27, White: pawn takes f6 (27.gxf6). Black's reply: pawn takes f6 (27...gxf6).</p>
+<p>Move 28, White: knight to g4 (28.Ng4). The knight attacks f6 and h6.</p>
+<p>Black's reply: bishop to h5 (28...Bh5). The bishop attacks the knight.</p>
+<p>Opposition counter-attack check. Black's bishop on h5 attacks the knight on g4, which is not protected. Black's rook on d8 attacks d4, which is protected by the king. Black's knight on h7 guards f6 and g5. This is Black's most active moment. White answers with a check, which gains time.</p>
+<p>Move 29, White: knight to h6, check (29.Nh6+). Black's reply: king to h8 (29...Kh8).</p>
+<p>Move 30, White: bishop to e2 (30.Be2). The bishop offers an exchange and attacks Black's bishop on h5.</p>
+<p>Black's reply: bishop to e8 (30...Be8).</p>
+<p>Concept detected: chasing the pieces with tempo. Every White move in this sequence came with a threat: the knight check on h6, the bishop attack on h5. Black's pieces had to step back each time, and White gained the moment needed to collect a pawn. Teaching pointer: in endings, moves that attack something are often worth more than moves that only improve, because they deny the opponent time.</p>
+<p>Move 31, White: rook takes a6 (31.Rxa6). White wins a pawn.</p>
+<p>Material. White: rook, bishop, knight and four pawns, on a2, d4, e4 and h4. Black: rook, bishop, knight and three pawns, on b5, e6 and f6.</p>
+<p>Black's reply: king to g7 (31...Kg7). The king attacks the knight on h6.</p>
+<p>Move 32, White: knight to g4 (32.Ng4). Black's reply: the pawn to f5 (32...f5).</p>
+<p>Move 33, White: rook to a7, check (33.Ra7+). Black's reply: king to h8 (33...Kh8).</p>
+<p>Move 34, White: knight to e5 (34.Ne5). The knight returns to its outpost.</p>
+<p>Black's reply: pawn takes e4 (34...fxe4).</p>
+<p>Candidates for White at move 35. White could recapture on e4 with the king. White could take the pawn on b5 with the bishop. Hint: Black's pawn on e4 is now isolated and blocked; it will not run away. Black's b-pawn, however, is a passed pawn on the queenside that could become dangerous. Which pawn matters more?</p>
+<p>Concept detected: choosing which pawn to take. Rubinstein leaves the e4 pawn and takes the b-pawn. Afterwards Black's only pawns are on e4 and e6, on the same file, doubled and isolated, and White has two passed pawns, on the a-file and d-file.</p>
+<p>Move 35, White: bishop takes b5 (35.Bxb5). Black's reply: knight to f6 (35...Nf6).</p>
+<p>Move 36, White: bishop takes e8 (36.Bxe8). Black's reply: rook takes e8 (36...Rxe8).</p>
+<p>Material. White: rook, knight and three pawns, on a2, d4 and h4. Black: rook, knight and two pawns, on e4 and e6.</p>
+<p>Plan health in the final phase. White: the rook on a7 on the seventh rank, the knight on e5 on its outpost, a passed a-pawn far from Black's king, a passed d-pawn and a passed h-pawn. Black: a knight on f6 defending e4, a rook on e8 defending e6, and a king in the corner. White's plan is not even to push the pawns yet: it is to bring the king up, so that Black's king is caught between White's king, rook and knight.</p>
+<p>Move 37, White: king to f4 (37.Kf4). Black's reply: king to g8 (37...Kg8).</p>
+<p>Concept detected: the king march. White's king walks from e3 to f4, g5 and g6, along the squares that Black's pawns can no longer control. Black has no pawns on the f-, g- or h-files at all, so nothing can stop the king. How was it organised? The pawn exchanges on f6 and g5 removed Black's kingside pawns. How was it enabled? By the knight on e5, which controls g6, f7 and g4, and the rook on the seventh, which keeps Black's king on the back rank. How was it executed? By three simple king moves.</p>
+<p>Move 38, White: king to g5 (38.Kg5). Black's reply: rook to f8 (38...Rf8).</p>
+<p>Move 39, White: king to g6 (39.Kg6).</p>
+<p>Look at the final picture. White's king on g6 covers f7, g7 and h7. White's rook on a7 controls the whole seventh rank. White's knight on e5 covers f7 and g6. Black's king on g8 has only h8 and the back rank. Black's knight on f6 is attacked by White's king and defended only by the rook on f8.</p>
+<p>What Black has left. Black's rook on f8 is tied to the knight on f6. Black's knight cannot move without leaving the e4 pawn undefended, and its squares are few. Black's king has only h8. Almost every Black move now loses something, which is the reward for twenty-six moves of quiet improvement.</p>
+<p>Concepts detected over the stretch:</p>
+<ul><li>The queenless middlegame.</li><li>The king in the centre.</li><li>The rook on the seventh rank.</li><li>The knight outpost.</li><li>The kingside pawn majority.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>Provoke pawn moves in the ending; they cannot be taken back.</li><li>Moves with threats gain time; use them to collect material.</li><li>In queenless positions, centralise the king.</li><li>Put a rook on the seventh rank.</li><li>A knight on an outpost can dominate.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after White's 39th move, the king to g6. White's king, rook and knight surround Black's king.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>The record ends after White's 39th move with a win for Rubinstein, 1-0: Schlechter resigned. The Rubinstein article records that Capablanca called this game "a monument of magnificent precision". Inference: White's king on g6, rook on a7 and knight on e5 left Black's king with almost no squares, and mating threats were close.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Rubinstein versus Schlechter, San Sebastian 1912, five best moves, in order.</p>
+<p>Quick board picture. Queens gone. White's king on d2, central pawns on d4 and e4. Black behind in development.</p>
+<p>Best move 1, at move 13, White.<br>
+Overview: develop with a question.<br>
+The real move: bishop to b5 (13.Bb5). The c-file is taken (13...a6 14.Bd3 Rd8 15.Rhc1 b5).</p>
+<p>Best move 2, at move 16, White.<br>
+Overview: the rook on the seventh.<br>
+The real move: rook to c7 (16.Rc7). The king centralises (16...Nd7 17.Ke3 Nf6).</p>
+<p>Best move 3, at move 18, White.<br>
+Overview: the outpost.<br>
+The real move: knight to e5 (18.Ne5). The knight dominates (18...Bd7).</p>
+<p>Best move 4, at move 19, White.<br>
+Overview: kingside space.<br>
+The real move: the pawn to g4 (19.g4). The pawns advance (19...h6 20.f4 Be8 21.g5 hxg5 22.fxg5 Nh7 23.h4 Rdc8 24.Rbc1 Rxc7 25.Rxc7 Rd8 26.Ra7 f6 27.gxf6 gxf6 28.Ng4 Bh5 29.Nh6+ Kh8 30.Be2 Be8).</p>
+<p>Best move 5, at move 31, White.<br>
+Overview: collect the pawn.<br>
+The real move: rook takes a6 (31.Rxa6). The king walks in (31...Kg7 32.Ng4 f5 33.Ra7+ Kh8 34.Ne5 fxe4 35.Bxb5 Nf6 36.Bxe8 Rxe8 37.Kf4 Kg8 38.Kg5 Rf8 39.Kg6).</p>
+<p>Result, kept for the end: Rubinstein won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="30-anand-carlsen-2013-game9.html">Previous study</a></li><li><a href="32-capablanca-marshall-1918.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

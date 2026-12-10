@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 19: Anand's Immortal, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="18-short-timman-1991.html">Previous study</a></li><li><a href="20-karpov-lautier-1995.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 19: Anand's Immortal</h1>
+<p>Levon Aronian versus Viswanathan Anand, Tata Steel tournament, Wijk aan Zee, 2013, round 4<br>
+Theme: counter-sacrifice, opening lines towards the king, clearing a path for the queen, the pin along the long diagonal, and interference<br>
+Stretch covered: moves 9 to 23 (15 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Anand collection (Anand.pgn), 75th Tata Steel, Wijk aan Zee, 15 January 2013, replayed move by move with python-chess and listed as verified in our research catalogue. The moves also match the Wikipedia article "Anand's Immortal". That article cites modern commentary from The New York Times and Chess.com; all of it is in copyright, so I paraphrase it and say where each idea comes from. Assessments beyond that are mine from the notation, with no engine analysis. Anything about the players' minds is marked as inference.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Wijk aan Zee, a small seaside village in the Netherlands, January 2013. Every January, the Tata Steel tournament, formerly known as Hoogovens and then Corus, gathers many of the world's best players. This is round 4.</p>
+<p>The players. Viswanathan Anand, from India, was the reigning world champion. He had first won the undisputed title in 2007 and defended it in matches in 2008, 2010 and 2012. He was famous for lightning-fast intuition and deep opening preparation. Anand was in his forties by now, and some commentators had begun to wonder whether he still had his old sharpness. Inference, flagged as such: a brilliant win against one of the world's strongest players would be the best answer to those doubts.</p>
+<p>Levon Aronian, from Armenia, was born in 1982 and was then one of the two or three highest-rated players in the world, known for his creative, inventive style. He was a formidable opponent with either colour.</p>
+<p>Inference about the matchup, flagged as such: Aronian was known as one of the best-prepared players in the Semi-Slav and related lines, and Anand was famous for his own opening laboratory. When two such players meet in a sharp theoretical line, the first to leave known paths with a well-prepared idea often gains a big practical edge. In this game, both players produce surprises on move 12, and the question is whose surprise is deeper.</p>
+<p>Why the game is famous. According to the Wikipedia article, Chess.com staff later ranked it as the third-best game of all time, behind Kasparov's Immortal, which you met in Study 10, and the Opera Game, which you met in Study 1. So it keeps very good company.</p>
+<p>The opening. This is the Semi-Slav Defence, Meran Variation, one of the most deeply analysed openings in modern chess.</p>
+<p>Aronian opened with the pawn to d4 (1.d4), and Anand replied with the pawn to d5 (1...d5). White played the pawn to c4 (2.c4), Black the pawn to c6 (2...c6). Knights came out: knight to f3 (3.Nf3), knight to f6 (3...Nf6), knight to c3 (4.Nc3), and Black played the pawn to e6 (4...e6). That pawn triangle on c6, d5 and e6 is the Semi-Slav.</p>
+<p>White played the pawn to e3 (5.e3), and Black developed the knight to d7 (5...Nbd7). White's bishop went to d3 (6.Bd3), and Black took the c-pawn (6...dxc4). The bishop recaptured (7.Bxc4), and Black played the pawn to b5 (7...b5), gaining time against the bishop. That is the Meran idea. The bishop retreated to d3 (8.Bd3), and Black's bishop went to d6 (8...Bd6), aiming at White's kingside, especially h2.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 8th move, bishop to d6. White to play move 9.</p>
+<p>White's pieces:</p>
+<ul><li>King on e1, not yet castled.</li><li>Queen on d1.</li><li>Rooks on a1 and h1.</li><li>Bishops on c1 and d3.</li><li>Knights on c3 and f3.</li><li>Pawns on a2, b2, d4, e3, f2, g2 and h2. Seven pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on e8, not yet castled.</li><li>Queen on d8.</li><li>Rooks on a8 and h8.</li><li>Bishops on c8 and d6.</li><li>Knights on d7 and f6.</li><li>Pawns on a7, b5, c6, e6, f7, g7 and h7. Seven pawns.</li></ul>
+<p>Material is level, with one pair of pawns exchanged.</p>
+<p>Pawn structure. White has a central pawn on d4, supported by e3. Black has pawns on c6 and e6, and a queenside pawn on b5 that gives Black space. Black would like to break with the pawn to c5 or e5 to challenge d4.</p>
+<p>Both bishops on d3 and d6 aim at the enemy king's future home.</p>
+<p>Plans for White: castle, develop, and later push the pawn to e4 for a central majority, or look for kingside play with the knights and the bishop on d3.</p>
+<p>Plans for Black: castle, develop the bishop to b7 on the long diagonal, then break with the pawn to c5 to activate the bishop and open the c-file.</p>
+<p>Plan health check. Both sides are healthy. This is a theoretical position that both players knew well.</p>
+<p>Opposition ideas to watch for. White's flank attack: the queen on c2 and bishop on d3 make a battery aimed at h7, and a knight jump to g5 would add a third attacker. Black's central counter: the pawn to c5, opening the long diagonal for a bishop on b7 towards g2 and h1, and opening the c-file for a rook. These two ideas will collide on move 12. Teaching pointer: in the Meran, Black's whole game rests on that c5 break. If White prevents it, Black can be passive; if Black achieves it, the bishop on b7 becomes a monster.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Moves 9 to 11 are standard development. Both sides castled (9.O-O O-O). White's queen went to c2 (10.Qc2), lining up with the bishop on d3 against h7, and Black developed the bishop to b7 (10...Bb7) on the long diagonal. White played the pawn to a3 (11.a3), stopping the pawn to b4, and Black's rook went to c8 (11...Rc8), preparing the c5 break.</p>
+<p>According to the Wikipedia article, which follows The New York Times, the game had stayed in known territory until this point; the new ideas begin at move 12.</p>
+<p>Move 12, White. Pivotal.</p>
+<p>Conceptual overview. The knight jump at the king. White's queen and bishop are aimed at h7. A knight on g5 would add a third attacker.</p>
+<p>Candidates. White could play the pawn to e4. White could play the pawn to b4, stopping c5. White could play the knight to g5. Hint: White is tempted by the h7 pawn.</p>
+<p>The real move: knight to g5 (12.Ng5). The knight joins the attack on h7.</p>
+<p>Black's options. The Wikipedia article, following the New York Times commentary, says Aronian was tempting Black to grab a pawn with the bishop taking h2 with check, after which White's pieces might become very active. Anand had other ideas.</p>
+<p>Move 12, Black. Pivotal.</p>
+<p>Conceptual overview. The counter-sacrifice. White's knight and queen threaten to take on h7. Should Black defend h7, or strike in the centre?</p>
+<p>Candidates. Black could defend with the knight to f6, the pawn to h6, or the pawn to g6. Black could play the pawn to c5. Hint: Black's planned break, the pawn to c5, opens the bishop on b7 and the c-file. Does it matter if h7 falls?</p>
+<p>The real move: the pawn to c5 (12...c5). Black ignores the threat on h7.</p>
+<p>Concept detected: the counter-sacrifice. How was it organised? Black's rook was already on c8, so the c-file would open with support. The bishop on b7 was already on the long diagonal, aimed at g2 and h1. The knight on f6 could jump to g4 once h7 no longer needed defending. And the bishop on d6 already aimed at h2. In other words, Black's pieces were set up for a kingside counter-attack before the sacrifice; the c5 break simply lit the fuse.</p>
+<p>Plan health. White: up a pawn after taking on h7, but the white knight on h7 is far from home and White's king is now the one under fire. Black: a pawn down but every piece points at White's king. This is a race between two attacks, and Black's is closer to the king.</p>
+<p>Move 13, White: knight takes h7 (13.Nxh7). White accepts the pawn.</p>
+<p>Move 13, Black. Pivotal.</p>
+<p>Conceptual overview. The knight leap to the king's doorstep. With the h-pawn gone, White's king is the target, and h2 is the weak point.</p>
+<p>Candidates. The knight on h7 attacks the rook on f8, and Black's king cannot take it, because the bishop on d3 guards h7. Black could move the rook, or play the knight to g4. Hint: from g4 the knight attacks h2, together with the bishop on d6.</p>
+<p>The real move: knight to g4 (13...Ng4).</p>
+<p>The Wikipedia article, again following the New York Times, notes that this move recalls the knight to g4 in Rotlewi against Rubinstein, the game in Study 3. There Rubinstein's knight came to g4 on move 20; here Anand's arrives on move 13.</p>
+<p>Move 14, White. Pivotal.</p>
+<p>Before White's choice, the opposition check. The knight on h7 attacks the rook on f8, and the queen and bishop still aim at the black king. If Black were slow, White would simply take the rook and stay well ahead. Black's counter has to come with threats, and the knight on g4 does exactly that: with the bishop on d6 it attacks h2, threatening the bishop taking h2 with check or the queen coming to h4. Attack meets attack.</p>
+<p>Conceptual overview. The defensive choice. White's king is attacked on h2 by the knight on g4 and the bishop on d6. White can block, or counter.</p>
+<p>Candidates. White could play the pawn to h3, kicking the knight. White could play the pawn to f4, blocking the bishop's diagonal. White could play the knight to f8 or g5. Hint: which move kicks the knight and blocks?</p>
+<p>The real move: the pawn to f4 (14.f4). The f-pawn blocks the bishop on d6 from h2.</p>
+<p>Why might White have chosen the pawn to f4? Inference: it blocks the bishop's diagonal to h2 with a gain of space, and it supports the knight on h7 by covering g5 and e5. But it also weakens two things: the e3 square, a hole that Black's pieces can use, and the diagonal from g1 to a7, which runs straight to White's king once the d4 pawn is gone. Both weaknesses will matter, and you'll hear a black bishop land on d4 and later on e3.</p>
+<p>According to the Chess.com analysis by Sam Copeland cited by Wikipedia, the pawn to h3 instead would have given an unclear position after the bishop checks on h2 and the queen comes to h4 (14.h3 Bh2+ 15.Kh1 Qh4). I quote this only as a paraphrased reference to modern analysis; the line was not played.</p>
+<p>Move 14, Black: pawn takes d4 (14...cxd4). Black opens the centre. White recaptures (15.exd4).</p>
+<p>Candidates for Black at move 14. Black could retreat the knight on g4, or move the attacked rook on f8. Black could open the centre with the pawn taking d4. Hint: the d4 pawn is the only thing between Black's bishops and White's king on the g1 to a7 diagonal.</p>
+<p>Move 15, Black. Pivotal.</p>
+<p>Conceptual overview. The bishop sacrifice to clear a diagonal. Black's queen wants to reach d4 with check, and the knight wants to reach f2. White's pawn on d4 blocks both ideas.</p>
+<p>Candidates. Black cannot take the knight on h7 with the king, because White's bishop on d3 protects it along the diagonal. Black could defend quietly, or play the bishop to c5. Hint: the bishop on c5 attacks d4, and if White takes it, the d4 pawn is gone too.</p>
+<p>The real move: bishop to c5 (15...Bc5).</p>
+<p>The Wikipedia article calls this the first of a series of sacrifices. If White took the bishop with the d-pawn, Black would recapture on c5 and then invade with the queen to d4, check, and the knight to f2.</p>
+<p>How close does this sacrifice come to working at once? If White's d-pawn takes the bishop, Black recaptures on c5 with the knight from d7, and the g1 to a7 diagonal and the d4 square are open. White's king on g1 then faces the queen arriving on d4 with check and the knight jumping to f2. Aronian sees this and declines. So the sacrifice does its work even when it is refused: it forces White's bishop to spend a move and keeps the initiative with Black.</p>
+<p>Move 16, White: bishop to e2 (16.Be2). White avoids the capture and attacks the knight on g4.</p>
+<p>Plan health after White declines. White: still a pawn up, and the bishop on e2 now attacks the knight on g4. White hopes to consolidate by exchanging Black's attacking knights. Black: the attack needs fuel. If Black retreats the knight, White's bishop and knight on h7 will regroup and White's extra pawn will count. Black must keep adding pieces to the attack, even at the cost of material.</p>
+<p>Move 16, Black. Pivotal.</p>
+<p>Conceptual overview. Giving up a knight to open the d4 square. Black's target is still the d4 pawn.</p>
+<p>Candidates. Black could move the knight on g4. Black could play the knight to e5. Hint: when the knight on d7 moves, the d-file opens for Black's queen towards d4. And if White's d-pawn takes the knight on e5, the d4 square is cleared for the queen.</p>
+<p>The real move: knight to e5 (16...Nde5). Black offers a knight.</p>
+<p>Move 17, White: bishop takes g4 (17.Bxg4). White takes the other knight. Black's reply: bishop takes d4, check (17...Bxd4+).</p>
+<p>Move 18, White: king to h1 (18.Kh1). Black's reply: knight takes g4 (18...Nxg4).</p>
+<p>Concept detected: the pin along the long diagonal. Look at the line from Black's bishop on b7 to White's king on h1: c6, d5, e4, f3, g2, h1. The squares c6 to f3 are empty. White's pawn on g2 stands in front of the king. That pawn is now pinned. It cannot move, which means it cannot capture anything on h3 or f3. This pin will be the decisive geometric fact of the game.</p>
+<p>Material at this moment is level: each side has a queen, two rooks, three minor pieces and five pawns. But White's knight on h7 is about to take the rook on f8. Yet Black's pieces are all aimed at White's king.</p>
+<p>Move 19, White: knight takes f8 (19.Nxf8). White takes the rook.</p>
+<p>Teaching pointer. Material counts only if the pieces can defend. White's knight on f8 is now far from the action, on Black's back rank. In fact, one of White's knights has spent four moves, g5, h7, f8 and then g6, to win a pawn and a rook, and in that time it has never defended its own king.</p>
+<p>The Wikipedia article notes that if White had instead played the knight to g5, Black would have continued in a similar way to the game, with the pawn to f5 and then either the rook to f6 and h6, or the queen to h4.</p>
+<p>Move 19, Black: the pawn to f5 (19...f5). The pawn cuts the diagonal from White's queen on c2 towards g6 and h7, and opens a path for Black's queen towards the kingside along the d8 to h4 diagonal and the f-file.</p>
+<p>Move 20, White: knight to g6 (20.Ng6). Black's reply: queen to f6 (20...Qf6).</p>
+<p>Move 21, White: the pawn to h3 (21.h3). Black's reply: queen takes g6 (21...Qxg6).</p>
+<p>Candidates for White at move 21. White's queen on c2 cannot reach the knight on g4. White could retreat the knight to e5 or f4. White could play the pawn to h3, attacking the knight on g4. Hint: White hopes to drive away the most dangerous attacker. But note that the pawn to h3 also creates a new target on h3, along the h-file and the third rank.</p>
+<p>Move 22, White: queen to e2 (22.Qe2). The Wikipedia article explains, citing Copeland, that White cannot take the knight on g4 because of a queen mate on h5.</p>
+<p>Black's reply: queen to h5 (22...Qh5).</p>
+<p>Move 23, White: queen to d3 (23.Qd3). The queen defends along the third rank.</p>
+<p>Plan health just before the final move. White: up the exchange, a rook against a bishop, but the king on h1 is surrounded by black pieces. The queen on d3 defends the h3 pawn along the third rank and covers e3 and f3. Black: the queen on h5 attacks h3, the knight on g4 covers f2 and h2, the bishop on b7 pins g2, and the bishop on d4 aims at g1. Black needs one more move that cuts White's last line of defence.</p>
+<p>Conceptual overview. Interference. When a defender guards a key square along a line, placing a piece on that line can cut the defence, even if the piece can be captured.</p>
+<p>Candidates. Black could take on h3 at once with the queen. Black could play the knight to f2, check. Black could play the bishop to e3. Hint: which move cuts the line from d3 to h3?</p>
+<p>Black's reply: bishop to e3 (23...Be3).</p>
+<p>Concepts detected:</p>
+<ul><li>The counter-sacrifice.</li><li>The knight leap to g4.</li><li>Clearing a diagonal and a square by sacrifices.</li><li>The pin along the long diagonal.</li><li>Interference: the bishop on e3 cuts the queen's defence.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>When your opponent attacks on the flank, a central counter-strike is often the best defence.</li><li>Count attackers and defenders around the king, not just material.</li><li>A pinned pawn cannot defend. Look for pins along long diagonals.</li><li>Interference: placing a piece on a defender's line can end the defence.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after Black's 23rd move, bishop to e3.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Aronian resigned, and Anand won, 0-1. According to the Wikipedia article, citing Copeland, the bishop on e3 interferes with White's defence against the queen taking h3 with check, because White's g-pawn is pinned by the bishop on b7.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Aronian versus Anand, five best moves, in order.</p>
+<p>Quick board picture. Semi-Slav, Meran. Both sides are about to castle. White has pawns on d4 and e3; Black has pawns on b5, c6 and e6.</p>
+<p>Linking line: both sides castle and develop (9.O-O O-O 10.Qc2 Bb7 11.a3 Rc8 12.Ng5).</p>
+<p>Best move 1, at move 12, Black.<br>
+Overview: the counter-sacrifice.<br>
+The real move: the pawn to c5 (12...c5). White takes on h7 (13.Nxh7).</p>
+<p>Best move 2, at move 13, Black.<br>
+Overview: the knight leap.<br>
+The real move: knight to g4 (13...Ng4). White blocks (14.f4 cxd4 15.exd4).</p>
+<p>Best move 3, at move 15, Black.<br>
+Overview: clear the diagonal.<br>
+The real move: bishop to c5 (15...Bc5). White avoids it (16.Be2).</p>
+<p>Best move 4, at move 16, Black.<br>
+Overview: give a knight to open d4.<br>
+The real move: knight to e5 (16...Nde5). After the exchanges (17.Bxg4 Bxd4+ 18.Kh1 Nxg4 19.Nxf8 f5 20.Ng6 Qf6 21.h3 Qxg6 22.Qe2 Qh5 23.Qd3), the final blow comes.</p>
+<p>Best move 5, at move 23, Black.<br>
+Overview: interference.<br>
+The real move: bishop to e3 (23...Be3).</p>
+<p>Result, kept for the end: Anand won, 0-1.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="18-short-timman-1991.html">Previous study</a></li><li><a href="20-karpov-lautier-1995.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

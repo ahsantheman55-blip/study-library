@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 20: The Textbook Minority Attack, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="19-aronian-anand-2013.html">Previous study</a></li><li><a href="21-pillsbury-gunsberg-1895.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 20: The Textbook Minority Attack</h1>
+<p>Anatoly Karpov versus Joel Lautier, Dortmund, 1995, round 8<br>
+Theme: the minority attack, provoking pawn weaknesses, trading into a better ending, the outpost after a pawn advance, and the passed pawn<br>
+Stretch covered: moves 15 to 44 (30 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Karpov collection (Karpov.pgn), Dortmund 1995, round 8, replayed move by move with python-chess and listed as verified in our research catalogue. The position after White's 20th move matches the diagram in the Wikipedia article "Minority attack" exactly, and that article uses this game as its main example. Its commentary is modern, so I paraphrase it. Assessments beyond that are mine from the notation, with no engine analysis. Anything about the players' minds is marked as inference.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Dortmund, Germany, 1995. This is the third minority attack in this collection. In Study 15, Flohr used it against Euwe in a classical Carlsbad structure. In Study 17, Karpov himself played it with the black pieces, in a rapid game. Now, in a classical game, Karpov plays it as White, and the Wikipedia article on the minority attack chooses this game as its model example. If you want one game to learn the plan from, this is it.</p>
+<p>The players. Anatoly Karpov, born in 1951, had been world champion from 1975 to 1985. After the split in the chess world in 1993, he held the FIDE version of the title, which he still held in 1995. His style, as you know from Studies 9 and 17, was built on small, permanent advantages and on squeezing the opponent's pieces until they ran out of good moves.</p>
+<p>Joel Lautier, from France, born in 1973, was one of the strongest young players in the world. He had won the World Junior Championship in 1988 and was France's leading player. He was known as a well-prepared, principled player.</p>
+<p>A word about Karpov's method, because the whole game is an illustration of it. Karpov rarely attacked the king directly. He looked for one small, permanent weakness in the opponent's camp, fixed it, attacked it with as many pieces as possible, and, when the defender's pieces were tied up, opened a second front. Teaching pointer: a weakness is permanent only if the opponent cannot repair it. A pawn that cannot be defended by another pawn, such as an isolated pawn, is the classic permanent weakness.</p>
+<p>Psychology. Nothing specific is documented for this game in my sources. Inference: against Karpov, a younger player knows that a slightly worse but solid position can be ground down slowly. Lautier's opening choice leads to a solid position, and the question is whether Karpov can find a way to create targets in it.</p>
+<p>Here is the opening, at medium length.</p>
+<p>Karpov opened with the pawn to d4 (1.d4), and Lautier replied with the pawn to d5 (1...d5). White played the pawn to c4 (2.c4), Black the pawn to c6 (2...c6). Knights came out: knight to c3 (3.Nc3), knight to f6 (3...Nf6). White played the pawn to e3 (4.e3), Black the pawn to e6 (4...e6). That is the Semi-Slav again, as in Study 19. White's knight went to f3 (5.Nf3), and Black's to d7 (5...Nbd7).</p>
+<p>White's queen went to c2 (6.Qc2), and Black's bishop to d6 (6...Bd6). White's bishop went to e2 (7.Be2), and both sides castled (7...O-O 8.O-O). Black's rook went to e8 (8...Re8), and White's rook to d1 (9.Rd1). Black's queen went to e7 (9...Qe7), preparing the pawn to e5. White played the pawn to h3 (10.h3), and Black the pawn to h6 (10...h6). White played the pawn to a3 (11.a3), and Black took on c4 (11...dxc4). White recaptured with the bishop (12.Bxc4), and Black struck in the centre with the pawn to e5 (12...e5).</p>
+<p>White's knight went to h4 (13.Nh4), heading for f5, and Black's knight retreated to f8 (13...Nf8). White exchanged pawns on e5 (14.dxe5), and Black recaptured with the bishop (14...Bxe5).</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 14th move, bishop takes e5. White to play move 15.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1.</li><li>Queen on c2.</li><li>Rooks on a1 and d1.</li><li>Bishops on c1 and c4.</li><li>Knights on c3 and h4.</li><li>Pawns on a3, b2, e3, f2, g2 and h3. Six pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8.</li><li>Queen on e7.</li><li>Rooks on a8 and e8.</li><li>Bishops on c8 and e5.</li><li>Knights on f6 and f8.</li><li>Pawns on a7, b7, c6, f7, g7 and h6. Six pawns.</li></ul>
+<p>Material is level.</p>
+<p>Pawn structure. The central pawns have been exchanged. White has pawns on a3 and b2 on the queenside, plus e3, f2, g2 and h3. Black has three queenside pawns, on a7, b7 and c6, plus f7, g7 and h6. So on the queenside White has two pawns against three. That is the condition for a minority attack: White's a- and b-pawns can advance against Black's a-, b- and c-pawns to create a weakness. On the kingside White has four pawns, counting the e-pawn, against three.</p>
+<p>The d-file is open, and White's rook on d1 already controls it.</p>
+<p>Plans for White: complete development, control the d-file, and launch the minority attack with the pawn to b4 and b5, aiming to leave Black with a weak, isolated c-pawn.</p>
+<p>Plans for Black: piece activity. Black's bishops aim at White's kingside, and the knights can come to g6 and e4. Black would like to create kingside threats, using the bishop on e5 and the queen.</p>
+<p>Plan health check. White's plan is long-term and structural. Black's plan is dynamic. If Black's attack doesn't come, White's structural plan will decide.</p>
+<p>Opposition ideas to listen for during the stretch. Black has three possible counter-attacks.</p>
+<ul><li>On the kingside: the queen and knights against White's king, using the bishop on the diagonal towards g1 and squares like f4 and g5.</li><li>In the centre: piece pressure on the d-file, and the e4 square for a knight.</li><li>On the queenside itself: meeting White's pawn advance with pawn moves of Black's own, such as the pawn to a6 or b5, to change the structure before White chooses it.</li></ul>
+<p>Each of these appears in the game. Listen for how each is answered.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 15, White: bishop to d2 (15.Bd2). White develops the last minor piece.</p>
+<p>Black's reply: bishop to c7 (15...Bc7).</p>
+<p>Move 16, White: knight to f5 (16.Nf5). The knight attacks the queen on e7 and the h6 pawn. Black's reply: queen to e5 (16...Qe5). The queen centralises and attacks the knight on f5.</p>
+<p>Candidates for Black at move 16 were the queen to e5, f8 or d8, or the bishop taking f5. Hint: a counter-attacking retreat is better than a passive one. From e5 the queen attacks the knight, covers the kingside dark squares and eyes h2. This is Black's kingside counter-attack in miniature.</p>
+<p>Move 17, White: knight to g3 (17.Ng3). The knight retreats to cover e4 and the kingside. Black's reply: bishop to e6 (17...Be6). Black develops the last minor piece and attacks the bishop on c4.</p>
+<p>Move 18, White: bishop to d3 (18.Bd3). Black's reply: rook to d8 (18...Rad8). Black challenges the d-file.</p>
+<p>Move 19, White: knight to e2 (19.Nce2). The knight heads for d4, the central square. Black's reply: bishop to b6 (19...Bb6).</p>
+<p>Plan health at move 19. White: every piece is developed; the knights are heading for d4 and the kingside; the queenside pawns are untouched and ready. Black: active pieces, a queen on e5, bishops on the diagonals, but no pawn targets in White's camp and no pawn breaks. Black's activity is real, but it is the kind that can fade if exchanges happen.</p>
+<p>Move 20, White. Pivotal, the start of the plan.</p>
+<p>Conceptual overview. The minority attack. Push the b-pawn to b4 and then b5 to exchange it for Black's c-pawn, or to force Black to exchange and leave a weak pawn.</p>
+<p>Candidates. White could play the knight to d4. White could play the bishop to c3. White could push the b-pawn. Hint: the structure dictates the plan.</p>
+<p>The real move: the pawn to b4 (20.b4). The Wikipedia article gives this move an exclamation mark and identifies it as the start of the minority attack.</p>
+<p>How was the minority attack organised? Look at White's pieces first: the rook on d1 controls the open file, so Black's rooks have no entry; one knight covers the kingside from g3 and the other is heading for d4; the bishops on d2 and d3 protect key squares. White's king is safe. Only then does White start the pawn advance. Teaching pointer: before launching a flank pawn attack, make sure the centre is quiet and your own king is safe. Inference, flagged as such: Lautier's knight move to g6 suggests he judged the kingside, not the queenside, was where he had to seek chances, which is the typical defensive approach against the minority attack.</p>
+<p>Black's reply: knight to g6 (20...Ng6). Black brings the knight to the kingside.</p>
+<p>Move 21, White: the pawn to a4 (21.a4). The a-pawn supports b5. Black's reply: the pawn to a6 (21...a6). Black covers b5.</p>
+<p>Concept detected: fighting the lever square. Black's pawn on a6 guards b5. But it has a cost: when White's b-pawn does advance to b5 and Black takes it, the a-file opens for White's rook on a1. Black chose to fight b5 with a pawn rather than allow White's pawn to reach b5 freely. Both choices have drawbacks; that is why the minority attack is so hard to meet.</p>
+<p>Move 22, White: bishop to c3 (22.Bc3). The bishop attacks the queen on e5. Black's reply: queen to g5 (22...Qg5).</p>
+<p>Move 23, White: bishop to d4 (23.Bd4). The bishop offers an exchange. Black's reply: bishop takes d4 (23...Bxd4). White recaptures with the knight (24.Nxd4).</p>
+<p>Why exchange dark-squared bishops? Hint: Black's bishop on b6 was one of Black's most active pieces, aimed at f2 and White's king. Trading it removes a kingside attacker and brings White's knight to d4, a central square. It also reduces Black's dynamic chances, which suits the side with the long-term plan.</p>
+<p>Move 24, Black: bishop to d5 (24...Bd5). The bishop takes a central post.</p>
+<p>Move 25, White: the pawn to e4 (25.e4). The pawn kicks the bishop. Black's reply: bishop to e6 (25...Be6).</p>
+<p>Opposition response in the centre. Black's bishop on d5 was a central counter: from d5 it hit White's kingside and the a2 to g8 diagonal. White's e-pawn drives it away and takes the d5 and f5 squares. Note that this e-pawn is the one that will become passed at the end of the game. A small central move now becomes the decisive asset about twenty moves later.</p>
+<p>Move 26, White: knight to f3 (26.Nf3). The knight attacks the queen. Black's reply: queen to f4 (26...Qf4).</p>
+<p>Move 27, White. Pivotal.</p>
+<p>Conceptual overview. The lever. White's b-pawn is supported by the a-pawn. If it advances to b5, Black must decide how to respond.</p>
+<p>Candidates. White could keep preparing. White could push the b-pawn. Hint: Black's pieces are on the kingside. Is now the moment?</p>
+<p>The real move: the pawn to b5 (27.b5). The Wikipedia article explains that this provokes a weakness and threatens to wreck Black's structure by capturing on a6 or c6, which would leave Black with an isolated pawn and three pawn islands.</p>
+<p>Candidates for Black after the lever. Black could take with the a-pawn, take with the c-pawn, or let White take. Hint: each choice leaves a different weakness. If Black lets White take on a6 or c6, Black is left with three pawn islands. If Black takes with the a-pawn, the a-file opens and the c6 pawn may become isolated after a later exchange. Black chose the a-pawn capture.</p>
+<p>Black's reply: pawn takes b5 (27...axb5). White recaptures (28.axb5).</p>
+<p>Move 28, Black: knight to e5 (28...Ne5). Black's knight centralises and offers an exchange.</p>
+<p>Move 29, White: knight takes e5 (29.Nxe5). Black's reply: queen takes e5 (29...Qxe5).</p>
+<p>Move 30, White: pawn takes c6 (30.bxc6). Black's reply: pawn takes c6 (30...bxc6).</p>
+<p>Concept detected: the minority attack executed. Black's c-pawn on c6 is isolated and on a half-open file.</p>
+<p>How the attack was organised, enabled and executed:</p>
+<ul><li>Organised: pawns to b4 and a4, pieces covering the centre and kingside first.</li><li>Enabled: by exchanging Black's active dark-squared bishop and driving the d5 bishop with the e-pawn.</li><li>Executed: the lever to b5, two pawn exchanges, and now Black has a lone c-pawn on a half-open file.</li></ul>
+<p>Plan health. White: one clear target, the c6 pawn, and the c-file to attack it. Black: active pieces, but no target of their own, so the pieces must defend.</p>
+<p>Move 31, White: rook to c1 (31.Rac1). The rook attacks the weak c6 pawn. Black's reply: rook to d6 (31...Rd6). Black defends.</p>
+<p>Move 32, White: queen to c3 (32.Qc3). The queen offers a queen exchange and adds pressure on c6. Black's reply: knight to d7 (32...Nd7).</p>
+<p>Teaching pointer. When your opponent has a weakness and you have none, exchanging pieces usually helps you. Fewer pieces means fewer defenders for the weakness and fewer chances for counter-play. Karpov offers the queen trade here; if Black declines, the queen on c3 adds pressure on c6 and the long diagonal.</p>
+<p>Move 33, White: bishop to e2 (33.Be2). Black's reply: rook takes d1, check (33...Rxd1+). White recaptures (34.Bxd1).</p>
+<p>Move 34, Black: queen takes c3 (34...Qxc3). White recaptures (35.Rxc3).</p>
+<p>Move 35, Black: rook to c8 (35...Rc8).</p>
+<p>Material. White: rook, bishop, knight and four pawns, on e4, f2, g2 and h3. Black: rook, bishop, knight and four pawns, on c6, f7, g7 and h6. Material is level.</p>
+<p>Move 36, White: the pawn to f4 (36.f4). Black's reply: the pawn to f6 (36...f6).</p>
+<p>Plan health in the ending. Material is level, but White's pieces are better placed and Black's c-pawn is the only weak pawn on the board. White also has a central pawn, on e4, with no black pawn directly facing it on the e- or d-files. White's plan: tie Black down to the c-pawn, then advance the e-pawn with the support of the f-pawn. Black's counter-plan: activate the rook and knight and keep the e-pawn blocked.</p>
+<p>Move 37, White: knight to e2 (37.Ne2). The knight heads for d4. Black's reply: the pawn to c5 (37...c5). Black advances the isolated pawn, hoping to activate it. The pawn on c5 now attacks d4, the very square White's knight wants. But look at the c-file: White's rook on c3, Black's pawn on c5, Black's rook on c8. If the pawn ever captured on d4, the file would open and White's rook would take Black's rook on c8 with check. So the pawn is tied in place, in effect pinned, and White's knight can land on d4 anyway.</p>
+<p>Move 38, White: knight to d4 (38.Nd4). Black's reply: bishop to f7 (38...Bf7).</p>
+<p>Move 39, White: bishop to g4 (39.Bg4). The bishop attacks the knight on d7. Black's reply: rook to e8 (39...Re8).</p>
+<p>Move 40, White: knight to b5 (40.Nb5). Black's reply: knight to b6 (40...Nb6).</p>
+<p>Move 41, White: knight to d6 (41.Nd6). The knight forks the rook and the bishop. Black's reply: knight to a4 (41...Na4).</p>
+<p>Concept detected: the dominating knight. From d6 the knight attacks e8, f7, b7, c8 and b5, and it supports the e-pawn's advance to e7 later. It came from g3 via e2, d4 and b5, choosing the one square where it hits the most. How close did Black come to defending? The black knight went to a4, attacking nothing important, and the rook went to a8 to defend it. Black's pieces were driven to the edge of the board.</p>
+<p>Move 42, White: rook to a3 (42.Ra3). Black's reply: rook to a8 (42...Ra8).</p>
+<p>Move 43, White: the pawn to e5 (43.e5). Black's reply: bishop to d5 (43...Bd5).</p>
+<p>Move 44, White: the pawn to e6 (44.e6). The pawn becomes passed.</p>
+<p>Concepts detected:</p>
+<ul><li>The minority attack.</li><li>Isolated pawn.</li><li>Trading into a better ending.</li><li>Outpost.</li><li>Passed pawn.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>The minority attack: fewer pawns attacking more pawns to create a weakness.</li><li>When your opponent has one weakness, exchange pieces and keep attacking it.</li><li>A pawn advance can create an outpost by tying an enemy pawn in place.</li><li>In the ending, a central passed pawn backed by pieces is often decisive.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after White's 44th move, the pawn to e6.</p>
+<p>Picture the final position. White's king is on g1, the rook on a3, the bishop on g4 and the knight on d6. White's pawns stand on e6, f4, g2 and h3. Black's king is on g8, the rook on a8, the bishop on d5 and the knight on a4. Black's pawns stand on c5, f6, g7 and h6. Material is level, with rook, bishop, knight and four pawns each. The question is what the pawn on e6, and the pieces behind it, can do.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Lautier resigned, and Karpov won, 1-0.</p>
+<p>A note on the sources. The Wikipedia article on the minority attack says Lautier resigned on move 44 because of Karpov's passed d-pawn and the weakness of Black's c-pawn. White has no d-pawn at the end of this game: the d-pawn was exchanged on move 14. A second, independent game record, on the website chessopeningmodelgames.com, gives the same moves as my source, ending with the pawn to e5, bishop to d5 and the pawn to e6, a win for White in 44 moves. So the passed pawn that decided the game is the e-pawn, and the article's 'd-pawn' is a slip. My inference from the final position, with no engine analysis: White's passed pawn, backed by the knight on d6 and the bishop on g4, is close to queening, Black's c-pawn is weak, and Black's knight and rook are stuck on the a-file.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Karpov versus Lautier, five best moves, in order.</p>
+<p>Quick board picture. Semi-Slav. Central pawns exchanged. White has two queenside pawns against three.</p>
+<p>Linking line: development and manoeuvres (15.Bd2 Bc7 16.Nf5 Qe5 17.Ng3 Be6 18.Bd3 Rad8 19.Nce2 Bb6).</p>
+<p>Best move 1, at move 20, White.<br>
+Overview: start the minority attack.<br>
+The real move: the pawn to b4 (20.b4).</p>
+<p>Linking line: preparation (20...Ng6 21.a4 a6 22.Bc3 Qg5 23.Bd4 Bxd4 24.Nxd4 Bd5 25.e4 Be6 26.Nf3 Qf4).</p>
+<p>Best move 2, at move 27, White.<br>
+Overview: the lever.<br>
+The real move: the pawn to b5 (27.b5). After the exchanges (27...axb5 28.axb5 Ne5 29.Nxe5 Qxe5 30.bxc6 bxc6), Black's c-pawn is isolated.</p>
+<p>Best move 3, at move 32, White.<br>
+Overview: trade into the better ending.<br>
+The real move: queen to c3 (32.Qc3). After the trades (32...Nd7 33.Be2 Rxd1+ 34.Bxd1 Qxc3 35.Rxc3 Rc8), White has the better ending.</p>
+<p>Best move 4, at move 41, White.<br>
+Overview: the dominating knight.<br>
+The real move: knight to d6 (41.Nd6), after the knight's trip (36.f4 f6 37.Ne2 c5 38.Nd4 Bf7 39.Bg4 Re8 40.Nb5 Nb6).</p>
+<p>Best move 5, at move 44, White.<br>
+Overview: the passed pawn.<br>
+The real move: the pawn to e6 (44.e6), after the earlier advance (41...Na4 42.Ra3 Ra8 43.e5 Bd5).</p>
+<p>Result, kept for the end: Karpov won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="19-aronian-anand-2013.html">Previous study</a></li><li><a href="21-pillsbury-gunsberg-1895.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

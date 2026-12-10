@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 39: The Knight on d3, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="38-botvinnik-smyslov-1954-game14.html">Previous study</a></li><li><a href="40-bai-ding-2017.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 39: The Knight on d3</h1>
+<p>Anatoly Karpov versus Garry Kasparov, World Championship match, Moscow, 1985, game 16<br>
+Theme: the gambit pawn, the outpost knight deep in the enemy camp, restricting the opponent's minor pieces, the passed d-pawn, the counter-attack against the king, the knight fork, and mating threats on the back rank<br>
+Stretch covered: moves 15 to 40 (26 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Karpov collection (Karpov.pgn), World Championship 1985, game 16, replayed move by move with python-chess and listed as verified in our research catalogue. Background facts come from the Wikipedia articles on Garry Kasparov, Anatoly Karpov and the 1985 World Chess Championship, and the "List of chess games". No annotations are quoted; Wikipedia's descriptions are paraphrased and attributed. All other assessments are mine from the notation, with no engine analysis. Anything about the players' minds that is not documented is marked as inference.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Moscow, 1985. The world champion, Anatoly Karpov, is defending his title against the young challenger Garry Kasparov. It is the second match between them in two years. This time the match is over twenty-four games, and the champion keeps the title if it is drawn.</p>
+<p>The players. Anatoly Karpov you met in Studies 9, 20 and 29. His Wikipedia article says he was born on 23 May 1951 in Zlatoust, in the Urals, studied under Botvinnik, and became world champion in 1975. By 1985 he had held the title for ten years.</p>
+<p>Garry Kasparov you met in Study 10. His Wikipedia article says he was born on 13 April 1963 in Baku, in Soviet Azerbaijan, as Garik Weinstein. He became, the article records, the youngest ever undisputed world champion, in 1985, at the age of twenty-two. He was famous for dynamic, deeply prepared play.</p>
+<p>The match situation. Our research notes, from the Wikipedia article on the match, record that after fifteen games the score was level, seven and a half points each. So this game, the sixteenth, could give either player the lead.</p>
+<p>Why this game. The match article records that the first ten moves of this game were the same as in game 12 of the same match, so both players knew the position well. Kasparov, with Black, offered a pawn in the opening, a gambit he had prepared. The article describes how Black's knight reached the square d3, deep in White's position, on move 16, and stayed there for many moves, cramping White's whole army. The "List of chess games" mentions both the daring gambit and the dominating knight. The match article adds that readers of the Chess Informant, a leading chess periodical, later voted this game the best of its first sixty-four issues.</p>
+<p>How to listen to this study. The star of the study is one Black knight. From move 16, keep a picture of the knight on d3, and ask at each move: which White pieces is it attacking, which squares does it take from them, and what is protecting it? Count White's minor pieces too: two knights and a bishop that spend most of the stretch looking for useful squares.</p>
+<p>Psychology. Documented: the match was level, and the opening had been played before in the match. Inference: Kasparov repeating his gambit suggests that he had found an improvement, or trusted his preparation; Karpov repeating the line suggests that he believed White's extra pawn was worth having.</p>
+<p>Here is the opening, at medium length.</p>
+<p>Karpov opened with the pawn to e4 (1.e4), and Kasparov replied with the pawn to c5 (1...c5): the Sicilian Defence. White's knight came to f3 (2.Nf3), Black played the pawn to e6 (2...e6), and White opened the centre with the pawn to d4 (3.d4). Black exchanged (3...cxd4), and White's knight recaptured (4.Nxd4). Black's knight came to c6 (4...Nc6), and White's knight jumped to b5 (5.Nb5), eyeing d6. Black played the pawn to d6 (5...d6), and White clamped the d5 square with the pawn to c4 (6.c4). Black's knight came to f6 (6...Nf6), and White's other knight to c3 (7.N1c3). Black chased the b5 knight with the pawn to a6 (7...a6), and it went to the edge, to a3 (8.Na3).</p>
+<p>Now the gambit. Black played the pawn to d5 (8...d5), offering a pawn. White took it (9.cxd5), Black recaptured with the e-pawn (9...exd5), and White took again (10.exd5). White is now a pawn up, with a passed pawn on d5. Black's knight jumped to b4 (10...Nb4), heading for d5 or d3.</p>
+<p>White's bishop came to e2 (11.Be2), Black's bishop to c5 (11...Bc5), and both sides castled (12.O-O O-O). White's bishop went to f3 (13.Bf3), supporting the d5 pawn, and Black's bishop came to f5 (13...Bf5), eyeing d3. White's other bishop came to g5 (14.Bg5), pinning the knight on f6, and Black's rook came to e8 (14...Re8), taking the open e-file.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 14th move, the rook to e8. White to play move 15.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1, castled.</li><li>Queen on d1.</li><li>Rooks on a1 and f1.</li><li>Two bishops: on f3, a light-squared bishop, and on g5, a dark-squared bishop.</li><li>Two knights: on a3, on the edge of the board, and on c3.</li><li>Pawns on a2, b2, d5, f2, g2 and h2. Six pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8, castled.</li><li>Queen on d8.</li><li>Rooks on a8 and e8.</li><li>Two bishops: on c5, a dark-squared bishop, and on f5, a light-squared bishop.</li><li>Two knights: on b4 and f6.</li><li>Pawns on a6, b7, f7, g7 and h7. Five pawns.</li></ul>
+<p>Material: White is one pawn up, the d5 pawn.</p>
+<p>The pawns. White's d5 pawn is passed: no Black pawn can stop it on the c-file or e-file. It is protected by the bishop on f3 and the knight on c3. Black has no centre pawns at all.</p>
+<p>The pieces. Black's pieces are very active. The knight on b4 can jump to d3 or c2. The bishop on f5 covers d3, c2 and b1. The bishop on c5 aims at f2. The rook on e8 holds the open e-file. White's pieces are less coordinated: the knight on a3 is on the edge with few squares, and the bishop on f3 is tied to the d5 pawn.</p>
+<p>Key squares. The d3 square, in front of White's queen and attacked by Black's bishop on f5, is the hole in White's position. No White pawn can ever attack it, because White has no pawns on the c-file or e-file. The c2 square is another target for Black's knight.</p>
+<p>Plans for White: consolidate, complete development with the queen and rooks, and eventually push the d-pawn.</p>
+<p>Plans for Black: use the active pieces to stop the d-pawn and to occupy d3, and restrict White's pieces so that the extra pawn is useless.</p>
+<p>Plan health check. White's plan is slow but sound in principle. Black's plan is fast, but it must keep its pieces active, because if they are driven back, White's extra pawn will count.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 15, White.</p>
+<p>Conceptual overview. White's queen needs a square that connects the rooks.</p>
+<p>Candidates. White could play the queen to d2. White could play the queen to b3. White could play the knight from a3 to c4. Hint: is the c4 square safe for the knight? Which Black pawn move would chase it?</p>
+<p>The real move: queen to d2 (15.Qd2). On d2 the queen connects the rooks and protects the bishop on g5 along the diagonal through e3 and f4.</p>
+<p>Black's reply: the pawn to b5 (15...b5). The pawn takes the c4 square from White's knight on a3, and the a3 knight now has almost no squares at all.</p>
+<p>Move 16, White: rook to d1 (16.Rad1). The rook from a1 comes to the d-file, behind the passed pawn.</p>
+<p>Move 16, Black. Pivotal.</p>
+<p>Conceptual overview. The d3 square is a hole, attacked by Black's bishop and knight. White's rook on d1 and queen on d2 face it on the d-file.</p>
+<p>Candidates. Black could put the knight on d3. Black could put the knight on c2, attacking the knight on a3 and the rook on a1, but White's queen on d2 covers c2 along the second rank, so the knight would simply be lost. Black could play the queen to d6 or b6. Hint: on d3, the knight is protected by the bishop on f5. What White piece could ever attack it, and how long would it take?</p>
+<p>The real move: knight to d3 (16...Nd3). The knight lands on d3.</p>
+<p>Concept detected: the outpost deep in the enemy camp. How was it organised? The knight came from c6 to b4 in the opening, aiming at d3, and the bishop came to f5 to protect it. How was it enabled? By White having no c-pawn or e-pawn, so that no pawn can ever attack d3. How was it executed? With one jump, after the pawn to b5 had taken c4 from White's a3 knight.</p>
+<p>From d3 the knight attacks the b2 and f2 pawns and covers the squares c1, e1 and f4, so White's rooks cannot use the first rank freely.</p>
+<p>Move 17, White: knight to b1 (17.Nab1). White's knight on a3 retreats to b1, aiming to come to d2 or c3 later and challenge the d3 knight. Today it is the only way out for that knight.</p>
+<p>Look at the d-file now. White's rook on d1, White's queen on d2, then Black's knight on d3, then White's pawn on d5. The knight sits between White's heavy pieces and White's passed pawn, cutting the pawn off from its support.</p>
+<p>Black's reply: the pawn to h6 (17...h6). Black asks White's bishop on g5 to decide.</p>
+<p>Move 18, White: bishop to h4 (18.Bh4). The bishop keeps the pin on the knight on f6, from further away.</p>
+<p>Black's reply: the pawn to b4 (18...b4). The b-pawn attacks White's knight on c3.</p>
+<p>Move 19, White: knight to a4 (19.Na4). The knight goes to the edge, attacking Black's bishop on c5.</p>
+<p>Black's reply: bishop to d6 (19...Bd6). The bishop retreats to d6, where it blocks the d-pawn directly. It is a second blockader.</p>
+<p>Plan health after move 19. White: knights on a4 and b1, both on the edge or the back rank; the bishop on f3 tied to d5; the bishop on h4 pinning the f6 knight. White's extra pawn is blockaded on d5 by the bishop on d6. Black: the knight on d3, the bishops on f5 and d6, the rook on e8, all active. Black's plan is the healthier. Inference: this is what a successful gambit looks like: a pawn down, but every piece better placed.</p>
+<p>Move 20, White: bishop to g3 (20.Bg3). White offers to exchange dark-squared bishops, to remove the blockader on d6.</p>
+<p>Black's reply: rook to c8 (20...Rc8). The rook takes the open c-file.</p>
+<p>Move 21, White: the pawn to b3 (21.b3). The pawn protects the knight on a4 and covers c4.</p>
+<p>Black's reply: the pawn to g5 (21...g5). Black gains space on the kingside. The pawn takes f4 from White's pieces and prepares to go further, to g4, to attack the bishop on f3.</p>
+<p>Move 22, White: bishop takes d6 (22.Bxd6). The bishops are exchanged.</p>
+<p>Black's reply: queen takes d6 (22...Qxd6). The queen recaptures and now blockades the d-pawn itself.</p>
+<p>Move 23, White: the pawn to g3 (23.g3). White makes a home for the bishop on g2, so the bishop can go there if Black's g-pawn advances.</p>
+<p>Black's reply: knight to d7 (23...Nd7). The knight from f6 heads for e5 or c5, to support the d3 knight.</p>
+<p>Move 24, White: bishop to g2 (24.Bg2). The bishop retreats to g2, from where it still protects d5 through f3 and e4.</p>
+<p>Black's reply: queen to f6 (24...Qf6). The queen leaves d6 and attacks along the f-file towards f2, and along the long diagonal towards a1.</p>
+<p>Opposition counter-attack check. White's d-pawn is no longer blockaded by a piece; it could advance to d6. White's queen on d2 and rooks on d1 and f1 support it. White's knights are still poorly placed. Black's counter-attack: the queen on f6 eyes f2, the knight on d3 also attacks f2, and the bishop on f5 is ready.</p>
+<p>Move 25, White: the pawn to a3 (25.a3). White challenges the b4 pawn, to open the a-file and free the knights.</p>
+<p>Black's reply: the pawn to a5 (25...a5). Black supports b4.</p>
+<p>Move 26, White: pawn takes b4 (26.axb4). Black's reply: pawn takes b4 (26...axb4).</p>
+<p>Move 27, White: queen to a2 (27.Qa2). The queen takes the open a-file and steps off the d-file. From a2 it can go to a7 or a8.</p>
+<p>Black's reply: bishop to g6 (27...Bg6). The bishop moves from f5 to g6, still protecting the knight on d3 along the diagonal through f5 and e4, and staying safe from White's pieces.</p>
+<p>Move 28, White: the pawn to d6 (28.d6). The passed pawn advances.</p>
+<p>Black's reply: the pawn to g4 (28...g4). Black's pawn takes f3 and h3 from White's pieces. Black lets the d-pawn go for the moment.</p>
+<p>Opposition counter-attack check. White's d-pawn is now on d6, two squares from queening, and it is protected by nothing: White's rook on d1 is cut off from it by Black's knight on d3. This is one more job the knight on d3 is doing: it blocks the d-file between White's rook and White's passed pawn.</p>
+<p>Move 29, White: queen to d2 (29.Qd2). The queen returns to d2 to support the d-pawn.</p>
+<p>Black's reply: king to g7 (29...Kg7). Black's king steps up, guarding f6, h6 and the dark squares.</p>
+<p>Move 30, White: the pawn to f3 (30.f3). White attacks the g4 pawn to open lines.</p>
+<p>Black's reply: queen takes d6 (30...Qxd6). Black's queen takes the d6 pawn. Material is now level.</p>
+<p>Move 31, White: pawn takes g4 (31.fxg4). White takes the g4 pawn. White is a pawn up again.</p>
+<p>Black's reply: queen to d4, check (31...Qd4+). The queen gives check along the diagonal d4, e3, f2, g1.</p>
+<p>Move 32, White: king to h1 (32.Kh1). The king goes to the corner.</p>
+<p>Black's reply: knight to f6 (32...Nf6). The knight from d7 returns to f6, attacking the g4 pawn and heading for e4.</p>
+<p>Plan health after move 32. White: a pawn up again, with pawns on b3, g3, g4 and h2, but White's king on h1 has only the g2 bishop and the h2 and g3 pawns around it. The knights on a4 and b1 have still not found good squares. The knight on d3 is still standing in the middle of White's position, sixteen moves after it arrived. Black: the queen on d4 is centralised and protects the d3 knight, the bishop on g6 also protects it through e4 and f5, and the knight on f6 is coming to e4. Inference: Black's pieces are all close to White's king, and White's are not close to anything.</p>
+<p>Move 33, White: rook to f4 (33.Rf4). The rook attacks Black's queen on d4 along the fourth rank.</p>
+<p>Move 33, Black. Pivotal.</p>
+<p>Conceptual overview. Black's queen is attacked by the rook. Black's knight on d3 is protected by the queen on d4. Black's knight on f6 is one jump from e4, in the rook's path.</p>
+<p>Candidates. Black could move the queen to e5 or c5. Black's queen could take the rook on f4, but the rook is defended by the g3 pawn, so that would give the queen for a rook. Black could play the knight to e4, blocking the rook's attack. Hint: on e4 the knight is protected by the queen on d4 and the bishop on g6. Which White pieces does it attack from e4?</p>
+<p>The real move: knight to e4 (33...Ne4). The knight blocks the rook's line to the queen and attacks White's queen on d2 and the pawn on g3.</p>
+<p>Move 34, White. Pivotal.</p>
+<p>Conceptual overview. White's queen is attacked by the knight on e4. White's queen could move away, or take something.</p>
+<p>Candidates. White could move the queen to e2, c2 or e1. White could take the knight on d3 with the queen. Hint: if the queen takes on d3, Black's knight on e4 can jump to f2. From f2, which White pieces would it attack?</p>
+<p>The real move: queen takes d3 (34.Qxd3). White's queen takes the knight on d3, the knight that had stood there since move 16.</p>
+<p>Black's reply: knight to f2, check (34...Nf2+). The knight from e4 jumps to f2, checking White's king on h1 and attacking White's queen on d3 and rook on d1.</p>
+<p>Concept detected: the knight fork. How was it organised? The knight came from d7 to f6 to e4, close to White's king. How was it enabled? White's queen on d3 and rook on d1 both stood on squares a knight on f2 attacks. How was it executed? With a check that White must answer first.</p>
+<p>Move 35, White: rook takes f2 (35.Rxf2). White's rook from f4 takes the knight.</p>
+<p>Black's reply: bishop takes d3 (35...Bxd3). Black's bishop on g6, whose diagonal through f5 and e4 is now clear, takes White's queen.</p>
+<p>Material now. White: two rooks, a bishop, two knights and four pawns, on b3, g3, g4 and h2. Black: queen, two rooks, a bishop and three pawns, on b4, f7 and h6. Black gave up two knights, the one on d3 and the one on f2, and White gave up the queen. So Black has the queen; White has two extra knights and one extra pawn.</p>
+<p>Move 36, White: rook to d2 (36.Rfd2). The rook from f2 goes to d2, attacking Black's bishop on d3 a second time.</p>
+<p>Black's reply: queen to e3 (36...Qe3). The queen defends the bishop on d3 and attacks the rook on d2.</p>
+<p>Move 37, White: rook takes d3 (37.Rxd3). White takes the bishop.</p>
+<p>Black's reply: rook to c1 (37...Rc1). The rook goes to White's first rank and attacks White's rook on d1.</p>
+<p>Notice that Black's rook arrives on White's back rank with no White piece able to challenge it at once: White's rooks are on d1 and d3, and the knights are on a4 and b1.</p>
+<p>Material now. White: two rooks, a bishop, two knights and four pawns. Black: queen, two rooks and three pawns. In points, roughly level. But White's pieces are scattered, and Black's queen and rooks are all aimed at White's back rank and king.</p>
+<p>Move 38, White: knight to b2 (38.Nb2). The knight from a4 comes to b2, where it defends the rook on d1 and covers d3.</p>
+<p>Black's reply: queen to f2 (38...Qf2). The queen comes next to White's king, attacking the bishop on g2 and covering the first rank on f1 and g1.</p>
+<p>Opposition counter-attack check. White has no attack at all. Every White piece is defending.</p>
+<p>Move 39, White: knight to d2 (39.Nd2). The knight from b1 comes to d2, covering f1 and blocking the second rank.</p>
+<p>Black's reply: rook takes d1, check (39...Rxd1+). The rook takes the rook on d1 with check.</p>
+<p>Move 40, White: knight takes d1 (40.Nxd1). The knight from b2 recaptures.</p>
+<p>Black's reply: rook to e1, check (40...Re1+). Black's other rook comes down the open e-file and gives check on the back rank.</p>
+<p>Look at the final position. White's king on h1. Black's rook on e1 gives check. White's pieces that could block on f1 or g1 are the bishop on g2, which could go to f1, and the knight on d2, which could go to f1. Black's queen on f2 covers f1 and g1.</p>
+<p>Concepts detected over the stretch:</p>
+<ul><li>The gambit pawn and active pieces.</li><li>The outpost knight on d3.</li><li>Restricting the opponent's knights.</li><li>Blockading a passed pawn.</li><li>The counter-attack against the king.</li><li>The knight fork with check.</li><li>The back-rank attack.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>A pawn sacrifice is justified when your pieces become clearly more active, and stay that way.</li><li>A hole that no enemy pawn can attack is a home for a knight.</li><li>Knights on the edge, like the one on a3, lose time getting back into play.</li><li>Before capturing with your queen, check whether the capture puts it on a square an enemy knight can fork.</li><li>In attacks on the back rank, count the squares the king can use and the pieces that can block.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after Black's 40th move, the rook to e1, check. White's king is in check on h1. White has a rook, a bishop, two knights and four pawns; Black has a queen, a rook and three pawns.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>The record ends after Black's 40th move with a win for Kasparov, 0-1: Karpov resigned. Inference: whichever piece White put on f1, Black's rook and queen could capture on f1 with check, with mate close behind.</p>
+<p>The match. The match article records that Kasparov won the match 13 to 11 and became world champion, at twenty-two the youngest undisputed champion in history.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Karpov versus Kasparov, World Championship 1985, game 16, five best moves, in order.</p>
+<p>Quick board picture. Sicilian Defence. White is a pawn up with a passed pawn on d5; White's knight on a3 is on the edge; Black's pieces are active.</p>
+<p>Best move 1, at move 15, Black.<br>
+Overview: take c4 from the knight.<br>
+The real move: the pawn to b5 (15...b5). White develops (16.Rad1).</p>
+<p>Best move 2, at move 16, Black.<br>
+Overview: the outpost.<br>
+The real move: knight to d3 (16...Nd3). The knight settles (17.Nab1 h6 18.Bh4 b4 19.Na4 Bd6 20.Bg3 Rc8 21.b3 g5 22.Bxd6 Qxd6).</p>
+<p>Best move 3, at move 28, Black.<br>
+Overview: kingside space.<br>
+The real move: the pawn to g4 (28...g4). The centre opens (29.Qd2 Kg7 30.f3 Qxd6 31.fxg4 Qd4+ 32.Kh1 Nf6 33.Rf4).</p>
+<p>Best move 4, at move 33, Black.<br>
+Overview: block and attack.<br>
+The real move: knight to e4 (33...Ne4). The fork follows (34.Qxd3 Nf2+ 35.Rxf2 Bxd3 36.Rfd2 Qe3 37.Rxd3).</p>
+<p>Best move 5, at move 37, Black.<br>
+Overview: the back rank.<br>
+The real move: rook to c1 (37...Rc1). The rooks come in (38.Nb2 Qf2 39.Nd2 Rxd1+ 40.Nxd1 Re1+).</p>
+<p>Result, kept for the end: Kasparov won, 0-1.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="38-botvinnik-smyslov-1954-game14.html">Previous study</a></li><li><a href="40-bai-ding-2017.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

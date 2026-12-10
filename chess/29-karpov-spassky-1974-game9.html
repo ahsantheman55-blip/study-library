@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 29: The Knight That Went Backwards to Go Forwards, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="28-fischer-taimanov-1971-game2.html">Previous study</a></li><li><a href="30-anand-carlsen-2013-game9.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 29: The Knight That Went Backwards to Go Forwards</h1>
+<p>Anatoly Karpov versus Boris Spassky, Candidates semi-final, Leningrad, 1974, game 9<br>
+Theme: prophylaxis, rerouting a knight, the good bishop against the bad bishop, light-square control, the queen invasion, attacking the defender<br>
+Stretch covered: moves 14 to 35 (22 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Karpov collection (Karpov.pgn), Candidates semi-final 1974, game 9, replayed move by move with python-chess and listed as verified in our research catalogue. Background facts come from the Wikipedia articles on Anatoly Karpov and the "List of chess games". No annotations are quoted; Wikipedia's descriptions are paraphrased and attributed. Assessments are mine from the notation, with no engine analysis. Anything about the players' minds that is not documented is marked as inference.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Leningrad, spring 1974. A Candidates semi-final, one of the knockout matches that would decide who challenged the world champion, Bobby Fischer.</p>
+<p>The players. Anatoly Karpov you met in Studies 9 and 20. His Wikipedia article says he was born on 23 May 1951 in Zlatoust, in the Urals, and learned chess at four. He studied under Botvinnik and became the youngest Soviet master in history at fifteen, tying a record set by Boris Spassky. In 1973 he finished equal first at the Leningrad Interzonal, and in the first Candidates match he beat Lev Polugaevsky.</p>
+<p>Boris Spassky you met in Studies 8 and 16. Two years earlier he had been world champion, losing the title to Fischer in Reykjavik in 1972. He was the more experienced player, and the Karpov article records that Karpov himself said, beforehand, that he believed Spassky would beat him easily and that he, Karpov, would win the following cycle instead.</p>
+<p>The match. The article says Spassky won the first game as Black in good style, but tenacious, aggressive play from Karpov brought him overall victory, with four wins, one loss and six draws. Karpov then won the Candidates final against Viktor Korchnoi and became world champion in 1975 when Fischer did not defend the title.</p>
+<p>Why this game. The Wikipedia "List of chess games" describes this game, in paraphrase, as a display of subtle and seemingly effortless positional mastery. Karpov hardly calculates long tactics. Instead, he prevents Black's ideas before they start, which is called prophylaxis, and moves his pieces to better squares, even if the route goes backwards.</p>
+<p>Psychology. Documented: Karpov had expected to lose the match. Inference: by game 9 he was ahead and playing with confidence, while Spassky needed to win and may have felt pressure to create chances from a solid but passive position.</p>
+<p>Here is the opening, at medium length.</p>
+<p>Karpov opened with the pawn to e4 (1.e4), and Spassky replied with the pawn to c5 (1...c5), the Sicilian Defence. White's knight came to f3 (2.Nf3), Black played the pawn to e6 (2...e6), White struck with the pawn to d4 (3.d4), and Black exchanged (3...cxd4). White's knight recaptured (4.Nxd4), Black's knight came to f6 (4...Nf6), White's other knight came to c3 (5.Nc3), and Black played the pawn to d6 (5...d6). This is the Scheveningen structure: Black's pawns on d6 and e6 form a small, solid centre.</p>
+<p>White's bishop went to e2 (6.Be2), Black's bishop to e7 (6...Be7), White castled (7.O-O), and Black castled (7...O-O). White played the pawn to f4 (8.f4), gaining kingside space, and Black's knight came to c6 (8...Nc6). White's bishop went to e3 (9.Be3), and Black's bishop to d7 (9...Bd7). White's knight retreated to b3 (10.Nb3), and Black played the pawn to a5 (10...a5), threatening a4. White stopped that with the pawn to a4 (11.a4), and Black's knight jumped to b4 (11...Nb4), into the hole created on b4. White's bishop went to f3 (12.Bf3), Black's bishop to c6 (12...Bc6), aiming at e4, and White's knight returned to d4 (13.Nd4). Black played the pawn to g6 (13...g6), taking f5 from White's pieces.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 13th move, the pawn to g6. White to play move 14.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1.</li><li>Queen on d1.</li><li>Rooks on a1 and f1.</li><li>Bishops on e3, dark-squared, and f3, light-squared.</li><li>Knights on c3 and d4.</li><li>Pawns on a4, b2, c2, e4, f4, g2 and h2. Seven pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8.</li><li>Queen on d8.</li><li>Rooks on a8 and f8.</li><li>Bishops on c6, light-squared, and e7, dark-squared.</li><li>Knights on b4 and f6.</li><li>Pawns on a5, b7, d6, e6, f7, g6 and h7. Seven pawns.</li></ul>
+<p>Material is level.</p>
+<p>Pawn structure. White has pawns on e4 and f4, Black on d6 and e6. White has more space in the centre and on the kingside. Black's knight on b4 sits in a hole that White cannot attack with a pawn, because White's a-pawn has gone to a4 and the c-pawn on c2 can only attack b3 and d3. From b4, the knight attacks c2.</p>
+<p>Key squares. For Black: e5 and d5, the central breaks. For White: d5 and, later, light squares like e6 and c4.</p>
+<p>Plans for White: keep the centre, prevent Black's breaks, and improve pieces.</p>
+<p>Plans for Black: the pawn to e5 or d5 to free the position, and use the knight on b4.</p>
+<p>Plan health check. Both sides are healthy. White's position is more comfortable; Black's knight on b4 is active but slightly isolated.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 14, White. Pivotal.</p>
+<p>Conceptual overview. Prophylaxis. Black's knight on b4 attacks c2. White's c2 pawn is defended by nothing except the queen on d1. White would like to defend it with a rook that also has a future.</p>
+<p>Candidates. White could play the queen to d2. White could play the rook to f2. White could play the pawn to g4, attacking. Hint: a rook on f2 defends c2 along the second rank, and it can later go to d2, on the d-file. Which squares does it guard?</p>
+<p>The real move: rook to f2 (14.Rf2).</p>
+<p>Concept detected: prophylaxis. White's move answers Black's threat against c2 before it becomes serious, and it prepares a later rook move to d2. Teaching pointer: prophylaxis means asking what your opponent wants, then stopping it with a move that also helps you.</p>
+<p>Black's reply: the pawn to e5 (14...e5). Black strikes in the centre, attacking the knight on d4.</p>
+<p>Candidates Black had at move 14. Black could play the pawn to d5, the other central break. Black could play the pawn to e5. Black could wait with a move such as the queen to c7. Hint: the pawn to d5 opens lines while White's pieces are well placed in the centre; the pawn to e5 gains space and attacks the knight, but leaves a hole on d5 and makes Black's e7 bishop passive. Spassky chose the more active break, accepting the structural cost. Inference: as the player who needed to win, he wanted activity.</p>
+<p>Move 15, White: knight takes c6 (15.Nxc6). White exchanges the knight for Black's light-squared bishop. Black's reply: pawn takes c6 (15...bxc6).</p>
+<p>Move 16, White: pawn takes e5 (16.fxe5). Black's reply: pawn takes e5 (16...dxe5).</p>
+<p>Material. Level.</p>
+<p>Pawn structure after the exchanges. White: a4, b2, c2, e4, g2 and h2. Black: a5, c6, e5, f7, g6 and h7. The d-file is open. Black's c6 pawn is isolated, with no Black pawns on the b- or d-files. Black's e5 pawn blocks Black's own dark-squared bishop on e7. White has a light-squared bishop; Black has given up his. So the light squares, c4, d5, e6, f7, are weak in Black's camp.</p>
+<p>Concept detected: the good and bad bishops. Black's remaining bishop, on e7, is dark-squared, and Black's pawns on a5 and e5 stand on dark squares, so it is a bad bishop. White's dark-squared bishop on e3 has more scope. Teaching pointer: a bishop is bad when its own pawns are fixed on its colour.</p>
+<p>Move 17, White: queen to f1 (17.Qf1). The queen moves to f1, from where it can go to c4 along the light diagonal f1 to c4, and it also backs up the f-file.</p>
+<p>Black's reply: queen to c8 (17...Qc8).</p>
+<p>Plan health. White: the plan is now very clear. Put the queen on c4, the rooks on the d-file and f-file, and press on the light squares, with c6 and f7 as targets. Black: Black's plan is less clear. The knight on b4 is active, but it has no partner. The bishop on e7 is passive behind e5. Black's best hopes lie in counter-play against White's king or the e4 pawn. Opposition counter-attack check: on the flank, Black's knight on b4 still eyes c2, now guarded by the rook on f2; in the centre, Black's e5 pawn controls d4 and f4, keeping White's knights out of those squares.</p>
+<p>Move 18, White: the pawn to h3 (18.h3). A quiet move. It gives White's king air, and prepares the bishop to g4.</p>
+<p>Black's reply: knight to d7 (18...Nd7). The knight heads for c5 or b6, both near the light squares.</p>
+<p>Move 19, White. Pivotal.</p>
+<p>Conceptual overview. Exchanging Black's best minor piece. Black's knight on d7 could reach c5, where it would attack e4 and control d3. White's light-squared bishop can go to g4, attacking the knight, which is defended by Black's queen.</p>
+<p>Candidates. White could play the queen to c4. White could play the rook to d2. White could play the bishop to g4. Hint: the bishop on g4 attacks the knight along the diagonal g4, f5, e6, d7, and behind it stands Black's queen on c8. If the bishop takes the knight, Black's queen recaptures. What remains? White's knight against Black's bad bishop.</p>
+<p>The real move: bishop to g4 (19.Bg4).</p>
+<p>Black's reply: the pawn to h5 (19...h5). Black attacks the bishop.</p>
+<p>Move 20, White: bishop takes d7 (20.Bxd7). Black's reply: queen takes d7 (20...Qxd7).</p>
+<p>Material. White: queen, two rooks, the dark-squared bishop, a knight and six pawns. Black: queen, two rooks, the dark-squared bishop, a knight and six pawns. Level.</p>
+<p>The scorecard, Daniel speaking. Material: level. Pawns: Black has an isolated c-pawn and a fixed e-pawn; White has no weaknesses except perhaps e4, which is well protected. Minor pieces: White's knight is about to improve; Black's knight is on b4, active but alone. Bishops: White's dark-squared bishop is good; Black's is bad. Squares: the light squares in Black's camp belong to White. In terms of material nothing has happened. In terms of everything else, White leads on almost every count. This is what positional mastery looks like: small advantages added together.</p>
+<p>Concept detected: good knight against bad bishop. White kept the knight and the good bishop. Black has the bad bishop and a knight on b4 that is in danger of being pushed back. Black's light squares have no defender of their colour.</p>
+<p>Move 21, White: queen to c4 (21.Qc4). The queen lands on the light-square diagonal, attacking c6 and looking at f7.</p>
+<p>Black's reply: bishop to h4 (21...Bh4). The bishop attacks White's rook on f2.</p>
+<p>Move 22, White: rook to d2 (22.Rd2). The rook moves to the open d-file, attacking Black's queen.</p>
+<p>Black's reply: queen to e7 (22...Qe7).</p>
+<p>Opposition counter-attack check. Black has activated the bishop to h4, where it eyes g3 and f2, and the knight on b4 still annoys c2. In the centre, Black's queen on e7 guards e5 and the seventh rank. These are Black's most active moments in the game. How close did Black's counter-play come? It never came close. White's king was safe behind the g2 and h3 pawns, and every Black piece that became active had a White piece watching it. The bishop on h4 has no target on f2 now that the rook has left, and the knight on b4 is about to be driven away. Teaching pointer: activity that has no target is only temporary. Before celebrating an active piece, ask what it attacks, and what your opponent can do to blunt it with one quiet move.</p>
+<p>Move 23, White: rook to f1 (23.Rf1). The other rook comes to the f-file, pressing f7.</p>
+<p>Black's reply: rook to d8 (23...Rfd8). Black contests the d-file.</p>
+<p>Move 24, White. Pivotal.</p>
+<p>Conceptual overview. The knight reroute. White's knight on c3 blocks White's c-pawn and has no good square. Black's knight on b4 stays there because White cannot push it away. If White's knight moves, the c-pawn can go to c3 and kick Black's knight.</p>
+<p>Candidates. White could play the knight to d5, attacking. White could play the rook takes d8. White could play the knight to b1. Hint: the knight to d5 would be exchanged or attacked by the c6 pawn. The knight to b1 frees c3 for the pawn and heads for d2 and f3, where it attacks e5 and h4.</p>
+<p>The real move: knight to b1 (24.Nb1).</p>
+<p>Black's reply: queen to b7 (24...Qb7). The queen moves to b7, behind its own knight on b4. If the knight moves, the queen will attack b2 along the open b-file.</p>
+<p>Concept detected: the reroute. Count the journey White's knight is starting: from c3 to b1, then to d2, then to f3. Three moves to travel a short distance. Why? On c3 the knight was blocking the c-pawn and had no forward squares, because Black's pawn on c6 covered d5 and b5. On f3 it will attack e5 and h4, the two Black units that give Black activity. And on the way, it frees c3 for the pawn, which pushes Black's knight off b4. Teaching pointer: count where a piece will be, not how far it must travel.</p>
+<p>Move 25, White: king to h2 (25.Kh2). A quiet king move. Inference: Karpov removes the king from the g1 square, away from possible checks along the diagonal from a7 to g1 once pieces move, and off the back rank.</p>
+<p>Black's reply: king to g7 (25...Kg7).</p>
+<p>Teaching pointer: the quiet king move. Moves like the king to h2 do not threaten anything. Their value is in what they prevent. A king on g1 can be checked along the diagonal from a7 and pinned against pieces on the first rank; on h2 it is out of those lines, and protected by the pawns on g2 and h3. Karpov was famous for such moves, which make the position a little safer before the decisive phase. Black answers in kind, tucking the king onto g7, where it guards f6 and h6.</p>
+<p>Move 26, White: the pawn to c3 (26.c3). The pawn attacks the knight on b4.</p>
+<p>Black's reply: knight to a6 (26...Na6). The knight goes to the edge.</p>
+<p>Concept detected: knights on the rim. A knight on a6 controls only b8, c7, c5 and b4. Black's knight, which was Black's most active piece, is now one of the worst. How was it organised? By the knight reroute that freed c3. How was it enabled? By the pawn to a4 back on move 11, which, combined with the pawn to c3, takes b4 and b5 away from Black's pieces. How was it executed? By the single pawn push.</p>
+<p>Move 27, White: rook to e2 (27.Re2). The rook defends b2 along the second rank, which Black's queen now attacks along the b-file.</p>
+<p>Black's reply: rook to f8 (27...Rf8).</p>
+<p>Opposition counter-attack check. With the knight pushed to a6, Black's queen on b7 now does see b2, but the rook on e2 guards it. On the flank, Black's h-pawn on h5 might advance to h4 and loosen White's kingside, but Black's bishop already sits on h4, blocking its own pawn. In the centre, Black's rook comes to f8 to contest the f-file. White has met each of these with a single defensive move that also kept the pieces coordinated.</p>
+<p>Move 28, White: knight to d2 (28.Nd2). The knight continues its journey.</p>
+<p>Black's reply: bishop to d8 (28...Bd8). The bishop retreats.</p>
+<p>Move 29, White: knight to f3 (29.Nf3). The knight arrives on f3, attacking e5.</p>
+<p>Black's reply: the pawn to f6 (29...f6). Black defends e5 with a pawn, but now e6 is weaker.</p>
+<p>Candidates Black had at move 29. Black could defend e5 with the queen or bishop. Black could play the pawn to f6. Black could reposition the bishop to b6, on the diagonal towards White's king. Hint: the pawn to f6 is solid, but it leaves e6 and g6 weaker, and closes the f-file for Black's own rook. Defending with pieces keeps the pawns intact but ties pieces down. Inference: Spassky chose the pawn because his pieces were already tied up.</p>
+<p>Move 30, White: rook to d2 (30.Rd2). The rook returns to the d-file.</p>
+<p>Black's reply: bishop to e7 (30...Be7).</p>
+<p>Move 31, White. Pivotal.</p>
+<p>Conceptual overview. The queen invasion. The square e6 is a light square in front of Black's f- and g-pawns. No Black pawn can attack it, and Black has no light-squared bishop.</p>
+<p>Candidates. White could double rooks on the d-file. White could play the queen to e6. Hint: on e6, the queen attacks f6 and c6, and controls the seventh rank squares around Black's king. Can Black challenge it?</p>
+<p>The real move: queen to e6 (31.Qe6).</p>
+<p>Black's reply: rook to d8 (31...Rad8). Black contests the d-file.</p>
+<p>Concept detected: the queen invasion. How was it organised? The exchange of light-squared bishops removed the only Black piece that could challenge a light square. The knight on f3 attacks e5 and supports the queen indirectly by tying Black's pawn to f6. How was it enabled? By Black's pawn to f6, which left e6 permanently weak. How was it executed? By one queen move. Plan health: White's queen is the strongest piece on the board, sitting deep in Black's position. Black's pieces are all passive: the bishop on e7 is tied to f6, the knight on a6 is on the rim, and the rooks are guarding.</p>
+<p>Move 32, White: rook takes d8 (32.Rxd8). Black's reply: bishop takes d8 (32...Bxd8).</p>
+<p>Move 33, White: rook to d1 (33.Rd1). The rook takes the open file and attacks the bishop on d8, which is defended by the rook on f8.</p>
+<p>Black's reply: knight to b8 (33...Nb8). The knight returns towards the centre, covering d7.</p>
+<p>Plan health at move 33. White: rook on the open d-file, queen on e6, bishop ready to switch to c5, and knight covering e5. Black: rook on f8 guarding the bishop on d8, knight on b8 covering d7, queen on b7 with no targets. Every Black piece is defending another Black piece. When a position reaches that state, a single attack on a defender can bring down the whole structure.</p>
+<p>Move 34, White. Pivotal.</p>
+<p>Conceptual overview. Attacking the defender. Black's bishop on d8 is defended only by the rook on f8. White's dark-squared bishop can attack that rook.</p>
+<p>Candidates. White could play the queen to e8. White could play the bishop to c5. Hint: from c5 the bishop attacks the rook on f8 along the diagonal c5, d6, e7, f8. The rook must move, and only along the back rank can it keep guarding the bishop on d8. Which back-rank squares are safe from White's queen on e6?</p>
+<p>The real move: bishop to c5 (34.Bc5).</p>
+<p>Black's reply: rook to h8 (34...Rh8). The rook still guards d8 along the back rank, through g8, f8 and e8. On e8 it would have been taken by the queen; on g8 it could have been hit by a queen check on f7.</p>
+<p>Move 35, White: rook takes d8 (35.Rxd8). White takes the bishop. Black's rook on h8 can recapture, but look at what follows if it does: White's queen can go to e7 with check, attacking the rook on d8 at the same time, and on e7 the queen is protected by the bishop on c5. That is a fork, and White would win the rook back, staying a bishop up. This line is not in the record; it is my reading of the final position, without an engine.</p>
+<p>Concepts detected over the stretch:</p>
+<ul><li>Prophylaxis.</li><li>The good bishop against the bad bishop.</li><li>Exchanging the opponent's best minor piece.</li><li>The knight reroute.</li><li>The queen invasion on a weak square.</li><li>Attacking the defender.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>Small advantages add up: exchange the right pieces, improve the worst one, then strike.</li><li>Prophylaxis: stop your opponent's plan with moves that help yours.</li><li>A knight that goes backwards may be heading for a better square.</li><li>A weak square in front of the enemy king is an ideal outpost for the queen.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after White's 35th move, the rook takes d8. White has taken the bishop, and the fork on e7 waits if Black recaptures.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>The record ends with White's 35th move and a win for Karpov, 1-0: Spassky resigned. Inference: Black was about to be a piece down, with White's queen dominating from e6, and saw no defence worth playing on.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Karpov versus Spassky, Candidates semi-final 1974, game 9, five best moves, in order.</p>
+<p>Quick board picture. A Scheveningen Sicilian. Black's knight on b4 attacks c2.</p>
+<p>Best move 1, at move 14, White.<br>
+Overview: prophylaxis.<br>
+The real move: rook to f2 (14.Rf2). The centre opens (14...e5 15.Nxc6 bxc6 16.fxe5 dxe5 17.Qf1 Qc8 18.h3 Nd7).</p>
+<p>Best move 2, at move 19, White.<br>
+Overview: remove Black's best minor piece.<br>
+The real move: bishop to g4 (19.Bg4). The light squares fall (19...h5 20.Bxd7 Qxd7 21.Qc4 Bh4 22.Rd2 Qe7 23.Rf1 Rfd8).</p>
+<p>Best move 3, at move 24, White.<br>
+Overview: the knight reroute.<br>
+The real move: knight to b1 (24.Nb1). The knight travels (24...Qb7 25.Kh2 Kg7 26.c3 Na6 27.Re2 Rf8 28.Nd2 Bd8 29.Nf3 f6 30.Rd2 Be7).</p>
+<p>Best move 4, at move 31, White.<br>
+Overview: the queen invasion.<br>
+The real move: queen to e6 (31.Qe6). The rooks are traded (31...Rad8 32.Rxd8 Bxd8 33.Rd1 Nb8).</p>
+<p>Best move 5, at move 34, White.<br>
+Overview: attack the defender.<br>
+The real move: bishop to c5 (34.Bc5). White wins the bishop (34...Rh8 35.Rxd8).</p>
+<p>Result, kept for the end: Karpov won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="28-fischer-taimanov-1971-game2.html">Previous study</a></li><li><a href="30-anand-carlsen-2013-game9.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 11: The Immortal Game, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="10-kasparov-topalov-1999.html">Previous study</a></li><li><a href="12-anderssen-dufresne-1852.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 11: The Immortal Game</h1>
+<p>Adolf Anderssen versus Lionel Kieseritzky, London, 1851 (a casual game)<br>
+Theme: development against material, the passive piece sacrifice, the double rook sacrifice, the queen sacrifice and the model mate with three minor pieces<br>
+Stretch covered: moves 11 to 23 (13 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Anderssen collection (Anderssen.pgn), cross-checked against the Wikipedia article "Immortal Game", replayed move by move with python-chess. Steinitz is quoted where his words are short; Hubner, Reti, Kasparov and the Chessmaster program notes are paraphrased.</p>
+<p>Two historical caveats, documented in the Wikipedia article. First, early sources disagree about which player had White; the convention that White moves first was not settled then, and this study follows Kieseritzky's own report, in which Anderssen moved first. Second, according to Kieseritzky, he resigned earlier than the famous finish, and the last few moves may never have been played on the board. I will narrate the moves as usually published and flag the point where the record becomes uncertain.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move always comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. London, summer 1851. The Great Exhibition has filled the city with visitors, and Howard Staunton, the leading English player, has organised the first great international chess tournament to run alongside it. The winner, to general surprise, is a mathematics teacher from Breslau in Prussia, Adolf Anderssen. Many people regarded him from then on as the strongest player in the world.</p>
+<p>During a break in the tournament, Anderssen sat down to a casual game with Lionel Kieseritzky. Kieseritzky was a Baltic German from Dorpat, now Tartu in Estonia, who had lived in Paris for years. He gave lessons and played games for money, five francs an hour, at the Cafe de la Regence, the most famous chess cafe in the world. He was at his best giving big odds to weaker players; against masters he was less convincing. He was also an opening theorist, and the opening of this game, the Bryan Countergambit, is a line he had analysed deeply and that sometimes carries his name.</p>
+<p>The style of the age. This was the Romantic era of chess. Gambits were offered and accepted as a matter of honour, development and attack were prized, and material was treated with something close to contempt. Declining a gambit was thought slightly unsporting. Keep that in mind: both players will make moves that a modern master would reject, but they are playing the game of their time.</p>
+<p>Psychology on the day. This is documented in a particular way: Kieseritzky was so impressed by the game that he sent the moves to his Paris club and published it himself in the French magazine La Regence. He clearly admired his opponent's play. Anything about their mood during the game is my inference: a casual game between tournament rounds invites risk-taking, and both players took risks freely.</p>
+<p>The opening, quickly but carefully. Anderssen opened with the king's pawn (1.e4) and Kieseritzky replied in kind (1...e5). Anderssen offered the King's Gambit, the pawn to f4 (2.f4), and Black accepted (2...exf4). White developed the bishop to c4 (3.Bc4), the Bishop's Gambit, which allows Black's queen to check on h4 (3...Qh4+). White's king stepped to f1 (4.Kf1) and lost the right to castle.</p>
+<p>Then came Kieseritzky's own idea, the pawn to b5 (4...b5), the Bryan Countergambit, offering a pawn to deflect White's bishop. White took it (5.Bxb5). Black developed the knight to f6 (5...Nf6), and White's knight to f3 attacked the queen (6.Nf3). The queen went to h6 (6...Qh6). White played the pawn to d3 (7.d3), strengthening the centre; the modern grandmaster Robert Hubner preferred developing the knight to c3. Black played the knight to h5 (7...Nh5), guarding the f4 pawn and threatening a knight check on g3, but putting the knight on the edge.</p>
+<p>White's knight went to h4 (8.Nh4), and Black's queen to g5 (8...Qg5); Kieseritzky himself later suggested the pawn to g6 would have been better. White's knight jumped into f5 (9.Nf5), a superb square, and Black played the pawn to c6 (9...c6), attacking the bishop. White ignored the bishop and pushed the pawn to g4 (10.g4), attacking the h5 knight, and the knight went back to f6 (10...Nf6).</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 10th move, knight to f6. White to play move 11.</p>
+<p>White's pieces:</p>
+<ul><li>King on f1. It cannot castle any more.</li><li>Queen on d1.</li><li>Rooks on a1 and h1.</li><li>Bishops on c1, still at home, and b5, where it is attacked by the c6 pawn.</li><li>Knights on b1, still at home, and f5.</li><li>Pawns on a2, b2, c2, d3, e4, g4 and h2. Seven pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on e8, not castled.</li><li>Queen on g5.</li><li>Rooks on a8 and h8.</li><li>Bishops on c8 and f8, both at home.</li><li>Knights on b8, at home, and f6.</li><li>Pawns on a7, c6, d7, f7, g7, h7, and the extra pawn on f4. Seven pawns.</li></ul>
+<p>Material. Black is a pawn up: the f4 pawn from the gambit. If Black wins the bishop on b5, Black will be a piece and a pawn up.</p>
+<p>Pawn structure. White has a solid centre: pawns on d3 and e4. White's g-pawn has advanced to g4, which gains kingside space but also loosens White's own king. Black's f4 pawn is an extra pawn deep in White's half, supported by the queen. Black's c6 pawn attacks the b5 bishop.</p>
+<p>King safety. Neither king is safe. White's king on f1 is exposed but surrounded by its own pieces. Black's king on e8 is still in the centre with almost nothing developed around it.</p>
+<p>Development. Count. White has out a bishop on b5 and a knight on f5. Black has out a queen on g5 and a knight on f6. Equal in number, but White's knight on f5 is a monster, attacking g7, d6 and h6, while Black's queen is the kind of piece that gets chased.</p>
+<p>Plans for White: develop fast, chase Black's queen with tempo, and attack the black king in the centre. Material is secondary.</p>
+<p>Plans for Black: grab material, consolidate, and catch up in development. Black's queen and f4 pawn are also aimed at White's king.</p>
+<p>Plan health check. Both sides have an attractive plan. The question is whether Black's material lead or White's activity counts more, and that depends on the next few moves.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 11, White. Pivotal.</p>
+<p>Conceptual overview. The passive sacrifice. A passive sacrifice is when you leave a piece to be captured and spend your move on something else, instead of saving it. Here the bishop on b5 is attacked. Saving it costs a tempo. Ignoring it gains a tempo but gives up a piece.</p>
+<p>Candidates. The bishop could retreat to c4 or a4. White could develop the knight to c3. Or White could make a quiet rook move. Hint: the rook on h1 is stuck behind the king and the h-pawn. Which square would let it support the pawn push to h4, which will hit Black's queen?</p>
+<p>The real move: rook to g1 (11.Rg1). White leaves the bishop to be taken and protects the g4 pawn, preparing the h-pawn to chase the queen.</p>
+<p>Move 11, Black. Pivotal.</p>
+<p>Conceptual overview. Accepting material when behind in development. Taking a free piece is natural. The question is whether Black can afford the tempo.</p>
+<p>Candidates. Black could take the bishop. Black could play the pawn to h5, attacking White's g4 pawn and opening lines for the rook. Hint: Hubner, the modern grandmaster, judged one of these moves the critical mistake and recommended the other.</p>
+<p>The real move: pawn takes b5 (11...cxb5). Black wins the bishop. Hubner considered this the decisive error and recommended the pawn to h5 instead (11...h5).</p>
+<p>Plan health. Material: Black is a piece and two pawns up. Development: White has a knight on f5 and a rook on g1. Black has a queen and a knight, and the queen is about to be harried. White's plan, the chase with tempo, has just been enabled by Black's tempo spent on b5.</p>
+<p>Move 12, White.</p>
+<p>Candidates. Hint: the pawn on h2 attacks g3 now, and in one step it will attack g5. The knight on f5 protects h4.</p>
+<p>The real move: the pawn to h4 (12.h4). The queen is attacked.</p>
+<p>Black's reply: queen to g6 (12...Qg6).</p>
+<p>Move 13, White: the pawn to h5 (13.h5). Again with tempo. Black's reply: queen to g5 (13...Qg5).</p>
+<p>Move 14, White. Pivotal.</p>
+<p>Conceptual overview. The double threat built from development. White's queen has not moved yet. Where can it go to create two threats at once?</p>
+<p>Candidates. The queen could go to e2, to f3, or to d2. Hint: from one of these squares the queen supports a bishop capture on f4 that would trap Black's queen, and also supports the pawn to e5 that would expose Black's rook on a8 along the long diagonal.</p>
+<p>The real move: queen to f3 (14.Qf3). The documented threats: bishop takes f4, trapping the black queen, and the pawn to e5, attacking the f6 knight while uncovering the queen's attack on the a8 rook.</p>
+<p>Black's reply: knight to g8 (14...Ng8). It defends against both threats, but look what Black has done: the only black piece off its starting square is now the queen.</p>
+<p>Opposition response. Is there any counter-attack Black could use here? Black's queen on g5 and pawn on f4 are close to White's king, but Black has no second piece to join them. A counter-attack needs at least two attackers. Black has one.</p>
+<p>Move 15, White: bishop takes f4 (15.Bxf4). White wins back a pawn and develops with a threat against the queen. Black's reply: queen to f6 (15...Qf6).</p>
+<p>Move 16, White: knight to c3 (16.Nc3). Another developing move. Black's reply: bishop to c5 (16...Bc5). Black finally develops, and the bishop attacks the rook on g1.</p>
+<p>Plan health check. White's pieces: queen f3, rooks a1 and g1, bishop f4, knights c3 and f5. All active except the a1 rook. Black's pieces: queen f6, bishop c5; everything else at home. Black is a piece up, roughly. White is far ahead in development. And Black is now threatening the g1 rook. There is a second danger: the long diagonal from Black's queen on f6 runs through c3 to b2 and a1. At the moment White's knight on c3 blocks it, but the moment that knight moves, Black's queen can raid the queenside. That is Black's counter-attack, real and dangerous, and it shapes White's next decision.</p>
+<p>Move 17, White. Pivotal.</p>
+<p>Conceptual overview. Answering a threat with a bigger threat. Black threatens to take the rook on g1. White can defend it, or White can create a threat that is more urgent.</p>
+<p>Candidates. White could protect the rook with the pawn to d4, which Reti recommended, intending the knight to d5 next. White could move the rook. Or White could play the knight to d5 at once. Hint: from d5 the knight attacks the queen on f6 and also threatens a fork on c7.</p>
+<p>The real move: knight to d5 (17.Nd5). The knight threatens the queen and the fork on c7, checking the king and attacking the rook. Reti's suggestion was the pawn to d4 first (17.d4).</p>
+<p>Black's reply: queen takes b2 (17...Qxb2). Black grabs a pawn and threatens to take the a1 rook with check.</p>
+<p>Opposition response, and how close it comes. This is Black's best diversionary counter-attack of the game: the queen raids White's queenside, threatening rook takes with check, and Black's bishop still hits g1. If White defends passively, Black will collect two rooks and maybe consolidate. Black's counter-attack is very close to succeeding on material. What it does not do is defend the black king.</p>
+<p>Move 18, White. The first of the great sacrifices.</p>
+<p>Conceptual overview. Deflection. If a defending piece is lured away, the squares it guarded become available. Black's queen on b2 is on the long diagonal from a1 to h8, where it guards g7. White would like it to go elsewhere.</p>
+<p>Candidates. White could save a rook. Hubner pointed out several simpler wins: the pawn to d4, the bishop to e3, or the rook to e1 (18.d4) (18.Be3) (18.Re1). Hint: the real move offers both rooks at once, and lets the black queen wander into a corner.</p>
+<p>The real move: bishop to d6 (18.Bd6). The bishop attacks the c5 bishop and cuts the black king off from f8.</p>
+<p>Black's options. If Black takes the bishop on d6, there is a pretty documented mate: knight takes d6 with check, king to d8, knight takes f7 with check, king to e8, knight back to d6 with check, king to d8, and queen to f8 is mate (18...Bxd6 19.Nxd6+ Kd8 20.Nxf7+ Ke8 21.Nd6+ Kd8 22.Qf8#). Steinitz suggested that taking the a1 rook first, with check, was better: queen takes a1, check, king to e2, queen to b2, king to d2, bishop takes g1, with White still winning, according to the documented line, after the pawn to e5 and the bishop to b4 (18...Qxa1+ 19.Ke2 Qb2 20.Kd2 Bxg1 21.e5 Ba6 22.Bb4 Qxe5 23.Nd6+ Qxd6 24.Bxd6).</p>
+<p>The real reply: bishop takes g1 (18...Bxg1). Black takes the first rook.</p>
+<p>How was this sacrifice organised? Look at White's pieces just before it. The knight on f5 covers g7, d6 and e7. The knight on d5 covers c7, e7 and f6. The queen on f3 eyes f6 and f7. The rook on g1 has kept the g-file closed behind the g4 pawn. And the bishop on f4 can reach d6 in one move. Every piece was placed during the previous six moves, each one with a threat. The sacrifices on moves 18 to 22 are possible only because those pieces are already standing around the black king. Black's extra material, by contrast, is all on the queenside or on White's back rank, far from where the game is being decided.</p>
+<p>Teaching pointer. Kasparov, paraphrased, remarked that if Anderssen had chosen one of the simpler wins, chess would have lost one of its crown jewels. A teaching pointer for your own games: the simplest win is usually best, but Anderssen's line shows how far development can outweigh material.</p>
+<p>Move 19, White.</p>
+<p>Conceptual overview. The quiet move that blocks a defender. The black queen on b2 can still come back along the long diagonal to g7, or to f6. A pawn on e5 would block that diagonal.</p>
+<p>Candidates. Hint: one pawn move blocks the diagonal, offers the second rook, and creates a mating threat.</p>
+<p>The real move: the pawn to e5 (19.e5). It cuts the black queen off from the kingside. The documented threat: knight takes g7 with check, king to d8, and bishop to c7 is mate.</p>
+<p>Black's reply: queen takes a1, check (19...Qxa1+). Black takes the second rook.</p>
+<p>Move 20, White: king to e2 (20.Ke2). The king steps out of check.</p>
+<p>The record. This is where Kieseritzky's own account says he resigned. Other reports say Black played on, and that Anderssen may have announced the mate rather than playing it. The moves below are the version normally published.</p>
+<p>Black's reply: knight to a6 (20...Na6). The knight covers c7, where White was threatening mate.</p>
+<p>Opposition response: Black's other documented defence. The bishop could have gone to a6, letting the king run via c8 and b7, but the documented analysis shows White still winning, for instance with the knight check on c7 and the capture on a6 (20...Ba6 21.Nc7+ Kd8 22.Nxa6 Qxa2 23.Bc7+ Ke8 24.Nb4).</p>
+<p>Material count, before the finale. White has given up a bishop, both rooks and two pawns. White has: queen, bishop, two knights. Black has: queen, two rooks, two bishops, two knights. On the scoreboard Black is up by roughly a rook and a bishop. On the board, Black's king is surrounded.</p>
+<p>Move 21, White.</p>
+<p>Candidates. Hint: a knight capture with check.</p>
+<p>The real move: knight takes g7, check (21.Nxg7+). Black's reply: king to d8 (21...Kd8).</p>
+<p>Move 22, White. The final sacrifice.</p>
+<p>Conceptual overview. The decoy. The black knight on g8 guards e7. If it can be lured away, a bishop on e7 would be mate.</p>
+<p>Candidates. White could check with the knight. White could check with the queen. Hint: the queen goes to a square where the only legal capture is by the g8 knight.</p>
+<p>The real move: queen to f6, check (22.Qf6+). Black's reply: knight takes f6 (22...Nxf6).</p>
+<p>Move 23, White.</p>
+<p>Candidates. Hint: the e7 square is now unguarded.</p>
+<p>The real move: bishop to e7, checkmate (23.Be7#).</p>
+<p>Concept detected: the model mate. Every remaining white piece takes part: the bishop gives check, one knight covers c7 and e7, the other covers e8 and f8, and each escape square is covered exactly once. It is a classic example of a pure and model mate.</p>
+<p>Concepts detected across the stretch:</p>
+<ul><li>Passive sacrifice: the rook to g1, leaving the bishop.</li><li>Development with tempo: the h-pawn chasing the queen, the queen to f3 with double threats.</li><li>Counter-attack by the defender: Black's queen raid on b2 and a1.</li><li>Deflection: the bishop to d6.</li><li>Line-blocking: the pawn to e5.</li><li>Decoy: the queen sacrifice on f6.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>Material is only an advantage if your pieces can use it.</li><li>A queen alone cannot defend a king; it needs other pieces.</li><li>When your opponent grabs material, count their tempi, not just their points.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch runs to the end of the game as usually published. Remember the caveat: the last moves may have been announced rather than played.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Anderssen won, 1-0, either by resignation after the king to e2, according to Kieseritzky, or by the mate shown here, as usually published. The Austrian master Ernst Falkbeer gave it the name "The Immortal Game" in 1855.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>The Immortal Game, five best moves, in order.</p>
+<p>Quick board picture. King's Gambit. White's king is on f1, unable to castle. White's knight sits on f5, the bishop on b5 is attacked by a pawn. Black is a pawn up, with the queen on g5 and almost nothing else developed.</p>
+<p>Best move 1, at move 11, White.<br>
+Overview: the passive sacrifice.<br>
+Candidates: save the bishop, or develop. Hint: a rook move that supports the h-pawn's advance.<br>
+The real move: rook to g1 (11.Rg1). Black takes the bishop (11...cxb5), and the h-pawn chases the queen (12.h4 Qg6 13.h5 Qg5).</p>
+<p>Best move 2, at move 14, White.<br>
+Overview: the double threat from development.<br>
+The real move: queen to f3 (14.Qf3). Black retreats the knight to g8 (14...Ng8), and White develops with tempo (15.Bxf4 Qf6 16.Nc3 Bc5).</p>
+<p>Best move 3, at move 17, White.<br>
+Overview: answer a threat with a bigger threat.<br>
+The real move: knight to d5 (17.Nd5). Black raids with the queen (17...Qxb2).</p>
+<p>Best move 4, at move 18, White.<br>
+Overview: deflection, offering both rooks.<br>
+Candidates: save a rook, or something bolder. Hint: a bishop move that cuts off f8.<br>
+The real move: bishop to d6 (18.Bd6). Black takes a rook (18...Bxg1), White blocks the long diagonal with the pawn to e5 (19.e5), Black takes the other rook with check (19...Qxa1+), the king steps to e2 (20.Ke2), and the knight covers c7 (20...Na6). Remember that the record may end here.</p>
+<p>Best move 5, at move 22, White.<br>
+Overview: the decoy.<br>
+Linking line: knight takes g7 with check (21.Nxg7+ Kd8).<br>
+The real move: queen to f6, check (22.Qf6+). After knight takes f6 (22...Nxf6), bishop to e7 is mate (23.Be7#).</p>
+<p>Result, kept for the end: Anderssen won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="10-kasparov-topalov-1999.html">Previous study</a></li><li><a href="12-anderssen-dufresne-1852.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

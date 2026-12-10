@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 4: The Immortal Zugzwang Game, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="03-rotlewi-rubinstein-1907.html">Previous study</a></li><li><a href="05-botvinnik-capablanca-1938.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 4: The Immortal Zugzwang Game</h1>
+<p>Friedrich Saemisch versus Aron Nimzowitsch, Copenhagen, 1923<br>
+Theme: outposts, the slow squeeze, a piece sacrifice for lasting bind, and zugzwang in the middlegame<br>
+Stretch covered: moves 11 to 25 (15 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Nimzowitsch collection (Nimzowitsch.pgn), cross-checked against the Wikipedia article "Immortal Zugzwang Game", which reproduces Nimzowitsch's own notes. Moves replayed with python-chess. Nimzowitsch's notes are paraphrased here, because the English wording is a translation whose copyright status is uncertain.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Copenhagen, March 1923. Black is Aron Nimzowitsch, born in Riga, who had settled in Denmark after the First World War. He was one of the founders of what came to be called hypermodern chess: the idea that you can control the centre from a distance, with pieces rather than pawns, and that restraint, blockade and prophylaxis matter as much as attack. He would set it all out in his book My System, published a few years later. He was famously prickly and proud, and he wrote about his own games with great relish.</p>
+<p>White is Friedrich Saemisch, a strong German master, deep in opening theory. Several opening lines still carry his name, including the Saemisch Variation of the King's Indian Defence. He was a serious, solid player at his peak in the 1920s.</p>
+<p>More on Nimzowitsch, because his ideas are this study's subject. He wrote that chess is less about direct attack than about restriction: first restrain the opponent's pawn moves, then blockade them, then destroy. He invented or popularised terms we still use, including prophylaxis, overprotection and the blockade. He had a sharp rivalry with Siegbert Tarrasch, the great classical teacher, and much of his writing is an argument with Tarrasch's dogmas about the centre. In 1923 he was at the height of his strength, and over the next few years he would win major tournaments including Dresden 1926 and Carlsbad 1929.</p>
+<p>On Saemisch: besides his opening work, he is often said to have suffered from severe time trouble in later life, to the point of losing a whole tournament on time. That is a later story and not documented for this game, so I mention it only as background.</p>
+<p>Psychology on the day. Nimzowitsch's own notes show his mindset: he describes his knight creeping towards c4 like a ghost, and he says later that he deliberately chose to switch his attention to the kingside rather than pile up queenside advantages. That is documented. What Saemisch felt is not documented; my inference is that his decisions show a player who felt uneasy about Black's pressure and tried to remove it piece by piece, spending time to do so.</p>
+<p>The opening, quickly. Saemisch opened with the queen's pawn to d4 (1.d4), Nimzowitsch the knight to f6 (1...Nf6). Pawn to c4 (2.c4), pawn to e6 (2...e6), knight to f3 (3.Nf3), pawn to b6 (3...b6). This is the Queen's Indian Defence. White fianchettoed with the pawn to g3 (4.g3) and Black put the bishop on b7 (4...Bb7). Bishop to g2 (5.Bg2), bishop to e7 (5...Be7), knight to c3 (6.Nc3), castling for Black (6...O-O), castling for White (7.O-O), and then the pawn to d5 (7...d5).</p>
+<p>White's knight jumped forward to e5 (8.Ne5), and Black shored up with the pawn to c6 (8...c6). Nimzowitsch noted that this simply makes the position safe. White exchanged on d5 (9.cxd5) and Black recaptured with the c-pawn (9...cxd5), so the c-file was opened. White's bishop came to f4 (10.Bf4), and Black played the pawn to a6 (10...a6). Nimzowitsch explained this: he wanted to follow with the pawn to b5, to control the square c4 as an outpost for his pieces.</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 10th move, the pawn to a6. White to play move 11.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1, castled.</li><li>Queen on d1.</li><li>Rooks on a1 and f1.</li><li>Bishops on g2 and f4.</li><li>Knights on c3 and e5.</li><li>Pawns on a2, b2, d4, e2, f2, g3 and h2. Seven pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8, castled.</li><li>Queen on d8.</li><li>Rooks on a8 and f8.</li><li>Bishops on b7 and e7.</li><li>Knights on f6 and b8. The b8 knight is still at home.</li><li>Pawns on a6, b6, d5, e6, f7, g7 and h7. Seven pawns.</li></ul>
+<p>Material is level.</p>
+<p>Pawn structure. The c-file is open. Each side has a d-pawn: White's on d4, Black's on d5. Those two pawns block each other. White's bishop on g2 is staring at the d5 pawn, which is solidly defended by the e6 pawn.</p>
+<p>Key squares. The square c4 is a hole in White's camp, because White no longer has a c-pawn or a pawn that can easily attack c4 except b3. A Black knight on c4 would be very strong. Similarly c5 is a potential square for White, but Black's b6 pawn covers it.</p>
+<p>King safety. Both kings are safe for now.</p>
+<p>Plans for White: use the open c-file, keep the strong knight on e5, and press on d5.</p>
+<p>Plans for Black: play the pawn to b5, then bring the knight from b8 to c6 and towards c4, the outpost. Later, perhaps, use the f-pawn and kingside pieces.</p>
+<p>Plan health check. Both plans are healthy. Black's plan is a little slower but more strategic; White's is more direct.</p>
+<p>Conceptual overview of the outpost idea, since it drives Black's first plan. An outpost is a square in or near enemy territory that no enemy pawn can attack. A piece standing on such a square, especially a knight, can only be driven away by enemy pieces, which usually means giving up a bishop or knight for it. Here, c4 is close to an outpost for Black: White's b-pawn could reach b3 to attack it, but that would weaken c3. Nimzowitsch's plan is organised in three steps: the pawn to a6 to prepare b5; the pawn to b5 to control c4; then a knight route to c4, through c6 and a5, or through d7 and b6.</p>
+<p>White's counter-idea is direct: use the open c-file and the strong knight on e5 to make threats before the black knight arrives.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 11, White.</p>
+<p>The real move: rook to c1 (11.Rc1). White takes the open file.</p>
+<p>Black's reply: the pawn to b5 (11...b5), covering c4.</p>
+<p>Move 12, White.</p>
+<p>Candidates. Hint: the queen wants to be on the same side as the c-file and to look at b5 and d5.</p>
+<p>The real move: queen to b3 (12.Qb3). It attacks the b5 pawn, which the a6 pawn defends, and it presses on d5 along the diagonal.</p>
+<p>Black's reply: knight to c6 (12...Nc6). Nimzowitsch called this knight a ghost, creeping silently towards c4.</p>
+<p>Move 13, White. Pivotal.</p>
+<p>Conceptual overview. Exchanging a strong piece for an annoying one. White's knight on e5 is very well placed. Black's knight on c6 is heading to an outpost. Should White trade them?</p>
+<p>Candidates. White could keep the tension. White could take on c6. Hint: Nimzowitsch wrote that Saemisch gave up two tempi just to get rid of the ghost.</p>
+<p>The real move: knight takes c6 (13.Nxc6). Black's reply: bishop takes c6 (13...Bxc6).</p>
+<p>Teaching pointer. Nimzowitsch's point: White's knight took two moves to reach e5, and Black's knight was barely developed. Trading them gives Black back the time.</p>
+<p>Plan health after the exchange. Black's outpost plan has been interrupted; the ghost knight is gone. But Black has a new asset: the bishop on c6, which supports b5 and later d5 and can travel to b5 or elsewhere. White has spent two tempi trading a well-placed knight. That leaves White with fewer active pieces and a slightly vague plan.</p>
+<p>Move 14, White.</p>
+<p>Candidates. Hint: White plays a quiet kingside pawn move, giving the king air.</p>
+<p>The real move: the pawn to h3 (14.h3). Annotators give this a dubious mark: it is slow.</p>
+<p>Black's reply: queen to d7 (14...Qd7). Black connects rooks and eyes the light squares, including h3.</p>
+<p>Move 15, White: king to h2 (15.Kh2). White guards h3 with the king.</p>
+<p>Black's reply: knight to h5 (15...Nh5). The knight attacks the f4 bishop. Nimzowitsch noted that he could have built up more on the queenside with a second knight heading to c4, but he chose instead to turn to the kingside.</p>
+<p>Concept detected: switching flanks. Having fixed the queenside, Black opens a second front.</p>
+<p>Why switch? The queenside is now fixed. White cannot easily open lines there, and Black's pawns on a6 and b5 hold c4 securely. When one side has a solid advantage on one wing but cannot immediately make progress there, it often pays to open a second front, so that the defender is stretched across the board. Nimzowitsch could have piled up on the queenside, as he noted himself. He judged that White's king, after the pawn to h3 and the king to h2, had lost some of its cover, and that a kingside push with the f-pawn would create a second weakness.</p>
+<p>Opposition response. White's reply, retreating the bishop to d2, keeps the bishop alive but also blocks the d-file and takes the d2 square away from the queen and knight. White is defending, not counter-attacking.</p>
+<p>Move 16, White.</p>
+<p>Candidates. Hint: the bishop is attacked; where can it go and still be useful?</p>
+<p>The real move: bishop to d2 (16.Bd2). Black's reply: the pawn to f5 (16...f5).</p>
+<p>Plan health. Black's pawn on f5 gives the h5 knight support for ideas such as knight to f6 and e4 later, and the f-file may open. White's plan on the c-file has stalled; the rook on c1 has nothing to hit.</p>
+<p>Move 17, White: queen to d1 (17.Qd1). White wants to bring the queen back to defend the kingside, or to hit the h5 knight.</p>
+<p>Plan health check at this midpoint. White's queen has gone from d1 to b3 and back to d1, which tells its own story: White's plans on the queenside have run out, and the queen is returning to defend. Black's pieces, by contrast, have each moved with purpose. Count the tempi spent by White's queen: two moves to end up exactly where it started. Teaching pointer: when you find yourself moving a piece back to its original square, it is time to ask whether your earlier plan was right.</p>
+<p>Move 17, Black. Pivotal.</p>
+<p>Conceptual overview. Gaining space with a pawn to drive away a defender.</p>
+<p>Candidates. Black could defend the h5 knight. Black could push on the queenside. Hint: Nimzowitsch marked this move with an exclamation mark; it drives a white piece to a bad square.</p>
+<p>The real move: the pawn to b4 (17...b4). It attacks the c3 knight.</p>
+<p>Move 18, White: knight to b1 (18.Nb1). The knight retreats to the back rank, and look at it: it blocks the rook on a1.</p>
+<p>Candidates White had instead: the knight to a4, the knight to e2. Hint: on a4 the knight would be attacked by the bishop on c6, and on e2 it would block the bishop on d2 and the queen's view of the kingside. Each retreat has a cost, and Saemisch chose b1, which keeps the e2 square free for other uses but buries the knight and the a1 rook. Teaching pointer: a pawn advance that drives a piece to a bad square can be as strong as winning material.</p>
+<p>Black's reply: bishop to b5 (18...Bb5). The light-squared bishop takes up an active diagonal, from b5 to f1 and towards e2 and d3.</p>
+<p>Move 19, White: rook to g1 (19.Rg1). White prepares to defend the kingside, but notice the rook leaves the f-file.</p>
+<p>Black's reply: bishop to d6 (19...Bd6). Both black bishops are now aimed at the kingside: one at g3, the other along the light squares.</p>
+<p>Move 20, White. Pivotal.</p>
+<p>Conceptual overview. The central counter-strike. When cramped, a player will often try to break in the centre to free the position and create counter-threats.</p>
+<p>Candidates. Hint: White's knight on b1 and rook on a1 are stuck. White wants to open lines and perhaps attack the h5 knight with the queen.</p>
+<p>The real move: the pawn to e4 (20.e4). It attacks f5, and if the f-file pawns are exchanged, White's queen on d1 will hit the h5 knight. Annotators mark this as a mistake, and Nimzowitsch shows why.</p>
+<p>Plan health for White before this move. White's position had become passive: knight on b1, rook on a1 blocked, bishop on d2 tied to the knight, and Black's pieces closing in. A central break was White's best practical try to change the course of the game. It is a classic diversionary central counter-attack: hit the centre so the opponent has to deal with it instead of pursuing the attack. Saemisch also had a concrete point: if Black's f-pawn takes on e4, White's queen on d1 can take the h5 knight.</p>
+<p>Move 20, Black. The most important moment.</p>
+<p>Conceptual overview. Piece sacrifice for a positional bind. Not a sacrifice for mate. A sacrifice for permanent pressure.</p>
+<p>Candidates. Black could take on e4, or defend the knight on h5 with the queen or a pawn, or simply move the knight. Hint: Nimzowitsch explained the move as a sober calculation: two pawns, the seventh rank, and an enemy queenside that cannot get its pieces out, all for a single piece.</p>
+<p>The real move: the pawn takes e4 (20...fxe4). Black lets the knight go.</p>
+<p>Move 21, White: queen takes h5 (21.Qxh5). White wins the piece.</p>
+<p>Black's reply: rook takes f2 (21...Rxf2). The rook lands on White's second rank, which is Black's seventh, attacking the bishop on d2 and pressing against the bishop on g2 and the king.</p>
+<p>Plan health, now very important. White is a piece up. But look at White's queenside. The knight on b1 cannot move without leaving the bishop on d2 undefended, and the rook on a1 is blocked by the knight. White has a lot of extra wood and almost no moves with it.</p>
+<p>Let me list White's pieces and what they can do. The king on h2: boxed in by its own pawns and by the black rook on f2. The queen on h5: active, but a single piece. The rook on c1: on the c-file with nothing to attack. The rook on g1: guarding g2. The bishop on g2: blocked by Black's pawn on e4 and pressed by the rook on f2. The bishop on d2: attacked by the rook on f2 and defended only by the knight on b1. The knight on b1: cannot move without abandoning the bishop. Seven pieces, most of them frozen.</p>
+<p>Black's pieces: two rooks heading for the f-file and seventh rank, two bishops raking the board, a queen ready to support. Black has given a knight for two pawns and total activity. Nimzowitsch's sober calculation looks entirely correct.</p>
+<p>Move 22, White.</p>
+<p>Candidates. Hint: the queen wants to defend the kingside.</p>
+<p>The real move: queen to g5 (22.Qg5). Annotators mark this as an error.</p>
+<p>Black's reply: rook to f8 (22...Raf8). Both black rooks are now on the f-file.</p>
+<p>Move 23, White: king to h1 (23.Kh1). Black's reply: rook to f5 (23...R8f5), driving the queen.</p>
+<p>Move 24, White: queen to e3 (24.Qe3). The queen covers the kingside and e-file.</p>
+<p>Black's reply: bishop to d3 (24...Bd3). The bishop takes a dominant square, cutting the white position in two and fixing the e2 square.</p>
+<p>Move 25, White: rook to e1 (25.Rce1). White unties the rooks as best it can.</p>
+<p>Move 25, Black. The final, famous moment.</p>
+<p>Conceptual overview. Zugzwang. In German, the word means compulsion to move. Normally having the move is an advantage. In zugzwang, any move a player makes worsens the position, and the player would rather pass. Zugzwang is common in endgames, very rare in the middlegame with many pieces on the board.</p>
+<p>Candidates. Black could keep attacking, perhaps with a rook move. Or Black could make a quiet move. Hint: ask what White could do if it were White's move. Every White piece is tied to a defensive duty.</p>
+<p>The real move: the pawn to h6 (25...h6). A quiet waiting move. According to Nimzowitsch, White now has no useful move left; for instance, if White's king goes back to h2 or the g-pawn advances, Black plays the rook from f5 to f3, and Black can keep making king waiting moves until White has to self-destruct.</p>
+<p>A caveat, honestly flagged: whether this final position is true zugzwang has been disputed. Nimzowitsch presented it as zugzwang, and the name has stuck. Some later writers, including Andrew Soltis and Wolfgang Heidenfeld, argued that White still has moves and is simply lost, so the position is not a pure zugzwang in the strict sense. Either way, the practical point stands: White has no useful move, and every try makes the position worse.</p>
+<p>How was the zugzwang organised? Step by step. First, the pawn to b4 drove White's knight to b1, burying the queenside. Second, the piece sacrifice won two pawns and planted the rook on f2. Third, the doubling of rooks on the f-file and the bishop on d3 took away squares from the white queen, rooks and king. Finally, the quiet pawn move hands the move back to White. Every step removed one of White's possible moves.</p>
+<p>Concepts detected in this stretch:</p>
+<ul><li>Outpost: Black targeted c4 with a6, b5 and the knight manoeuvre.</li><li>Space-gaining pawn push: the pawn to b4 drove the knight to a terrible square.</li><li>Positional piece sacrifice: the pawn takes e4, gaining two pawns, the seventh rank and a paralysed white queenside.</li><li>Domination: the bishop on d3 and rooks on the f-file restrict everything.</li><li>Zugzwang: the final quiet move.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>A piece that cannot move is not really worth its full value.</li><li>Before sacrificing, count what you get in mobility and activity, not just pawns.</li><li>When your opponent is tied up, a waiting move can be stronger than a threat.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch closes with Black's 25th move. What followed is in the closing section.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>Saemisch resigned after the pawn to h6. Nimzowitsch won, 0-1. The game has been called the Immortal Zugzwang Game ever since.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Saemisch versus Nimzowitsch, five best moves, in order.</p>
+<p>Quick board picture. Queen's Indian Defence, both sides castled short. The c-file is open. White's knight sits on e5. Black's target is the c4 square, for a knight outpost.</p>
+<p>Linking line: White's rook takes the c-file (11.Rc1), Black covers c4 with the pawn to b5 (11...b5), and White's queen comes to b3 (12.Qb3).</p>
+<p>Best move 1, at move 12, Black.<br>
+Overview: heading for the outpost.<br>
+The real move: knight to c6 (12...Nc6). Nimzowitsch called it a ghost. White trades it off at once (13.Nxc6 Bxc6).</p>
+<p>Linking line: White plays the pawn to h3 and the king to h2 (14.h3 Qd7 15.Kh2), and Black's knight goes to h5 (15...Nh5). The bishop retreats (16.Bd2), Black plays the pawn to f5 (16...f5), and the queen goes to d1 (17.Qd1).</p>
+<p>Best move 2, at move 17, Black.<br>
+Overview: gain space to drive away a defender.<br>
+The real move: the pawn to b4 (17...b4). The knight retreats to b1 and buries itself (18.Nb1).</p>
+<p>Best move 3, at move 18, Black.<br>
+Overview: aim the bishop at the weakened light squares.<br>
+The real move: bishop to b5 (18...Bb5). White's rook goes to g1 (19.Rg1), the other black bishop to d6 (19...Bd6), and White strikes in the centre with the pawn to e4 (20.e4).</p>
+<p>Best move 4, at move 20, Black.<br>
+Overview: a piece sacrifice for a permanent bind.<br>
+Candidates: save the knight, or take on e4. Hint: two pawns, the seventh rank and a paralysed queenside.<br>
+The real move: pawn takes e4 (20...fxe4). White takes the knight, queen takes h5 (21.Qxh5), Black's rook enters on f2 (21...Rxf2).</p>
+<p>Linking line: White's queen goes to g5 and Black doubles on the f-file (22.Qg5 Raf8), the king steps to h1 (23.Kh1 R8f5), the queen retreats to e3 (24.Qe3), Black's bishop lands on d3 (24...Bd3), and White's rook goes to e1 (25.Rce1).</p>
+<p>Best move 5, at move 25, Black.<br>
+Overview: zugzwang.<br>
+Candidates: another threat, or a quiet move. Hint: what can White actually do if it is White's turn?<br>
+The real move: the pawn to h6 (25...h6).</p>
+<p>Result, kept for the end: Nimzowitsch won, 0-1.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="03-rotlewi-rubinstein-1907.html">Previous study</a></li><li><a href="05-botvinnik-capablanca-1938.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

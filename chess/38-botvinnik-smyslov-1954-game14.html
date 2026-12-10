@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 38: The Queen Against the Pieces, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="37-geller-euwe-1953.html">Previous study</a></li><li><a href="39-karpov-kasparov-1985-game16.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 38: The Queen Against the Pieces</h1>
+<p>Mikhail Botvinnik versus Vasily Smyslov, World Championship match, Moscow, 1954, game 14<br>
+Theme: the King's Indian Defence, a piece for pawns in the opening, the long diagonal, the queen given up for rook and bishops, discovered checks, coordinating minor pieces against a queen, and the exposed king<br>
+Stretch covered: moves 16 to 33 (18 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Botvinnik collection (Botvinnik.pgn), World Championship 1954, game 14, replayed move by move with python-chess and listed as verified in our research catalogue. Background facts come from the Wikipedia articles on Mikhail Botvinnik and Vasily Smyslov and the "List of chess games". No annotations are quoted; Wikipedia's descriptions are paraphrased and attributed. All other assessments are mine from the notation, with no engine analysis. Anything about the players' minds that is not documented is marked as inference.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last. Material changes hands many times in this stretch, so I will give you a count after each big exchange.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Moscow, 1954. The world champion, Mikhail Botvinnik, is defending his title for the first time since winning it in 1948. His challenger is Vasily Smyslov, who won the right to play by winning the Candidates Tournament at Zurich in 1953, the tournament you visited in Study 37. The match is over twenty-four games; if it is drawn, the champion keeps his title.</p>
+<p>The players. Mikhail Botvinnik you met in Studies 5 and 27. His Wikipedia article says he was born on 17 August 1911 in Kuokkala, then in the Grand Duchy of Finland, and describes him as the patriarch of the Soviet chess school, revered for his analytical approach. He was world champion three times between 1948 and 1963.</p>
+<p>Vasily Smyslov was born in Moscow on 24 March 1921, according to his Wikipedia article, and became interested in chess at six; his father, also called Vasily, had played chess for his technical institute in St. Petersburg. Smyslov was a Candidate for the world championship eight times, from 1948 to 1985, and was the seventh world champion, from 1957 to 1958. He was also, the article says, an accomplished baritone singer, who decided on a chess career only after a failed audition at the Bolshoi Theatre in 1950. The article records, in paraphrase, that he wrote of seeking harmony on the chessboard as in music, with each piece helping the others. Keep that idea of harmony in mind: this study is about pieces helping each other. He died in Moscow on 27 March 2010.</p>
+<p>Why this game. The "List of chess games" includes it and describes it, in paraphrase, as a game in which Smyslov gave up his queen for minor pieces and then coordinated his pieces superbly. We will count exactly what was given for what, move by move, because the counting itself is instructive.</p>
+<p>How to listen to this study. The game starts with a burst of tactics in the opening, so that by move 16 the material is already unbalanced. Then comes a second burst, from moves 21 to 25, with three checks and four captures. After that, a quieter phase begins, in which a queen fights a team of pieces. For each phase, ask: which pieces are working together, and which are working alone?</p>
+<p>Psychology. Documented: the match was for the world title, and Smyslov was the challenger. Inference: Smyslov's choice of the sharp King's Indian, and his readiness to give material in the opening, show that he wanted to fight rather than wait. Botvinnik, an expert on the opening, accepted the challenge.</p>
+<p>Here is the opening, at medium length.</p>
+<p>Botvinnik opened with the pawn to d4 (1.d4), and Smyslov replied with the knight to f6 (1...Nf6). White played the pawn to c4 (2.c4), and Black the pawn to g6 (2...g6), preparing to fianchetto. White fianchettoed first with the pawn to g3 (3.g3), Black's bishop came to g7 (3...Bg7), and White's bishop to g2 (4.Bg2). Black castled (4...O-O). White's knight came to c3 (5.Nc3), and Black played the pawn to d6 (5...d6): the King's Indian Defence. White's other knight came to f3 (6.Nf3), Black's knight to d7 (6...Nbd7), and White castled (7.O-O). Black struck with the pawn to e5 (7...e5), and White played the pawn to e4 (8.e4). Black supported d5 with the pawn to c6 (8...c6), and White's bishop came to e3 (9.Be3).</p>
+<p>Then the tactics began. Black's knight jumped to g4 (9...Ng4), attacking the bishop on e3. The bishop went to g5 (10.Bg5), and Black's queen came to b6 (10...Qb6), attacking the pawns on b2 and d4. White attacked the knight on g4 with the pawn to h3 (11.h3), and Black, instead of moving the knight, took the d4 pawn (11...exd4), attacking White's knight on c3. White's knight jumped to a4 (12.Na4), attacking the queen, and the queen moved to a6 (12...Qa6), from where it attacks the knight on a4 and the pawn on c4.</p>
+<p>White took the knight on g4 (13.hxg4). Black played the pawn to b5 (13...b5), attacking the knight on a4 a second time and the c4 pawn. White's knight from f3 took the d4 pawn (14.Nxd4), and Black's b-pawn took the knight on a4 (14...bxa4). White's knight then took the c6 pawn (15.Nxc6), and Black's queen took it (15...Qxc6).</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 15th move, queen takes c6. White to play move 16.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1, castled.</li><li>Queen on d1.</li><li>Rooks on a1 and f1.</li><li>Two bishops: on g2, a light-squared bishop on the long diagonal, and on g5, a dark-squared bishop.</li><li>No knights.</li><li>Pawns on a2, b2, c4, e4, f2, g3 and g4. Seven pawns, two of them doubled on the g-file.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8, castled.</li><li>Queen on c6.</li><li>Rooks on a8 and f8.</li><li>Two bishops: on c8, a light-squared bishop at home, and on g7, a dark-squared bishop on the long diagonal.</li><li>One knight, on d7.</li><li>Pawns on a4, a7, d6, f7, g6 and h7. Six pawns, two of them doubled on the a-file.</li></ul>
+<p>Material: Black has a knight more; White has a pawn more. So Black is ahead, a piece for a pawn.</p>
+<p>The long diagonals. This is the key to the position. White's bishop on g2 looks along the diagonal g2, f3, e4. At the moment White's own pawn on e4 blocks it. Beyond e4 lie d5, c6, where Black's queen stands, b7 and a8, where Black's rook stands. Black's bishop on g7 looks along the other long diagonal, through f6, e5, d4 and c3, to b2, a White pawn.</p>
+<p>The kings. White's king on g1 has pawns on f2 and g3, a doubled pawn on g4, and no h-pawn. Black's king on g8 has pawns on f7, g6 and h7 and the bishop on g7.</p>
+<p>The weak points. White's c4 pawn is attacked by Black's queen down the c-file, through the empty c5 square, and it is defended by nothing. Black's a4 pawn is far advanced but isolated. Black's rook on a8 and queen on c6 both stand on White's g2 bishop's diagonal, behind the e4 pawn.</p>
+<p>Plans for White: open the long diagonal with the pawn to e5, hitting the queen and the rook on a8, and win material back.</p>
+<p>Plans for Black: keep the extra piece, develop the bishop on c8, and use the g7 bishop's diagonal towards b2.</p>
+<p>Plan health check. White's plan is fast and forcing. Black's is healthy only if Black can survive the opening of the long diagonal.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 16, White. Pivotal.</p>
+<p>Conceptual overview. One pawn move opens the long diagonal from g2 to a8.</p>
+<p>Candidates. White could defend c4 with the queen to e2. White could play the rook to c1. White could push the pawn to e5. Hint: on e5, the pawn attacks d6, and the bishop on g2 suddenly sees all the way to c6. What stands on c6, and what stands behind it?</p>
+<p>The real move: the pawn to e5 (16.e5). The diagonal opens. White's bishop attacks Black's queen on c6, and behind it, the rook on a8.</p>
+<p>Black's reply: queen takes c4 (16...Qxc4). The queen leaves the diagonal and takes the c4 pawn. But the rook on a8 is now exposed.</p>
+<p>Candidates Black had at move 16. The queen had to leave the diagonal or be defended. Black could move it to b6, b5 or c5, or take the c4 pawn. In every case, the rook on a8 would be left behind on the open diagonal. Inference: Smyslov accepted that the rook would fall, and chose the queen move that at least won a pawn and kept the queen active on the c-file.</p>
+<p>Move 17, White: bishop takes a8 (17.Bxa8). White's bishop takes the rook.</p>
+<p>Black's reply: knight takes e5 (17...Nxe5). Black's knight takes the e5 pawn. For now the knight blocks Black's own bishop on g7 from seeing further along the long diagonal.</p>
+<p>The position in words. White's bishop on a8 is in the corner, deep in Black's camp. Black's bishop on c8 can come to b7 to challenge it. Black's knight on e5 is centralised and can jump to f3, with check, or to d3.</p>
+<p>Material now. White: queen, two rooks, two bishops and five pawns, on a2, b2, f2, g3 and g4. Black: queen, one rook, two bishops, a knight and six pawns, on a4, a7, d6, f7, g6 and h7. White has a rook against a knight, the exchange, but Black has one extra pawn.</p>
+<p>Move 18, White: rook to c1 (18.Rc1). The rook attacks Black's queen on c4 along the c-file.</p>
+<p>Black's reply: queen to b4 (18...Qb4). The queen moves to b4, attacking the b2 pawn.</p>
+<p>Move 19, White: the pawn to a3 (19.a3). The pawn attacks the queen.</p>
+<p>Black's reply: queen takes b2 (19...Qxb2). The queen escapes by taking the b2 pawn. Now Black's queen stands on b2, on the long dark diagonal, and Black's bishop on g7 is behind the knight on e5 on that same diagonal.</p>
+<p>Move 20, White: queen takes a4 (20.Qxa4). White's queen takes the a4 pawn. From a4 the queen looks along the a-file to a7, and along the fourth rank.</p>
+<p>Material now. White: queen, two rooks, two bishops and four pawns, on a3, f2, g3 and g4. Black: queen, one rook, two bishops, a knight and five pawns, on a7, d6, f7, g6 and h7. White still has the exchange; Black still has one pawn more.</p>
+<p>Black's reply: bishop to b7 (20...Bb7). Black's bishop develops, attacking White's bishop on a8. White's bishop on a8 is defended by nothing.</p>
+<p>Opposition counter-attack check. White's pieces: the queen on a4, rooks on c1 and f1, bishops on a8 and g5. The rook on c1 can go to b1 to attack Black's queen on b2. Black's pieces: queen on b2, bishops on b7 and g7, knight on e5. Both sides have threats. The side that moves with tempo wins this phase.</p>
+<p>Move 21, White: rook to b1 (21.Rb1). The rook attacks Black's queen on b2.</p>
+<p>Move 21, Black. Pivotal.</p>
+<p>Conceptual overview. Black's queen is attacked. White's bishop on a8 is attacked by Black's bishop on b7. White's bishop on g5 is defended by nothing; the knight on e5 could reach it via f3. White's king on g1 has only pawns near it.</p>
+<p>Candidates. Black could move the queen to a safe square. Black could take the bishop on a8 first. Black could give check with the knight on f3. Hint: from f3 the knight checks the king on g1 and also attacks the bishop on g5. After the king moves, what will happen on the long diagonal from a8 to h1 if Black's bishop takes on a8, and then the knight moves again?</p>
+<p>The real move: knight to f3, check (21...Nf3+). Black leaves the queen hanging.</p>
+<p>Move 22, White: king to h1 (22.Kh1). The king goes to the corner. On h1 it stands at the end of the long diagonal from a8.</p>
+<p>White's king had two squares, h1 and g2. The h2 square is covered by the knight on f3. Botvinnik chose h1. Inference, since nothing about his reasons is documented: on g2 the king would have attacked the knight but would have stood on the same long diagonal, in front of the bishop that was about to arrive on a8. Either way, the long diagonal was dangerous.</p>
+<p>Black's reply: bishop takes a8 (22...Bxa8). Black's bishop takes White's bishop on a8. Now Black's bishop on a8 looks down the diagonal, a8, b7, c6, d5, e4, to f3, where Black's own knight stands, and beyond, g2 and White's king on h1.</p>
+<p>Move 23, White: rook takes b2 (23.Rxb2). White's rook takes Black's queen.</p>
+<p>Black's reply: knight takes g5, discovered check (23...Nxg5+). The knight leaves f3, taking White's bishop on g5, and uncovers the bishop on a8, which now gives check along the long diagonal to h1.</p>
+<p>Concept detected: the discovered check. A piece moves out of another piece's line, and the piece behind gives check. The moving piece can capture something, here a bishop. How was it organised? The knight went to f3 with check, and the bishop recaptured on a8 to put itself behind the knight. How was it enabled? White's king had gone to h1, the end of the diagonal. How was it executed? Two moves, with the queen left to be taken in between.</p>
+<p>Move 24, White: king to h2 (24.Kh2). The king steps out of the diagonal.</p>
+<p>Black's reply: knight to f3, check (24...Nf3+). The knight jumps back to f3 and gives check directly to the king on h2.</p>
+<p>Move 25, White: king to h3 (25.Kh3). The king steps up.</p>
+<p>Black's reply: bishop takes b2 (25...Bxb2). Black's bishop on g7, whose diagonal is now clear through f6, e5, d4 and c3, takes White's rook on b2.</p>
+<p>Material now. Count carefully. White: queen, one rook, on f1, and four pawns, on a3, f2, g3 and g4. Black: one rook, on f8, two bishops, on a8 and b2, a knight, on f3, and five pawns, on a7, d6, f7, g6 and h7.</p>
+<p>In the sequence from move 21 to move 25, Black gave up the queen and took White's bishop on a8, White's bishop on g5 and White's rook on b2. The "List of chess games" describes the game, in paraphrase, as a queen sacrifice for three minor pieces. If you count from move 16, when White's bishop took Black's rook, you will see why both descriptions are reasonable ways of adding up a long exchange.</p>
+<p>Plan health after move 25. White: a queen, which is strong alone, and a rook still at home on f1. White's king is on h3, in the open. White's a-pawn is passed. Black: a rook and three minor pieces, all active: the knight on f3 next to White's king, the bishop on a8 on the long light diagonal, the bishop on b2 on the long dark diagonal. Black's king is safe. Inference: Black's pieces work as a team; White's queen and rook are separated.</p>
+<p>Move 26, White: queen takes a7 (26.Qxa7). White's queen takes the a7 pawn, creating a passed a-pawn with no Black pawn to stop it.</p>
+<p>Black's reply: bishop to e4 (26...Be4). The bishop comes from a8 to e4. On e4 the bishop protects the knight on f3 and covers the diagonal from b1 to h7, so White's queen cannot use that diagonal.</p>
+<p>Concept detected: the passed pawn as counter-play. White's queen took a7 so that White's a-pawn would have no Black pawn in front of it or beside it. A passed pawn supported by a queen is White's best practical chance, because Black's pieces are all on the kingside and in the centre. How was it organised? By the queen's trip from a4 to a7. How was it enabled? By the earlier exchanges, which had left Black with a single queenside pawn, on a7. How was it executed? By capturing the last Black queenside pawn.</p>
+<p>Move 27, White: the pawn to a4 (27.a4). The passed a-pawn starts to run.</p>
+<p>Black's reply: king to g7 (27...Kg7). Black's king steps off the back rank, so that no queen check on the eighth rank can bother it, and from g7 it also defends the rook on f8.</p>
+<p>Move 28, White: rook to d1 (28.Rd1). White's rook comes to the open d-file and attacks Black's d6 pawn.</p>
+<p>Black's reply: bishop to e5 (28...Be5). The bishop from b2 returns to e5, where it defends d6 and guards the kingside.</p>
+<p>Move 29, White: queen to e7 (29.Qe7). White's queen attacks the bishop on e5 and the d6 pawn, and also eyes f7 and f8.</p>
+<p>Black's reply: rook to c8 (29...Rc8). The rook leaves f8 and takes the open c-file, heading for White's second rank.</p>
+<p>Opposition counter-attack check. White's threats: the a-pawn's advance, and the queen and rook against d6 and e5. Black's threats: the rook to c2 or c3, the knight checks, and the bishops around White's king. Black's threats are closer to a king.</p>
+<p>Move 30, White: the pawn to a5 (30.a5). The a-pawn advances again.</p>
+<p>Black's reply: rook to c2 (30...Rc2). Black's rook reaches White's second rank and attacks the f2 pawn.</p>
+<p>Plan health after move 30. White: the a-pawn on a5 is three squares from queening, supported by nothing but the queen. The rook on d1 attacks d6 but is far from the king. White's king on h3 is surrounded by Black's knight on f3 and bishop on e4. Black: the rook on c2 attacks f2, the knight and bishops cover the squares around White's king, and Black's king on g7 is safe. Black's plan is the healthier one: Black's pieces are attacking, while White's queen is chasing pawns.</p>
+<p>Move 31, White: king to g2 (31.Kg2). The king steps to g2, attacking the knight on f3 and protecting f2.</p>
+<p>Black's reply: knight to d4, discovered check (31...Nd4+). The knight leaves f3 for d4, and the bishop on e4 gives check along the diagonal e4, f3, g2.</p>
+<p>Move 32, White: king to f1 (32.Kf1). The king steps away from the check.</p>
+<p>Black's reply: bishop to f3 (32...Bf3). The bishop attacks White's rook on d1 along the diagonal f3, e2, d1, and it takes the e2 and g2 squares from White's king.</p>
+<p>Move 33, White: rook to b1 (33.Rb1). The rook escapes.</p>
+<p>Black's reply: knight to c6 (33...Nc6). The knight attacks White's queen on e7 and the a5 pawn at the same time.</p>
+<p>Look at the final position. White: queen on e7, rook on b1, king on f1, pawns on a5, f2, g3 and g4. Black: king on g7, rook on c2, bishops on e5 and f3, knight on c6, pawns on d6, f7, g6 and h7. White's queen is attacked by the knight. White's king on f1 is surrounded by Black's rook on the second rank and the bishop on f3, which covers e2, g2 and the long diagonal.</p>
+<p>Concepts detected over the stretch:</p>
+<ul><li>Opening a long diagonal with a pawn move.</li><li>The piece for pawns.</li><li>The queen left hanging for a sequence of checks.</li><li>The discovered check, twice.</li><li>Coordination: minor pieces working together against a queen.</li><li>The exposed king.</li><li>The passed a-pawn as a counter-chance.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>Count material after every exchange; long sequences change the balance several times.</li><li>When your queen is attacked, look for checks first; a check can make the attack on your queen irrelevant.</li><li>Minor pieces that protect each other and cover squares around a king can outweigh a queen.</li><li>A king walking up the board is a target for discovered checks.</li><li>Harmony, in Smyslov's sense: each piece should help the others.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after Black's 33rd move, the knight to c6. Black's knight attacks White's queen on e7 and White's pawn on a5. White has a queen, a rook and four pawns. Black has a rook, two bishops, a knight and four pawns.</p>
+<p>Look back over the stretch. At move 16 Black was a piece up. At move 17 White was the exchange up. At move 23 White had a queen against Black's rook and minor pieces. By move 33 the count on paper was roughly level, but every Black piece was working and protecting another, while White's queen worked alone. That is the harmony Smyslov wrote about, seen from the board.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>The record ends after Black's 33rd move with a win for Smyslov, 0-1: Botvinnik resigned. Inference: White's queen had to move, the a5 pawn would fall, and Black's pieces around White's king were too strong.</p>
+<p>The match. Our research notes, from the Wikipedia articles, record that the 1954 match ended level, 12 to 12, so Botvinnik kept his title. Smyslov won it from him in a rematch in 1957, and Botvinnik took it back in 1958.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Botvinnik versus Smyslov, World Championship 1954, game 14, five best moves, in order.</p>
+<p>Quick board picture. King's Indian. Black is a piece up for a pawn, but White's bishop on g2 is behind the e4 pawn, aiming at the queen and rook.</p>
+<p>Best move 1, at move 16, White.<br>
+Overview: open the long diagonal.<br>
+The real move: the pawn to e5 (16.e5). The rook falls (16...Qxc4 17.Bxa8 Nxe5 18.Rc1 Qb4 19.a3 Qxb2 20.Qxa4 Bb7 21.Rb1).</p>
+<p>Best move 2, at move 21, Black.<br>
+Overview: check first.<br>
+The real move: knight to f3, check (21...Nf3+). The queen is left hanging (22.Kh1 Bxa8 23.Rxb2).</p>
+<p>Best move 3, at move 23, Black.<br>
+Overview: the discovered check.<br>
+The real move: knight takes g5, check (23...Nxg5+). The rook falls too (24.Kh2 Nf3+ 25.Kh3 Bxb2 26.Qxa7).</p>
+<p>Best move 4, at move 26, Black.<br>
+Overview: protect the knight, cover the diagonal.<br>
+The real move: bishop to e4 (26...Be4). Pieces gather (27.a4 Kg7 28.Rd1 Be5 29.Qe7 Rc8 30.a5 Rc2 31.Kg2).</p>
+<p>Best move 5, at move 31, Black.<br>
+Overview: the discovered check again.<br>
+The real move: knight to d4, check (31...Nd4+). The net closes (32.Kf1 Bf3 33.Rb1 Nc6).</p>
+<p>Result, kept for the end: Smyslov won, 0-1.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="37-geller-euwe-1953.html">Previous study</a></li><li><a href="39-karpov-kasparov-1985-game16.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>

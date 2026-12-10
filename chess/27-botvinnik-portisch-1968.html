@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study 27: Two Rooks on the c-File, Then Two Rooks Given Away, Independent Chess Studies</title>
+<style>
+body{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;line-height:1.6;max-width:44rem;margin:0 auto;padding:1rem;color:#111;background:#fff}
+a{color:#0b3d91}a:focus,a:hover{background:#ffec99;color:#000;outline:3px solid #000}
+.skip{position:absolute;left:-999px}.skip:focus{left:0;background:#ffec99;padding:.5rem;z-index:5}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.4rem;margin-top:2rem;border-top:2px solid #444;padding-top:.5rem}h3{font-size:1.15rem;margin-top:1.5rem}
+nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+p.cue{font-family:Arial,Helvetica,sans-serif;font-size:1rem;background:#eef2f7;padding:.4rem .6rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9ec3ff}p.cue{background:#1e2733}a:focus,a:hover{background:#ffec99;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main text</a>
+<header><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="26-grob-flohr-1933.html">Previous study</a></li><li><a href="28-fischer-taimanov-1971-game2.html">Next study</a></li></ul></nav></header>
+<main id="main">
+<h1>Study 27: Two Rooks on the c-File, Then Two Rooks Given Away</h1>
+<p>Mikhail Botvinnik versus Lajos Portisch, Monte Carlo, 1968<br>
+Theme: doubling rooks on a half-open file, the exchange sacrifice, the rook on the seventh rank, giving material for an attack on the king, the discovered check<br>
+Stretch covered: moves 12 to 26 (15 moves)<br>
+Narrator: Daniel</p>
+<p>Source of the moves: the pgnmentor.com Botvinnik collection (Botvinnik.pgn), Monte Carlo 1968, round 7, replayed move by move with python-chess and listed as verified in our research catalogue. Background facts come from the Wikipedia articles on Mikhail Botvinnik and Lajos Portisch. No annotations are quoted; the Wikipedia description is paraphrased and attributed. Assessments are mine from the notation, with no engine analysis. Anything about the players' minds that is not documented is marked as inference.</p>
+<p>How to use this file: full study first, then the fun mode version. Moves are spoken first, with notation in brackets. Pause at each set of candidates; the real move comes last. This game is short, so the study spends more time on each decision.</p>
+<h2 id="jump">Jump to</h2>
+<ul>
+<li><a href="#full-mode">Part one: full study mode</a></li>
+<li><a href="#fun-mode">Part two: fun mode</a></li>
+<li><a href="#after-the-study-the-result">AFTER THE STUDY: THE RESULT</a></li>
+</ul>
+<h2 id="full-mode">PART ONE: FULL STUDY MODE</h2>
+<h3 id="section-1-how-we-got-here">SECTION 1: HOW WE GOT HERE</h3>
+<p>Daniel here. Monte Carlo, 1968. An international tournament on the Mediterranean coast.</p>
+<p>The players. Mikhail Botvinnik you met in Study 5, beating Capablanca at AVRO 1938. His Wikipedia article says he was born on 17 August 1911 in Kuokkala, then in the Grand Duchy of Finland, and describes him as the patriarch of the Soviet chess school, revered for his analytical approach. He was world champion three times between 1948 and 1963. By 1968 he was 56 and no longer champion, but still a formidable tournament player. The article's table of results gives his Monte Carlo 1968 score as nine out of thirteen, with five wins, no losses and eight draws, good for second place.</p>
+<p>The article describes Botvinnik as a player who saw himself as universal, an all-rounder, in contrast to a pure attacker like Mikhail Tal or a pure defender like Tigran Petrosian. It adds that he was capable of all-out sacrificial attacks when he thought the position justified them, and it points to this very game as the example. In its list of notable games, the article calls this one a fireworks display beginning with an exchange sacrifice on the c-file, and says, in paraphrase, that this was a tactic Botvinnik knew better than anyone.</p>
+<p>Lajos Portisch, born on 4 April 1937, was the strongest Hungarian player of his generation. His Wikipedia article records his nickname, the Hungarian Botvinnik, earned by his scientific, deeply prepared style. He won the Hungarian championship many times and qualified for the Candidates stage of the world championship eight times. So this was, in a sense, Botvinnik against his own reflection.</p>
+<p>Psychology. Nothing is documented about this game. Inference: Portisch, who admired and studied the older master's methods, chose a solid, classical set-up and may not have expected Botvinnik to sacrifice so much material so early.</p>
+<p>Here is the opening, at medium length.</p>
+<p>Botvinnik opened with the pawn to c4 (1.c4): the English Opening, a favourite of his. Portisch replied with the pawn to e5 (1...e5). White's knight came to c3 (2.Nc3), Black's knight to f6 (2...Nf6), and White played the pawn to g3 (3.g3), preparing a fianchetto. Black struck with the pawn to d5 (3...d5), and White exchanged (4.cxd5). Black's knight recaptured (4...Nxd5).</p>
+<p>Pause. This is a Sicilian Defence with colours reversed. White has played the Sicilian's c-pawn move, and Black has replied with a set-up resembling White's Open Sicilian. White has an extra tempo compared with the real Sicilian, and the half-open c-file belongs to White. Remember that file. It decides the game.</p>
+<p>White's bishop went to g2 (5.Bg2), Black's bishop to e6 (5...Be6), White's knight to f3 (6.Nf3), and Black's knight to c6 (6...Nc6). White castled (7.O-O). Black's knight retreated to b6 (7...Nb6). White played the pawn to d3 (8.d3), and Black's bishop came to e7 (8...Be7). White played the pawn to a3 (9.a3), preparing b4, and Black stopped that with the pawn to a5 (9...a5). White's bishop came to e3 (10.Be3), and Black castled (10...O-O).</p>
+<p>Then White's knight went to a4 (11.Na4), offering to exchange knights. Black took (11...Nxa4).</p>
+<h3 id="section-2-the-board-and-the-position">SECTION 2: THE BOARD AND THE POSITION</h3>
+<p>After Black's 11th move, knight takes a4. White to play move 12.</p>
+<p>White's pieces:</p>
+<ul><li>King on g1.</li><li>Queen on d1.</li><li>Rooks on a1 and f1.</li><li>Bishops on g2, light-squared, and e3, dark-squared.</li><li>One knight, on f3.</li><li>Pawns on a3, b2, d3, e2, f2, g3 and h2. Seven pawns.</li></ul>
+<p>Black's pieces:</p>
+<ul><li>King on g8.</li><li>Queen on d8.</li><li>Rooks on a8 and f8.</li><li>Bishops on e6, light-squared, and e7, dark-squared.</li><li>One knight, on a4, which has just captured.</li><li>Pawns on a5, b7, c7, e5, f7, g7 and h7. Seven pawns.</li></ul>
+<p>Material: White is a knight down for the moment, but will recapture at once. After that, both sides will have a queen, two rooks, two bishops, a knight and seven pawns.</p>
+<p>Pawn structure. White has no c-pawn, so the c-file is half-open for White, pointing at Black's c7 pawn. Black has no d-pawn, so the d-file is half-open for Black, pointing at White's d3 pawn. Black's pawn on e5 gives Black space in the centre. White's long light-squared bishop on g2 looks along the diagonal towards b7.</p>
+<p>Key squares. For White: c7, the target at the end of the c-file, and c5, a square in front of it. For Black: d4, a central square, and d3, the White pawn on the half-open file.</p>
+<p>Plans for White: recapture with the queen, then double rooks on the c-file and press c7.</p>
+<p>Plans for Black: complete development, contest the light squares with the bishop to d5, and use the e-pawn and d-file.</p>
+<p>Plan health check. Both sides have healthy plans. White's is more concrete, because White's c-file pressure arrives quickly.</p>
+<h3 id="section-3-through-the-stretch">SECTION 3: THROUGH THE STRETCH</h3>
+<p>Move 12, White: queen takes a4 (12.Qxa4). The queen recaptures and now stands on a4, looking along the diagonal a4, b5, c6 at Black's knight, and along the fourth rank.</p>
+<p>Black's reply: bishop to d5 (12...Bd5). The bishop offers to exchange White's strong light-squared bishop on g2.</p>
+<p>Candidates Black had at move 12. Black could play the pawn to f6, strengthening e5. Black could play the queen to d7 or the knight to d4. Black could play the bishop to d5. Hint: the knight to d4 would invite an exchange on d4 that opens the c-file even further. The bishop to d5 contests the long light diagonal, which is White's strongest line.</p>
+<p>Concept check. Why does Black want to exchange that bishop? White's bishop on g2 supports the queenside and protects White's king. Black's bishop on d5 also blocks the d-file, but it controls b3, c4 and the long diagonal.</p>
+<p>Move 13, White. Pivotal.</p>
+<p>Conceptual overview. Doubling on the half-open file. White has two rooks, one on a1 and one on f1, neither on the c-file. White's target is c7, defended only by Black's queen.</p>
+<p>Candidates. White could exchange bishops on d5. White could play the rook from f1 to c1. White could play the pawn to b4. Hint: exchanging bishops would bring Black's queen or knight to d5 and centralise it. Putting a rook on the c-file starts the pressure on c7 and also lines up behind the c6 knight.</p>
+<p>The real move: rook to c1 (13.Rfc1). The rook from f1 takes the c-file.</p>
+<p>Black's reply: rook to e8 (13...Re8). Black's rook supports the e5 pawn and prepares the bishop to f8.</p>
+<p>Opposition counter-attack check. On the flank: Black has no direct queenside counter-play; the a5 pawn only stops White's b4. In the centre: Black's half-open d-file could pressure White's d3 pawn, but Black's own bishop on d5 sits on that file and blocks it. So Black's counter-play is slow, while White's pressure on the c-file is fast. Teaching pointer: when your pieces block your own open file, your counter-play loses speed.</p>
+<p>Move 14, White: rook to c2 (14.Rc2). The rook steps up the file, clearing c1 for the second rook.</p>
+<p>Teaching pointer: the order of the rooks. White places the first rook on c2, not c1, so that the second rook can come to c1 behind it. The front rook will be the one that attacks; the rear rook supports it and, later, can be given up.</p>
+<p>Black's reply: bishop to f8 (14...Bf8). The bishop retreats to f8, where it defends the king and the g7 pawn, and leaves e7 for the queen or rook.</p>
+<p>Move 15, White: rook to c1 (15.Rac1). White's rooks are doubled on the c-file, on c1 and c2.</p>
+<p>Concept detected: doubling rooks on a half-open file. How was it organised? The c-pawn was exchanged on move 4, opening the file. The knights were exchanged on a4, removing a piece that blocked the file. The rooks came one by one, with tempo, while Black regrouped. How was it enabled? By the open file and Black's knight on c6, which pins nothing but stands in the way, and can be attacked. Teaching pointer: doubled rooks on a half-open file double the pressure on the pawn at the end of it.</p>
+<p>Plan health. White: maximum pressure on c7 and c6. Black: the knight on c6 is attacked by nothing yet, but it is the only piece blocking the file. If it moves, c7 is attacked twice and defended once.</p>
+<p>Move 15, Black. Pivotal.</p>
+<p>Conceptual overview. Relieving the pressure, or setting a trap. Black's knight on c6 blocks the file. Black's bishop on d5 could go to c6 to attack White's queen on a4, but the knight is in the way.</p>
+<p>Candidates. Black could defend c7 with the queen to d6 or d7. Black could exchange the bishops on g2. Black could play the knight to b8. Hint: if the knight goes to b8, the bishop can come to c6, attacking White's queen and blocking the c-file between White's rooks. But for one move, c7 is defended only once.</p>
+<p>The real move: knight to b8 (15...Nb8).</p>
+<p>Inference about the choice: Portisch intended the bishop to c6, then perhaps the knight to d7, a regrouping in which the bishop on c6 would shut the c-file. The risk was the single move in between.</p>
+<p>Move 16, White. Pivotal.</p>
+<p>Conceptual overview. Taking the pawn at the end of the file. Black's knight has left c6. White's rook on c2 can take on c7, protected by the rook on c1.</p>
+<p>Candidates. White could play the queen to b5, preventing the bishop to c6. White could take on c7. Hint: if the rook takes c7, Black's queen cannot recapture, because White's rook on c1 would take the queen. But Black's bishop to c6 would then attack White's queen on a4 and block the c-file, leaving the rook on c7 unprotected and attacked by Black's queen. What would White do then?</p>
+<p>The real move: rook takes c7 (16.Rxc7). White wins a pawn.</p>
+<p>Black's reply: bishop to c6 (16...Bc6). The bishop attacks White's queen on a4, and blocks the c-file. Now White's rook on c7 is attacked by Black's queen on d8, and protected by nothing, because the c1 rook's line is blocked by the bishop.</p>
+<p>Opposition counter-attack check. Black's counter-attack has two prongs at once: the queen on a4 is attacked, and the rook on c7 is attacked. White must deal with both in one move.</p>
+<p>Move 17, White. Pivotal.</p>
+<p>Conceptual overview. The exchange sacrifice. White's rook on c1 can take the bishop on c6, removing the attacker of the queen, but giving a rook for a bishop: the exchange.</p>
+<p>Candidates. White could move the queen to b3 or c4 and then lose the rook on c7. White could take on c6 with the rook from c1. Hint: if the rook takes c6, Black's b-pawn recaptures. Then White's rook on c7 is still attacked by Black's queen, but now the rook can move with a capture.</p>
+<p>The real move: rook takes c6 (17.R1xc6). The rook from c1 takes the bishop.</p>
+<p>Black's reply: pawn takes c6 (17...bxc6).</p>
+<p>Concept detected: the exchange sacrifice. How was it organised? White's rooks were doubled, so that one could go to the seventh rank and the other could be given up. How was it enabled? By Black's bishop coming to c6, where it could be captured with gain of time, because it was attacking White's queen. How was it executed? By capturing on c6 rather than retreating the queen, which keeps the rook on c7 alive and active. Teaching pointer: a rook on the seventh rank, attacking pawns next to the enemy king, is often worth more than the rook that stayed at home. Compare Study 25, where Capablanca's rook on the seventh was worth more than several pawns. The Wikipedia article on Botvinnik, as paraphrased in Section 1, singles out this exchange sacrifice as the start of the fireworks.</p>
+<p>Material. White: queen, rook, two bishops, a knight and seven pawns. Black: queen, two rooks, one bishop, a knight and six pawns. White has given the exchange, a rook for a bishop, for one pawn so far.</p>
+<p>Move 18, White. Pivotal.</p>
+<p>Conceptual overview. The rook on the seventh rank. White's rook on c7 is on Black's second rank, attacked by Black's queen. It can move along the rank.</p>
+<p>Candidates. White could retreat the rook. White could take on f7. Hint: the pawn on f7 is next to Black's king. After the rook takes it, the rook is attacked by Black's king, but if the king captures, White's queen can check along the light diagonal from c4, and the knight can join with checks. What protects Black's king if f7 is gone?</p>
+<p>The real move: rook takes f7 (18.Rxf7). White wins a second pawn.</p>
+<p>Material. White: queen, rook, two bishops, a knight and seven pawns. Black: queen, two rooks, one bishop, a knight and five pawns, on a5, c6, e5, g7 and h7. White is the exchange down for two pawns.</p>
+<p>Black's reply: the pawn to h6 (18...h6). Black does not take the rook. The pawn to h6 gives Black's king an escape square on h7 and stops White's knight from coming to g5.</p>
+<p>Inference about the choice, flagged as such: Portisch judged that taking the rook on f7 with the king would expose the king to checks on the a2 to g8 diagonal and to the knight. Notice how much the king had lost already: the f7 pawn is gone, and the a2 to g8 diagonal is open.</p>
+<p>Concept detected: the rook on the seventh rank. White's rook on f7 attacks along Black's second rank. It ties Black's king and pieces down.</p>
+<p>Move 19, White: rook to b7 (19.Rb7). The rook swings to b7, attacking Black's knight on b8, which is defended by the rook on a8.</p>
+<p>Black's reply: queen to c8 (19...Qc8). The queen attacks White's rook on b7.</p>
+<p>Move 20, White. Pivotal.</p>
+<p>Conceptual overview. Checks first. White's rook on b7 is attacked by Black's queen. White's queen can check Black's king along the light diagonal.</p>
+<p>Candidates. White could retreat the rook. White could play the queen to c4, check. Hint: after the queen checks on c4, the king must move or something must block on d5, e6 or f7. Where can the king go?</p>
+<p>The real move: queen to c4, check (20.Qc4+).</p>
+<p>Black's reply: king to h8 (20...Kh8). The king steps into the corner.</p>
+<p>Move 21, White. Pivotal.</p>
+<p>Conceptual overview. Giving the second rook. White's rook on b7 is still attacked. White's knight on f3 can go to h4, heading for g6, a square next to Black's king.</p>
+<p>Candidates. White could save the rook. White could play the knight to h4. Hint: from g6, the knight would give check to the king on h8. Is g6 protected for White? It will be, if a bishop comes to e4.</p>
+<p>The real move: knight to h4 (21.Nh4). White leaves the rook.</p>
+<p>Black's reply: queen takes b7 (21...Qxb7). Black takes the rook.</p>
+<p>Pause, Daniel speaking. Let us take stock, because this is the strangest moment of the game.</p>
+<p>Plan health by material: Black is far ahead, two rooks against a bishop and two pawns.</p>
+<p>Plan health by activity: White's queen on c4 controls the light diagonal to g8 and f7. White's light-squared bishop on g2 can reach e4 in one move. White's knight on h4 is one jump from g6. White's dark-squared bishop on e3 eyes h6. Black's rooks on a8 and e8 are on the back rank, far from the king. Black's queen on b7 is on the queenside. Black's bishop on f8 and knight on b8 have not moved for many moves.</p>
+<p>Count the pieces near Black's king on h8. White: queen, knight and two bishops can reach it within one or two moves. Black: the bishop on f8, and nothing else close. That is four attackers against one defender. Inference, without engine analysis: Botvinnik's sacrifices were based on this count, not on regaining material.</p>
+<p>Material. White: queen, two bishops, a knight and seven pawns. Black: queen, two rooks, one bishop, a knight and five pawns. White is down two rooks for a bishop and two pawns. In ordinary terms, White is far behind.</p>
+<p>Move 22, White: knight to g6, check (22.Ng6+). The knight checks the king on h8.</p>
+<p>Black's reply: king to h7 (22...Kh7). The king attacks the knight.</p>
+<p>Move 23, White. Pivotal.</p>
+<p>Conceptual overview. Protecting the knight with a battery. White's knight on g6 is attacked by Black's king. White's light-squared bishop can protect it from e4, and the bishop would then stand behind the knight on the same diagonal as Black's king.</p>
+<p>Candidates. White could retreat the knight. White could play the bishop to e4. Hint: with the bishop on e4 and the knight on g6, the knight stands between the bishop and Black's king on h7. If the knight moves, what happens?</p>
+<p>The real move: bishop to e4 (23.Be4). The bishop protects the knight and sets up a discovered check.</p>
+<p>Concept detected: the discovered check. Any move of the knight from g6 uncovers the bishop's check on h7. The knight can then capture freely, because Black must answer the check first.</p>
+<p>Black's reply: bishop to d6 (23...Bd6). The bishop leaves f8, defending e5 and giving the king room.</p>
+<p>Candidates Black had at move 23. Black could move the king to g8, out of the line of the bishop. Black could play the queen to b1 or another checking or attacking move. Black could defend e5. Hint: whatever Black does, the knight on g6 can move with discovered check. Which squares can that knight reach? e5, e7, f8, f4 and h4, among others. Black's bishop on d6 protects e5 and e7 against some of them, but cannot cover them all.</p>
+<p>Opposition response check. Black's counter-attack would be against White's own king, but Black's queen on b7 and rooks on a8 and e8 are not aimed at it. The long diagonal from b7 towards g2 is blocked by Black's own pawn on c6, so Black's queen has no route to White's king.</p>
+<p>Move 24, White: knight takes e5, discovered check (24.Nxe5+). The knight takes the e5 pawn, and the bishop on e4 checks the king.</p>
+<p>Black's reply: the pawn to g6 (24...g6). Black blocks the check.</p>
+<p>Move 25, White: bishop takes g6, check (25.Bxg6+). The bishop captures the blocking pawn with check.</p>
+<p>Black's reply: king to g7 (25...Kg7).</p>
+<p>Concept detected: destroying the pawn cover. In two moves White has removed the g-pawn and, next, the h-pawn. How was it organised? The queen on c4 and the bishop on e4 lined up on the light squares; the knight on e5 protects g6. How was it enabled? By the sacrifice of both rooks, which drew Black's queen to b7 and spent Black's moves. How was it executed? By captures with check, which leave Black no time to bring the rooks across.</p>
+<p>Move 26, White: bishop takes h6, check (26.Bxh6+). The other bishop joins with check.</p>
+<p>Concepts detected over the stretch:</p>
+<ul><li>Doubling rooks on a half-open file.</li><li>Taking the pawn at the end of the file.</li><li>The exchange sacrifice.</li><li>The rook on the seventh rank.</li><li>Giving material to open the king.</li><li>The bishop and knight battery, and discovered check.</li></ul>
+<p>Teaching pointers:</p>
+<ul><li>When your opponent blocks a file for one move, count what that move costs.</li><li>Material is only one measure. Count the attackers near the king.</li><li>A discovered check lets the moving piece capture anything.</li></ul>
+<h3 id="section-4-the-end-of-the-stretch">SECTION 4: THE END OF THE STRETCH</h3>
+<p>The stretch ends after White's 26th move, bishop takes h6, check. White's bishops are on g6 and h6, the knight on e5, the queen on c4. Black's king is on g7, surrounded, with only two pawns left, on a5 and c6.</p>
+<h3 id="after-the-study-the-result">AFTER THE STUDY: THE RESULT</h3>
+<p>The record ends after White's 26th move with a win for Botvinnik, 1-0: Portisch resigned. The reason is not recorded. Inference: Black's king had no pawn cover left and White's queen, bishops and knight were all aimed at it.</p>
+<h2 id="fun-mode">PART TWO: FUN MODE</h2>
+<p>Botvinnik versus Portisch, Monte Carlo 1968, five best moves, in order.</p>
+<p>Quick board picture. A reversed Sicilian. White has the half-open c-file.</p>
+<p>Best move 1, at move 13, White.<br>
+Overview: double on the file.<br>
+The real move: rook to c1 (13.Rfc1). The rooks double (13...Re8 14.Rc2 Bf8 15.Rac1 Nb8).</p>
+<p>Best move 2, at move 16, White.<br>
+Overview: take the pawn at the end of the file.<br>
+The real move: rook takes c7 (16.Rxc7). Black counter-attacks (16...Bc6).</p>
+<p>Best move 3, at move 17, White.<br>
+Overview: the exchange sacrifice.<br>
+The real move: rook takes c6 (17.R1xc6). Black recaptures (17...bxc6).</p>
+<p>Best move 4, at move 18, White.<br>
+Overview: the rook on the seventh.<br>
+The real move: rook takes f7 (18.Rxf7). The king attack builds (18...h6 19.Rb7 Qc8 20.Qc4+ Kh8 21.Nh4 Qxb7 22.Ng6+ Kh7).</p>
+<p>Best move 5, at move 23, White.<br>
+Overview: the discovered check.<br>
+The real move: bishop to e4 (23.Be4). The bishops break through (23...Bd6 24.Nxe5+ g6 25.Bxg6+ Kg7 26.Bxh6+).</p>
+<p>Result, kept for the end: Botvinnik won, 1-0.</p>
+<p>For the full commentary, return to Part One of this file.</p>
+</main>
+<footer><nav aria-label="Page navigation"><ul><li><a href="index.html">Chess studies index</a></li><li><a href="../index.html">Study Library home</a></li><li><a href="#full-mode">Full study mode</a></li><li><a href="#fun-mode">Fun mode</a></li><li><a href="26-grob-flohr-1933.html">Previous study</a></li><li><a href="28-fischer-taimanov-1971-game2.html">Next study</a></li></ul></nav></footer>
+</body>
+</html>
